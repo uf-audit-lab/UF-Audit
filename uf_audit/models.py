@@ -1,4 +1,4 @@
-"""Reusable UF forecasting models and scikit-learn plugin wrapper (v1.1.0):
+"""Reusable UF forecasting models and scikit-learn plugin wrapper (v1.1.1):
 - ActiveMaskedNLinear: L2-regularized stochastic subgradient L1 linear regression (SGDRegressor, eps=0) with causal active-only lag masking.
 - DampedKalmanFilter1D: Backwash-resetting 1D damped-trend state-space Kalman filter (Eq. 9).
 - DeltaPL1XGBoost: Shift-equivariant L1 gradient-boosted trees with causal t_active and optional bounded hydraulic resistance proxy P/Q_eff (Eq. 8).

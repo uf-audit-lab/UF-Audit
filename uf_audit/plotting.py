@@ -33,7 +33,8 @@ def save_diagnostic_figure(
     fig.subplots_adjust(hspace=0.36, wspace=0.28, top=0.90, bottom=0.09, left=0.14, right=0.96)
     src_name = Path(summary.get("input_csv", "plant.csv")).name
     freq_lbl = summary.get("grid_alignment", {}).get("freq", "1min")
-    fig.suptitle(f"UF-Audit (v1.1.0) Four-Layer Diagnostics — {src_name} ({freq_lbl})",
+    from . import __version__
+    fig.suptitle(f"UF-Audit (v{__version__}) Four-Layer Diagnostics — {src_name} ({freq_lbl})",
                  fontsize=12.0, fontweight="bold", color="#0F172A", y=0.965)
 
     # (a) Layer 2 Dual-Weight Model Ranking (prefer FMean target if present)
@@ -104,17 +105,31 @@ def save_diagnostic_figure(
         ax.axvspan(5.0, 50.0, color="#FEE2E2", alpha=0.50, label="Overload >5/d")
         markers = ["o", "s", "*", "D"]
         colors = ["#64748B", "#2563EB", "#0F766E", "#7C3AED"]
-        y_vals = [float(r["FirstPass_Deb3_Recall_pct"]) for _, r in sub.iterrows()]
-        clustered = (max(y_vals) - min(y_vals)) < 15.0 if y_vals else False
-        offsets = [(8, 8), (8, 24), (8, 40), (8, 56)] if clustered else [(6, 4), (6, -12), (6, 4), (6, -12)]
+        pts = []
         for k, (_, row) in enumerate(sub.iterrows()):
             xv = max(0.08, float(row["AllDay_False_Annunc_per_day"]))
             yv = float(row["FirstPass_Deb3_Recall_pct"])
+            pts.append((k, xv, yv, str(row["strategy"])))
             ax.scatter([xv], [yv], s=(140 if k == 2 else 75), marker=markers[k % 4],
                        color=colors[k % 4], edgecolor="#0F172A", lw=0.8, zorder=5)
-            ox, oy = offsets[k % 4]
-            arr_kw = dict(arrowstyle="-", color="#64748B", lw=0.6) if clustered else None
-            ax.annotate(row["strategy"], (xv, yv), xytext=(ox, oy),
+        # Collision-free label placement (handles identical or tightly clustered points)
+        placed = []
+        for k, xv, yv, lbl in sorted(pts, key=lambda t: (t[2], t[1], t[0])):
+            lx = np.log10(xv)
+            oy = 6
+            need_arrow = False
+            while any(abs(lx - plx) < 0.95 and abs((yv + oy * 0.65) - py_eff) < 11.0 for plx, py_eff in placed):
+                oy += 17
+                need_arrow = True
+            if yv > 88 and oy > 0:
+                oy = -15
+                while any(abs(lx - plx) < 0.95 and abs((yv + oy * 0.65) - py_eff) < 11.0 for plx, py_eff in placed):
+                    oy -= 17
+                    need_arrow = True
+            placed.append((lx, yv + oy * 0.65))
+            ox = 10 if need_arrow else 7
+            arr_kw = dict(arrowstyle="-", color="#64748B", lw=0.65) if need_arrow else None
+            ax.annotate(lbl, (xv, yv), xytext=(ox, oy),
                         textcoords="offset points", fontsize=6.8, fontweight="bold", color="#0F172A",
                         arrowprops=arr_kw)
         ax.set_xscale("log")

@@ -1,4 +1,4 @@
-"""UF-Audit (v1.1.0) CLI: generic cross-process intermittent SCADA auditing (arbitrary --freq, strict purge gap, custom sklearn plugins, --plot) + 11/11 verification suites."""
+"""UF-Audit (v1.1.1) CLI: generic cross-process intermittent SCADA auditing (arbitrary --freq, strict purge gap, custom sklearn plugins, --plot) + 11/11 verification suites."""
 from __future__ import annotations
 
 import argparse
@@ -57,7 +57,7 @@ def audit_plant_csv(
     custom_models: dict[str, Any] | None = None,
     plot: bool = False,
 ) -> dict:
-    """Run the full 4-layer UF-Audit (v1.1.0) pipeline on any external intermittent telemetry CSV.
+    """Run the full 4-layer UF-Audit (v1.1.1) pipeline on any external intermittent telemetry CSV.
 
     Layer 1: Strict regular-grid alignment (--freq; NaN on gaps, zero interpolation), 256-bin Otsu or custom segmentation,
              unified chronological split with explicit purge gap >= max(60, horizon) min, Point/FMean targets, A->B->C censoring.
@@ -269,7 +269,7 @@ def audit_plant_csv(
     alarm_df.to_csv(output_dir / "isa182_alarm_audit.csv", index=False)
 
     summary = {
-        "uf_audit_version": "1.1.0",
+        "uf_audit_version": "1.1.1",
         "input_csv": str(input_csv),
         "runtime_sec": round(time.time() - t0, 3),
         "grid_alignment": grid_meta,
@@ -318,7 +318,7 @@ def get_suites(root: Path) -> list[tuple[str, Path, list[str]]]:
          root / "07_Local_SiC_Ablation_and_Unit_Design", [sys.executable, "run_local_hydraulic_energy_closure.py"]),
         ("Module 07c: Net BW energy & Stage C2 8/8/7 resistance slopes",
          root / "07_Local_SiC_Ablation_and_Unit_Design", [sys.executable, "run_local_net_energy_and_cycle_slopes.py"]),
-        ("Package 11: Reusable uf_audit v1.1.0 package, purge, --freq, plugins, --plot & dual-process demos",
+        ("Package 11: Reusable uf_audit v1.1.1 package, purge, --freq, plugins, --plot & dual-process demos",
          root, [sys.executable, str(root / "tests" / "test_uf_audit.py")]),
     ]
 
@@ -329,7 +329,7 @@ def main(argv: list[str] | None = None) -> int:
     suites = get_suites(root)
 
     if argv and argv[0] == "audit":
-        ap = argparse.ArgumentParser(prog="uf-audit audit", description="Run 4-layer UF-Audit (v1.1.0) on any external intermittent telemetry CSV.")
+        ap = argparse.ArgumentParser(prog="uf-audit audit", description="Run 4-layer UF-Audit (v1.1.1) on any external intermittent telemetry CSV.")
         ap.add_argument("--input", type=Path, required=True, help="Path to telemetry CSV.")
         ap.add_argument("--output-dir", type=Path, default=Path("./uf_audit_out"), help="Directory for 5 audit JSON/CSV reports (plus optional PNG plot).")
         ap.add_argument("--timestamp-col", type=str, default="timestamp", help="Timestamp column name (default: timestamp; pass '' to skip alignment).")
@@ -371,7 +371,7 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(res, indent=2))
         return 0
 
-    ap = argparse.ArgumentParser(description="UF-Audit v1.1.0 — Reusable intermittent-telemetry benchmarking toolkit & verification CLI.")
+    ap = argparse.ArgumentParser(description="UF-Audit v1.1.1 — Reusable intermittent-telemetry benchmarking toolkit & verification CLI.")
     ap.add_argument("--verify-all", action="store_true", help="Run all 11 offline & live-package verification suites (default).")
     ap.add_argument("--list", action="store_true", help="List bundled modules and exit.")
     args = ap.parse_args(argv)
@@ -382,7 +382,7 @@ def main(argv: list[str] | None = None) -> int:
 
     t0 = time.time()
     n_tot = len(suites)
-    print(f"=== UF-Audit v1.1.0: Running all {n_tot} manuscript audit & live package verification suites ===")
+    print(f"=== UF-Audit v1.1.1: Running all {n_tot} manuscript audit & live package verification suites ===")
     for i, (label, cwd, cmd) in enumerate(suites, 1):
         r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
         status = "PASS" if r.returncode == 0 else f"FAIL (rc={r.returncode})"

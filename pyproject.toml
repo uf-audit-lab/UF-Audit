@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "uf-audit"
-version = "1.1.0"
+version = "1.1.1"
 description = "Causal benchmarking protocols, sensing-resolution bounds, and ANSI/ISA-18.2 / adaptive conformal early warning for intermittent ultrafiltration and water-infrastructure telemetry."
 readme = "README.md"
 license = {text = "MIT"}
@@ -20,10 +20,10 @@ dependencies = [
   "openpyxl>=3.1",
   "scikit-learn>=1.4",
   "xgboost>=2.0",
+  "matplotlib>=3.8",
 ]
 
 [project.optional-dependencies]
-plot = ["matplotlib>=3.8"]
 fast-gru = ["numba>=0.59"]
 
 [project.urls]

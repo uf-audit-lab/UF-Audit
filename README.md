@@ -1,4 +1,4 @@
-# UF-Audit (v1.1.0) — Open-Source Intermittent-Telemetry Benchmarking Software & Source Data Archive (*Environmental Modelling & Software*)
+# UF-Audit (v1.1.1) — Open-Source Intermittent-Telemetry Benchmarking Software & Source Data Archive (*Environmental Modelling & Software*)
 
 [![UF-Audit CI](https://github.com/uf-audit-lab/UF-Audit/actions/workflows/ci.yml/badge.svg)](https://github.com/uf-audit-lab/UF-Audit/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25625917.svg)](https://doi.org/10.5281/zenodo.25625917)
@@ -8,7 +8,7 @@
 **Manuscript Title:** UF-Audit: Causal benchmarking protocols, sensing-resolution bounds, and adaptive conformal early warning for pressurized ultrafiltration monitoring
 
 ## 1. Software Overview & Mandatory EMS Metadata
-- **Name of software:** `UF-Audit` (v1.1.0; installable Python package `uf_audit`)
+- **Name of software:** `UF-Audit` (v1.1.1; installable Python package `uf_audit`)
 - **Repository:** https://github.com/uf-audit-lab/UF-Audit
 - **Permanent Zenodo Archive:** https://doi.org/10.5281/zenodo.25625917 (`v1.1.0`; Concept DOI: https://doi.org/10.5281/zenodo.25623588; `v1.0.0`: `10.5281/zenodo.25623589`)
 - **Developers:** Chunlin Chen, Shui Liu, Xin Yang, Jundong Zhao, Bifan Liang, Yuqian Zeng, Weichen Zeng, and Yunan Gao (Foshan University)
@@ -56,7 +56,7 @@ See `examples/tutorial_uf_audit.ipynb` for a complete interactive walkthrough.
 
 **Four-layer pipeline outputs** (five structured data files + optional `uf_audit_diagnostics.png` in `--output-dir`):
 1. `uf_audit_summary.json` — Strict regular-grid alignment (`align_to_regular_grid`, arbitrary `--freq`, NaN on gaps, zero interpolation), 256-bin Otsu or custom cutoffs, verified zero-overlap chronological split (`purge_minutes >= max(60, horizon)`), Kalman tuned parameters, physically scaled default deadband `D`, and Eq. (12) `Π_q` sensor-step budgets.
-2. `dual_weight_ranking.csv` — Identical-support `MAE_E`/`MAE_O`/`RMSE`/`R^2` rankings across **both `Point_h` and `FMean_h`** for zero-parameter baselines (`Persistence`, `HMean10/30`, `Masked-HMean10/30`), `ActiveMaskedNLinear` (L2-regularized stochastic subgradient L1 via `SGDRegressor`), `DampedKalmanFilter1D` (Eq. 9), `DeltaPL1XGBoost` (with causal `t_active` and bounded `P/Q_eff`), `LeakyCausalRLS`, and any user-supplied `custom_models`.
+2. `dual_weight_ranking.csv` — Identical-support `MAE_E`/`MAE_O`/`RMSE`/`R^2` rankings across **both `Point_h` and `FMean_h`** for all **9 built-in models** (five zero-parameter baselines: `Persistence`, `HMean10/30`, `Masked-HMean10/30`; plus four causal learners: `ActiveMaskedNLinear` [L2-regularized stochastic subgradient L1 via `SGDRegressor`], `DampedKalmanFilter1D` [Eq. 9], `DeltaPL1XGBoost` [with causal `t_active` and bounded `P/Q_eff`], and `LeakyCausalRLS`) alongside any user-supplied `custom_models`. (*Backend note:* if `xgboost` is not installed in a minimal environment, `DeltaPL1XGBoost` automatically falls back to `scikit-learn`'s `HistGradientBoostingRegressor(loss="absolute_error")`, passing all 11/11 suites with minor third-decimal differences [~0.01–0.03 native units] on live demos.)
 3. `abc_censoring_audit.csv` — Ordered `A -> B -> C` exit-transition leakage decomposition (`Eqs. 6–7`) across both `Point_h` and `FMean_h`.
 4. `quantization_snr_audit.csv` — Native step `Δ`, horizon `ΔP_rms`, `Π_q`, and round/floor SNR sweeps against closed-form `Eq. (12)`.
 5. `isa182_alarm_audit.csv` — ANSI/ISA-18.2 episode-reset hysteresis deadband, generalized monotone on-delay debouncing, strict safe-zone first-passage recall, and delay-resolved pre-seeded Online ACI (`Eqs. 10–11`) on the identical purged holdout split.

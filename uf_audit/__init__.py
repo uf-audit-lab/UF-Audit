@@ -1,4 +1,4 @@
-"""UF-Audit (v1.1.0): Reusable causal benchmarking, lightweight modeling, sensing-resolution, and early-warning toolkit for intermittent membrane and environmental telemetry."""
+"""UF-Audit (v1.1.1): Reusable causal benchmarking, lightweight modeling, sensing-resolution, and early-warning toolkit for intermittent membrane and environmental telemetry."""
 from .protocol import (
     parse_freq_seconds,
     align_to_regular_grid,
@@ -35,7 +35,7 @@ from .alarm import (
 from .plotting import save_diagnostic_figure
 from .cli import audit_plant_csv
 
-__version__ = "1.1.0"
+__version__ = "1.1.1"
 __all__ = [
     "__version__",
     "parse_freq_seconds",

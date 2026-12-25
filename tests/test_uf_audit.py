@@ -1,4 +1,4 @@
-"""Pytest-compatible & standalone verification suite for UF-Audit v1.1.0 generic package, strict purge gap, arbitrary --freq, custom plugins, --plot, and dual-process public demos."""
+"""Pytest-compatible & standalone verification suite for UF-Audit v1.1.1 generic package, strict purge gap, arbitrary --freq, custom plugins, --plot, and dual-process public demos."""
 from __future__ import annotations
 
 import json
@@ -218,7 +218,7 @@ def main() -> int:
     test_algorithmic_parity_eq12_deadband_and_alarm_bounds()
     test_synthetic_purged_audit_plot_plugin_and_module06_helpers()
     test_bundled_dual_process_demos_dryad_and_anaerobic_dm()
-    print("[PASS] Package 11: uf_audit v1.1.0 purge, --freq, models/plugins, --plot & dual-process (Dryad UF + Anaerobic DM) CLI verified!")
+    print("[PASS] Package 11: uf_audit v1.1.1 purge, --freq, models/plugins, --plot & dual-process (Dryad UF + Anaerobic DM) CLI verified!")
     return 0
 
 
