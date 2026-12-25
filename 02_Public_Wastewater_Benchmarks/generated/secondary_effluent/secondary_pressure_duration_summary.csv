@@ -1,7 +1,0 @@
-﻿pressure_label_kpa,file_count,number1_duration_min,number2_duration_min,files_passing_60min_necessary_span,overlapping_file_clocks,independent_replicates_verified
-20,2,196.4,187.61666666666667,2,True,False
-40,2,128.63333333333333,110.98333333333333,2,True,False
-60,2,85.56666666666666,81.85,2,True,False
-80,2,65.51666666666667,61.666666666666664,2,True,False
-100,2,48.46666666666667,48.483333333333334,0,True,False
-150,2,36.61666666666667,36.583333333333336,0,True,False

@@ -1,7 +1,0 @@
-﻿pressure_label_kpa,file_1,file_2,overlap_start,overlap_end,overlap_seconds,independent_replicates_verified
-20,20kpa-1-污染.xlsx,20kpa-2-污染.xlsx,2017-12-15 18:31:14,2017-12-15 21:38:44,11250.0,False
-40,40kpa-1-污染.xlsx,40kpa-2-污染.xls.xlsx,2017-12-15 22:35:09,2017-12-16 00:26:08,6659.0,False
-60,60kpa-1-污染.xlsx,60kpa-2-污染.xlsx,2017-12-16 01:28:01,2017-12-16 02:49:52,4911.0,False
-80,80kpa-1-污染.xlsx,80kpa-2-污染.xlsx,2017-12-16 03:32:10,2017-12-16 04:33:50,3700.0,False
-100,100kpa-1-污染.xlsx,100kpa-2-污染.xlsx,2017-12-16 07:48:15,2017-12-16 08:36:42,2907.0,False
-150,150kpa-1-污染.xlsx,150kpa-2-污染.xlsx,2017-12-16 13:06:06,2017-12-16 13:42:41,2195.0,False

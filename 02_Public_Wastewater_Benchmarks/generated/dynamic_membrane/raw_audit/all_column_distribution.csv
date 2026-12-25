@@ -1,9 +1,0 @@
-﻿column,interpretation,rows,finite,nan,positive_infinity,negative_infinity,negative_finite,zero_finite,positive_finite,unique_finite_values,min,p01,p05,median,p95,p99,max,mean
-column_03,"sludge raw water-column pressure, cmH2O",95510,95510,0,0,0,0,0,95510,2687,1.3224,9.9163,17.1753,52.6637,68.7948,80.7541,92.9915,50.011799661815516
-column_04,undocumented; no physical interpretation assigned,95510,95510,0,0,0,0,0,95510,320,2.1293,2.3533,2.3611,2.3773,2.3847,2.3888,2.3957,2.3740007350015704
-column_05,"control raw water-column pressure, cmH2O",95510,95510,0,0,0,26944,0,68566,4447,-1.8502,-1.8502,-1.8502,46.353,87.7826,99.48018600000009,363.6271,39.98098538582347
-column_06,undocumented; no physical interpretation assigned,95510,95510,0,0,0,0,0,95510,448,2.1946,2.2222,2.2248,2.2522,2.2777,2.2863,2.409,2.2502561208250444
-column_07,undocumented; no physical interpretation assigned,95510,95510,0,0,0,0,95510,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-column_08,undocumented; no physical interpretation assigned,95510,95510,0,0,0,0,95510,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-column_09,undocumented; no physical interpretation assigned,95510,95510,0,0,0,0,95510,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-column_10,undocumented; no physical interpretation assigned,95510,95510,0,0,0,0,95510,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

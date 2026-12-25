@@ -10,7 +10,10 @@ venv/
 
 # Local verification / demo outputs
 ci_demo_out/
+ci_demo_*/
 demo_out/
+tutorial_out_*/
+02_Public_Wastewater_Benchmarks/generated/
 *.log
 
 # OS / IDE metadata

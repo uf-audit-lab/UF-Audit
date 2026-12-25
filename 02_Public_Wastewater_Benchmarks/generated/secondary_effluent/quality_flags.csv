@@ -1,6 +1,0 @@
-﻿filename,row,previous_row,flag,timestamp,previous_value,value,action
-20kpa-1-膜孔.xlsx,14,13,balance value decreases,2017-12-15 22:07:25,7,0.647,retained; unit and cause unverified
-20kpa-2-污染.xlsx,2,1,non-increasing timestamp,2017-12-15 18:31:07,2017-12-15 18:31:07,2017-12-15 18:31:07,retained; no deduplication performed
-40kpa-2-恢复.xlsx,2,1,balance value decreases,2017-12-16 01:15:33,0.7,0.4,retained; unit and cause unverified
-80kpa-1-污染.xlsx,763,762,balance value decreases,2017-12-16 04:35:17,897,896.7,retained; unit and cause unverified
-80kpa-1-污染.xlsx,774,773,balance value decreases,2017-12-16 04:36:11,908.2,907.9,retained; unit and cause unverified
