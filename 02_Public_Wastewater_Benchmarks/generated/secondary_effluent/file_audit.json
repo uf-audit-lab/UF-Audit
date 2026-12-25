@@ -1,0 +1,2751 @@
+[
+  {
+    "filename": "20kpa-1-污染.xlsx",
+    "relative_path": "raw_filtration/20kpa/20kpa-1-污染.xlsx",
+    "pressure_label_kpa": 20,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 2372,
+    "columns": 13,
+    "timestamp_rows": 2372,
+    "time_column": "B",
+    "balance_column": "C",
+    "first_time": "2017-12-15 18:31:14",
+    "last_time": "2017-12-15 21:47:38",
+    "duration_seconds": 11784.0,
+    "duration_minutes": 196.4,
+    "step_seconds_counts": {
+      "4.0": 105,
+      "5.0": 2232,
+      "6.0": 34
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 2372,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 900.2,
+    "balance_decreases": 0,
+    "formula_cell_count": 2461,
+    "formula_examples": [
+      {
+        "cell": "I1",
+        "formula": "=G1/H1"
+      },
+      {
+        "cell": "D2",
+        "formula": "=C2-C1"
+      },
+      {
+        "cell": "I2",
+        "formula": "=G2/H2"
+      },
+      {
+        "cell": "I3",
+        "formula": "=G3/H3"
+      },
+      {
+        "cell": "I4",
+        "formula": "=G4/H4"
+      },
+      {
+        "cell": "D5",
+        "formula": "=C5-C4"
+      },
+      {
+        "cell": "I5",
+        "formula": "=G5/H5"
+      },
+      {
+        "cell": "D6",
+        "formula": "=C6-C5"
+      },
+      {
+        "cell": "I6",
+        "formula": "=G6/H6"
+      },
+      {
+        "cell": "D7",
+        "formula": "=C7-C6"
+      },
+      {
+        "cell": "I7",
+        "formula": "=G7/H7"
+      },
+      {
+        "cell": "D8",
+        "formula": "=C8-C7"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 1646,
+    "span_only_minute_offset_origins_30min_history_30min_future": 137,
+    "has_60min_span": true,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "fcf119bf8d086c5247a6f2ac3ba60936baa0fbab2120479c729952ea1066bc46"
+  },
+  {
+    "filename": "20kpa-1-滤饼.xlsx",
+    "relative_path": "raw_filtration/20kpa/20kpa-1-滤饼.xlsx",
+    "pressure_label_kpa": 20,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "滤饼",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 97,
+    "columns": 3,
+    "timestamp_rows": 96,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-15 21:54:55",
+    "last_time": "2017-12-15 22:02:47",
+    "duration_seconds": 472.0,
+    "duration_minutes": 7.866666666666666,
+    "step_seconds_counts": {
+      "4.0": 6,
+      "5.0": 86,
+      "6.0": 3
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 96,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 38,
+    "balance_decreases": 0,
+    "formula_cell_count": 96,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "98690c38474e35bf786cd2736d18eb2f660f42bb4a27a49c2dcaaba954bc0868"
+  },
+  {
+    "filename": "20kpa-1-膜孔.xlsx",
+    "relative_path": "raw_filtration/20kpa/20kpa-1-膜孔.xlsx",
+    "pressure_label_kpa": 20,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "膜孔",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 68,
+    "columns": 3,
+    "timestamp_rows": 67,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-15 22:06:20",
+    "last_time": "2017-12-15 22:11:48",
+    "duration_seconds": 328.0,
+    "duration_minutes": 5.466666666666667,
+    "step_seconds_counts": {
+      "4.0": 3,
+      "5.0": 62,
+      "6.0": 1
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 67,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 41.6,
+    "balance_decreases": 1,
+    "formula_cell_count": 67,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "b7ecbf16bf1a2537049816197093484077a1922b81f379cfcd359fa09bf9f1f6"
+  },
+  {
+    "filename": "20kpa-2-恢复.xlsx",
+    "relative_path": "raw_filtration/20kpa/20kpa-2-恢复.xlsx",
+    "pressure_label_kpa": 20,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "恢复",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 68,
+    "columns": 3,
+    "timestamp_rows": 67,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-15 22:22:05",
+    "last_time": "2017-12-15 22:27:33",
+    "duration_seconds": 328.0,
+    "duration_minutes": 5.466666666666667,
+    "step_seconds_counts": {
+      "4.0": 3,
+      "5.0": 62,
+      "6.0": 1
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 67,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 44.4,
+    "balance_decreases": 0,
+    "formula_cell_count": 67,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "dd535dff322ce4c7d8b177ea4bdda49fa60a2ea97f9558c69b94788b89bdb765"
+  },
+  {
+    "filename": "20kpa-2-污染.xlsx",
+    "relative_path": "raw_filtration/20kpa/20kpa-2-污染.xlsx",
+    "pressure_label_kpa": 20,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 2269,
+    "columns": 13,
+    "timestamp_rows": 2269,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-15 18:31:07",
+    "last_time": "2017-12-15 21:38:44",
+    "duration_seconds": 11257.0,
+    "duration_minutes": 187.61666666666667,
+    "step_seconds_counts": {
+      "0.0": 1,
+      "4.0": 115,
+      "5.0": 2115,
+      "6.0": 37
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 1,
+    "duplicate_timestamps": 1,
+    "balance_numeric_count": 2269,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 900,
+    "balance_decreases": 0,
+    "formula_cell_count": 2331,
+    "formula_examples": [
+      {
+        "cell": "I1",
+        "formula": "=G1/H1"
+      },
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "I2",
+        "formula": "=G2/H2"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "I3",
+        "formula": "=G3/H3"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "I4",
+        "formula": "=G4/H4"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "I5",
+        "formula": "=G5/H5"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "I6",
+        "formula": "=G6/H6"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 1542,
+    "span_only_minute_offset_origins_30min_history_30min_future": 128,
+    "has_60min_span": true,
+    "no_gap_over_10s_and_monotonic": false,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "5d4892c0ba927af700d086cfd3db7bfc3ad004fe0e4a418c99f8b3a417f2845d"
+  },
+  {
+    "filename": "40kpa-1-污染.xlsx",
+    "relative_path": "raw_filtration/40kpa/40kpa-1-污染.xlsx",
+    "pressure_label_kpa": 40,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 1554,
+    "columns": 14,
+    "timestamp_rows": 1554,
+    "time_column": "B",
+    "balance_column": "C",
+    "first_time": "2017-12-15 22:35:08",
+    "last_time": "2017-12-16 00:43:46",
+    "duration_seconds": 7718.0,
+    "duration_minutes": 128.63333333333333,
+    "step_seconds_counts": {
+      "4.0": 71,
+      "5.0": 1458,
+      "6.0": 24
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 1554,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 970,
+    "balance_decreases": 0,
+    "formula_cell_count": 1653,
+    "formula_examples": [
+      {
+        "cell": "J1",
+        "formula": "=H1/I1"
+      },
+      {
+        "cell": "D2",
+        "formula": "=C2-C1"
+      },
+      {
+        "cell": "J2",
+        "formula": "=H2/I2"
+      },
+      {
+        "cell": "D3",
+        "formula": "=C3-C2"
+      },
+      {
+        "cell": "J3",
+        "formula": "=H3/I3"
+      },
+      {
+        "cell": "D4",
+        "formula": "=C4-C3"
+      },
+      {
+        "cell": "J4",
+        "formula": "=H4/I4"
+      },
+      {
+        "cell": "D5",
+        "formula": "=C5-C4"
+      },
+      {
+        "cell": "J5",
+        "formula": "=H5/I5"
+      },
+      {
+        "cell": "D6",
+        "formula": "=C6-C5"
+      },
+      {
+        "cell": "J6",
+        "formula": "=H6/I6"
+      },
+      {
+        "cell": "D7",
+        "formula": "=C7-C6"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 828,
+    "span_only_minute_offset_origins_30min_history_30min_future": 69,
+    "has_60min_span": true,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "1b03848f62497add1839a24d06d39da16a30086b099c489d074cf11d0c432c11"
+  },
+  {
+    "filename": "40kpa-1-滤饼.xlsx",
+    "relative_path": "raw_filtration/40kpa/40kpa-1-滤饼.xlsx",
+    "pressure_label_kpa": 40,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "滤饼",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 74,
+    "columns": 3,
+    "timestamp_rows": 73,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 00:57:00",
+    "last_time": "2017-12-16 01:02:58",
+    "duration_seconds": 358.0,
+    "duration_minutes": 5.966666666666667,
+    "step_seconds_counts": {
+      "4.0": 4,
+      "5.0": 66,
+      "6.0": 2
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 73,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 41.5,
+    "balance_decreases": 0,
+    "formula_cell_count": 73,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "883a8be36237e9d33e221eb8d147c73f719adfc3a31b7a7ed69327b3877effe1"
+  },
+  {
+    "filename": "40kpa-1-膜孔.xlsx",
+    "relative_path": "raw_filtration/40kpa/40kpa-1-膜孔.xlsx",
+    "pressure_label_kpa": 40,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "膜孔",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 46,
+    "columns": 3,
+    "timestamp_rows": 45,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 01:05:45",
+    "last_time": "2017-12-16 01:09:24",
+    "duration_seconds": 219.0,
+    "duration_minutes": 3.65,
+    "step_seconds_counts": {
+      "4.0": 1,
+      "5.0": 43
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 5.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 45,
+    "balance_missing_count": 0,
+    "balance_first": 0.5,
+    "balance_last": 53.4,
+    "balance_decreases": 0,
+    "formula_cell_count": 45,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "3d0fbca0cb223f1ba670aa3be59c5284b495b4ce3ecc0cc84327f437a8269cce"
+  },
+  {
+    "filename": "40kpa-2-恢复.xlsx",
+    "relative_path": "raw_filtration/40kpa/40kpa-2-恢复.xlsx",
+    "pressure_label_kpa": 40,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "恢复",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 46,
+    "columns": 3,
+    "timestamp_rows": 45,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 01:15:27",
+    "last_time": "2017-12-16 01:19:06",
+    "duration_seconds": 219.0,
+    "duration_minutes": 3.65,
+    "step_seconds_counts": {
+      "4.0": 3,
+      "5.0": 39,
+      "6.0": 2
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 45,
+    "balance_missing_count": 0,
+    "balance_first": 0.7,
+    "balance_last": 65.1,
+    "balance_decreases": 1,
+    "formula_cell_count": 44,
+    "formula_examples": [
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      },
+      {
+        "cell": "C14",
+        "formula": "=B14-B13"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "a364d30748a103eee3cde89c02fb945bc5adc2537e0705cf6463ec930a6d15d9"
+  },
+  {
+    "filename": "40kpa-2-污染.xls.xlsx",
+    "relative_path": "raw_filtration/40kpa/40kpa-2-污染.xls.xlsx",
+    "pressure_label_kpa": 40,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 1342,
+    "columns": 11,
+    "timestamp_rows": 1342,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-15 22:35:09",
+    "last_time": "2017-12-16 00:26:08",
+    "duration_seconds": 6659.0,
+    "duration_minutes": 110.98333333333333,
+    "step_seconds_counts": {
+      "4.0": 68,
+      "5.0": 1251,
+      "6.0": 22
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 1342,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 970,
+    "balance_decreases": 0,
+    "formula_cell_count": 1410,
+    "formula_examples": [
+      {
+        "cell": "I1",
+        "formula": "=G1/H1"
+      },
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "I2",
+        "formula": "=G2/H2"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "D3",
+        "formula": "=AVERAGE(C4:C6)"
+      },
+      {
+        "cell": "I3",
+        "formula": "=G3/H3"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "D4",
+        "formula": "=AVERAGE(C4:C5)"
+      },
+      {
+        "cell": "I4",
+        "formula": "=G4/H4"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "I5",
+        "formula": "=G5/H5"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 616,
+    "span_only_minute_offset_origins_30min_history_30min_future": 51,
+    "has_60min_span": true,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "3782a071a99cd9d8ca3b79233b632fd28dd911efe191462be5dae088eb04ae0c"
+  },
+  {
+    "filename": "60kpa-1-污染.xlsx",
+    "relative_path": "raw_filtration/60kpa/60kpa-1-污染.xlsx",
+    "pressure_label_kpa": 60,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 1034,
+    "columns": 15,
+    "timestamp_rows": 1034,
+    "time_column": "B",
+    "balance_column": "C",
+    "first_time": "2017-12-16 01:28:00",
+    "last_time": "2017-12-16 02:53:34",
+    "duration_seconds": 5134.0,
+    "duration_minutes": 85.56666666666666,
+    "step_seconds_counts": {
+      "4.0": 50,
+      "5.0": 964,
+      "6.0": 19
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 1034,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 961,
+    "balance_decreases": 0,
+    "formula_cell_count": 1132,
+    "formula_examples": [
+      {
+        "cell": "J1",
+        "formula": "=H1/I1"
+      },
+      {
+        "cell": "D2",
+        "formula": "=C2-C1"
+      },
+      {
+        "cell": "J2",
+        "formula": "=H2/I2"
+      },
+      {
+        "cell": "D3",
+        "formula": "=C3-C2"
+      },
+      {
+        "cell": "J3",
+        "formula": "=H3/I3"
+      },
+      {
+        "cell": "D4",
+        "formula": "=C4-C3"
+      },
+      {
+        "cell": "E4",
+        "formula": "=AVERAGE(D4:D7)"
+      },
+      {
+        "cell": "J4",
+        "formula": "=H4/I4"
+      },
+      {
+        "cell": "D5",
+        "formula": "=C5-C4"
+      },
+      {
+        "cell": "J5",
+        "formula": "=H5/I5"
+      },
+      {
+        "cell": "D6",
+        "formula": "=C6-C5"
+      },
+      {
+        "cell": "J6",
+        "formula": "=H6/I6"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 308,
+    "span_only_minute_offset_origins_30min_history_30min_future": 26,
+    "has_60min_span": true,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "77f664aeef747f4ed34d0467c42dfa176721e8658a6bacd9fe1c07c6c193088f"
+  },
+  {
+    "filename": "60kpa-1-滤饼.xlsx",
+    "relative_path": "raw_filtration/60kpa/60kpa-1-滤饼.xlsx",
+    "pressure_label_kpa": 60,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "滤饼",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 64,
+    "columns": 3,
+    "timestamp_rows": 63,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 03:04:16",
+    "last_time": "2017-12-16 03:09:24",
+    "duration_seconds": 308.0,
+    "duration_minutes": 5.133333333333334,
+    "step_seconds_counts": {
+      "4.0": 3,
+      "5.0": 58,
+      "6.0": 1
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 63,
+    "balance_missing_count": 0,
+    "balance_first": 0.30000000000000004,
+    "balance_last": 59.3,
+    "balance_decreases": 0,
+    "formula_cell_count": 63,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "b3522f24fa39ce64eca7fe64bb466435aa562faf08b324cac77e95f0eb69ea78"
+  },
+  {
+    "filename": "60kpa-1-膜孔.xlsx",
+    "relative_path": "raw_filtration/60kpa/60kpa-1-膜孔.xlsx",
+    "pressure_label_kpa": 60,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "膜孔",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 38,
+    "columns": 3,
+    "timestamp_rows": 37,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 03:11:50",
+    "last_time": "2017-12-16 03:14:49",
+    "duration_seconds": 179.0,
+    "duration_minutes": 2.9833333333333334,
+    "step_seconds_counts": {
+      "4.0": 2,
+      "5.0": 33,
+      "6.0": 1
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 37,
+    "balance_missing_count": 0,
+    "balance_first": 1.1,
+    "balance_last": 79,
+    "balance_decreases": 0,
+    "formula_cell_count": 36,
+    "formula_examples": [
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      },
+      {
+        "cell": "C14",
+        "formula": "=B14-B13"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "6e60837367777f947ae6c7f2046fa55c52191811f903ca2fe3bd676035b3db7f"
+  },
+  {
+    "filename": "60kpa-2-恢复.xlsx",
+    "relative_path": "raw_filtration/60kpa/60kpa-2-恢复.xlsx",
+    "pressure_label_kpa": 60,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "恢复",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 46,
+    "columns": 3,
+    "timestamp_rows": 45,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 03:20:16",
+    "last_time": "2017-12-16 03:23:55",
+    "duration_seconds": 219.0,
+    "duration_minutes": 3.65,
+    "step_seconds_counts": {
+      "4.0": 1,
+      "5.0": 43
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 5.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 45,
+    "balance_missing_count": 0,
+    "balance_first": 0.1,
+    "balance_last": 91.7,
+    "balance_decreases": 0,
+    "formula_cell_count": 45,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "018c36cb6cf1080c474abc9b632bd4a95bead99e7598326a69cc456c004f495b"
+  },
+  {
+    "filename": "60kpa-2-污染.xlsx",
+    "relative_path": "raw_filtration/60kpa/60kpa-2-污染.xlsx",
+    "pressure_label_kpa": 60,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 990,
+    "columns": 11,
+    "timestamp_rows": 990,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 01:28:01",
+    "last_time": "2017-12-16 02:49:52",
+    "duration_seconds": 4911.0,
+    "duration_minutes": 81.85,
+    "step_seconds_counts": {
+      "4.0": 50,
+      "5.0": 923,
+      "6.0": 16
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 990,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 960.1,
+    "balance_decreases": 0,
+    "formula_cell_count": 1055,
+    "formula_examples": [
+      {
+        "cell": "I1",
+        "formula": "=G1/H1"
+      },
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "I2",
+        "formula": "=G2/H2"
+      },
+      {
+        "cell": "I3",
+        "formula": "=G3/H3"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "D4",
+        "formula": "=AVERAGE(C4:C6)"
+      },
+      {
+        "cell": "I4",
+        "formula": "=G4/H4"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "I5",
+        "formula": "=G5/H5"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "I6",
+        "formula": "=G6/H6"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 264,
+    "span_only_minute_offset_origins_30min_history_30min_future": 22,
+    "has_60min_span": true,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "e72f86bfd49c0564616ccb3318bd2071c49e2be2c225cfe69f3b1c5cecf6f08e"
+  },
+  {
+    "filename": "80kpa-1-污染.xlsx",
+    "relative_path": "raw_filtration/80kpa/80kpa-1-污染.xlsx",
+    "pressure_label_kpa": 80,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 793,
+    "columns": 12,
+    "timestamp_rows": 792,
+    "time_column": "B",
+    "balance_column": "C",
+    "first_time": "2017-12-16 03:32:10",
+    "last_time": "2017-12-16 04:37:41",
+    "duration_seconds": 3931.0,
+    "duration_minutes": 65.51666666666667,
+    "step_seconds_counts": {
+      "4.0": 38,
+      "5.0": 739,
+      "6.0": 14
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 792,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 919.7,
+    "balance_decreases": 2,
+    "formula_cell_count": 850,
+    "formula_examples": [
+      {
+        "cell": "D2",
+        "formula": "=C2-C1"
+      },
+      {
+        "cell": "E4",
+        "formula": "=AVERAGE(D3:D6)"
+      },
+      {
+        "cell": "F5",
+        "formula": "=A5*5"
+      },
+      {
+        "cell": "D6",
+        "formula": "=C6-C5"
+      },
+      {
+        "cell": "D7",
+        "formula": "=C7-C6"
+      },
+      {
+        "cell": "E7",
+        "formula": "=AVERAGE(D6:D8)"
+      },
+      {
+        "cell": "F7",
+        "formula": "=A7*5"
+      },
+      {
+        "cell": "D8",
+        "formula": "=C8-C7"
+      },
+      {
+        "cell": "D9",
+        "formula": "=C9-C8"
+      },
+      {
+        "cell": "E9",
+        "formula": "=AVERAGE(D8:D10)"
+      },
+      {
+        "cell": "F9",
+        "formula": "=A9*5"
+      },
+      {
+        "cell": "D10",
+        "formula": "=C10-C9"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 66,
+    "span_only_minute_offset_origins_30min_history_30min_future": 6,
+    "has_60min_span": true,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "e83a47ae60abf3841f5db3175c4152d767f554e7066e15e931d15d5170c5d9fa"
+  },
+  {
+    "filename": "80kpa-1-滤饼.xlsx",
+    "relative_path": "raw_filtration/80kpa/80kpa-1-滤饼.xlsx",
+    "pressure_label_kpa": 80,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "滤饼",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 67,
+    "columns": 3,
+    "timestamp_rows": 66,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 04:41:40",
+    "last_time": "2017-12-16 04:47:03",
+    "duration_seconds": 323.0,
+    "duration_minutes": 5.383333333333334,
+    "step_seconds_counts": {
+      "4.0": 4,
+      "5.0": 59,
+      "6.0": 2
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 66,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 76.6,
+    "balance_decreases": 0,
+    "formula_cell_count": 65,
+    "formula_examples": [
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      },
+      {
+        "cell": "C14",
+        "formula": "=B14-B13"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "488f3684e208c3f6159cc4d6227e38a5e47946651aa8296c93adb5b3c3bfc2fc"
+  },
+  {
+    "filename": "80kpa-1-膜孔.xlsx",
+    "relative_path": "raw_filtration/80kpa/80kpa-1-膜孔.xlsx",
+    "pressure_label_kpa": 80,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "膜孔",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 37,
+    "columns": 3,
+    "timestamp_rows": 36,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 04:49:30",
+    "last_time": "2017-12-16 04:52:23",
+    "duration_seconds": 173.0,
+    "duration_minutes": 2.8833333333333333,
+    "step_seconds_counts": {
+      "4.0": 2,
+      "5.0": 33
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 5.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 36,
+    "balance_missing_count": 0,
+    "balance_first": 0.6,
+    "balance_last": 108,
+    "balance_decreases": 0,
+    "formula_cell_count": 36,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "00e1ea1e2b54dc04c7f2348d77202153b03654960088004307623324fbea2577"
+  },
+  {
+    "filename": "80kpa-2-恢复.xlsx",
+    "relative_path": "raw_filtration/80kpa/80kpa-2-恢复.xlsx",
+    "pressure_label_kpa": 80,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "恢复",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 29,
+    "columns": 3,
+    "timestamp_rows": 28,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 04:57:47",
+    "last_time": "2017-12-16 05:00:02",
+    "duration_seconds": 135.0,
+    "duration_minutes": 2.25,
+    "step_seconds_counts": {
+      "5.0": 27
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 5.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 28,
+    "balance_missing_count": 0,
+    "balance_first": 4,
+    "balance_last": 121.1,
+    "balance_decreases": 0,
+    "formula_cell_count": 28,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "b7d8be2578bd6bfd42e676881bab44dc326bd11fc34423ed08eb56029761def6"
+  },
+  {
+    "filename": "80kpa-2-污染.xlsx",
+    "relative_path": "raw_filtration/80kpa/80kpa-2-污染.xlsx",
+    "pressure_label_kpa": 80,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 746,
+    "columns": 12,
+    "timestamp_rows": 746,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 03:32:10",
+    "last_time": "2017-12-16 04:33:50",
+    "duration_seconds": 3700.0,
+    "duration_minutes": 61.666666666666664,
+    "step_seconds_counts": {
+      "4.0": 34,
+      "5.0": 702,
+      "6.0": 9
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 746,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 927.2,
+    "balance_decreases": 0,
+    "formula_cell_count": 812,
+    "formula_examples": [
+      {
+        "cell": "I1",
+        "formula": "=G1/H1"
+      },
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "I2",
+        "formula": "=G2/H2"
+      },
+      {
+        "cell": "I3",
+        "formula": "=G3/H3"
+      },
+      {
+        "cell": "D4",
+        "formula": "=AVERAGE(C3:C5)"
+      },
+      {
+        "cell": "I4",
+        "formula": "=G4/H4"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "I5",
+        "formula": "=G5/H5"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "D6",
+        "formula": "=AVERAGE(C4:C6)"
+      },
+      {
+        "cell": "I6",
+        "formula": "=G6/H6"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 20,
+    "span_only_minute_offset_origins_30min_history_30min_future": 2,
+    "has_60min_span": true,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "9cb8f893c6af12e12dd9c562edf83a23e4fa267818dfb9ac77fe6900f7682d46"
+  },
+  {
+    "filename": "100kpa-1-污染.xlsx",
+    "relative_path": "raw_filtration/100kpa/100kpa-1-污染.xlsx",
+    "pressure_label_kpa": 100,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 586,
+    "columns": 13,
+    "timestamp_rows": 586,
+    "time_column": "B",
+    "balance_column": "C",
+    "first_time": "2017-12-16 07:48:14",
+    "last_time": "2017-12-16 08:36:42",
+    "duration_seconds": 2908.0,
+    "duration_minutes": 48.46666666666667,
+    "step_seconds_counts": {
+      "4.0": 25,
+      "5.0": 552,
+      "6.0": 8
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 586,
+    "balance_missing_count": 0,
+    "balance_first": 1,
+    "balance_last": 919.4,
+    "balance_decreases": 0,
+    "formula_cell_count": 681,
+    "formula_examples": [
+      {
+        "cell": "J1",
+        "formula": "=H1/I1"
+      },
+      {
+        "cell": "J2",
+        "formula": "=H2/I2"
+      },
+      {
+        "cell": "D3",
+        "formula": "=C3-C2"
+      },
+      {
+        "cell": "E3",
+        "formula": "=AVERAGE(D2:D4)"
+      },
+      {
+        "cell": "F3",
+        "formula": "=A3*5"
+      },
+      {
+        "cell": "J3",
+        "formula": "=H3/I3"
+      },
+      {
+        "cell": "D4",
+        "formula": "=C4-C3"
+      },
+      {
+        "cell": "J4",
+        "formula": "=H4/I4"
+      },
+      {
+        "cell": "D5",
+        "formula": "=C5-C4"
+      },
+      {
+        "cell": "E5",
+        "formula": "=AVERAGE(D4:D5)"
+      },
+      {
+        "cell": "F5",
+        "formula": "=A5*5"
+      },
+      {
+        "cell": "J5",
+        "formula": "=H5/I5"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "938e6558598cd5f55c4c15bd847f8b9efce2aa330875f8f830ca1dc45323b1f1"
+  },
+  {
+    "filename": "100kpa-1-滤饼.xlsx",
+    "relative_path": "raw_filtration/100kpa/100kpa-1-滤饼.xlsx",
+    "pressure_label_kpa": 100,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "滤饼",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 55,
+    "columns": 3,
+    "timestamp_rows": 54,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 08:40:41",
+    "last_time": "2017-12-16 08:45:05",
+    "duration_seconds": 264.0,
+    "duration_minutes": 4.4,
+    "step_seconds_counts": {
+      "4.0": 1,
+      "5.0": 52
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 5.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 54,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 63.5,
+    "balance_decreases": 0,
+    "formula_cell_count": 53,
+    "formula_examples": [
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      },
+      {
+        "cell": "C14",
+        "formula": "=B14-B13"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "a85170bed82a7ed7d29a069b183b21ad66d7bba554de014f660d4c102b0d586f"
+  },
+  {
+    "filename": "100kpa-1-膜孔.xlsx",
+    "relative_path": "raw_filtration/100kpa/100kpa-1-膜孔.xlsx",
+    "pressure_label_kpa": 100,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "膜孔",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 24,
+    "columns": 3,
+    "timestamp_rows": 23,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 08:48:27",
+    "last_time": "2017-12-16 08:50:17",
+    "duration_seconds": 110.0,
+    "duration_minutes": 1.8333333333333333,
+    "step_seconds_counts": {
+      "5.0": 22
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 5.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 23,
+    "balance_missing_count": 0,
+    "balance_first": 1.1,
+    "balance_last": 107.9,
+    "balance_decreases": 0,
+    "formula_cell_count": 23,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "ccaa9653410c719ac76d3306eafaf5adad4ab568e4aa6c81c754c547309776d6"
+  },
+  {
+    "filename": "100kpa-2-恢复.xlsx",
+    "relative_path": "raw_filtration/100kpa/100kpa-2-恢复.xlsx",
+    "pressure_label_kpa": 100,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "恢复",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 24,
+    "columns": 3,
+    "timestamp_rows": 23,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 08:55:23",
+    "last_time": "2017-12-16 08:57:13",
+    "duration_seconds": 110.0,
+    "duration_minutes": 1.8333333333333333,
+    "step_seconds_counts": {
+      "5.0": 22
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 5.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 23,
+    "balance_missing_count": 0,
+    "balance_first": 1.6,
+    "balance_last": 111.8,
+    "balance_decreases": 0,
+    "formula_cell_count": 23,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "d23a6607a47b1a92c18f0e5d64b58a296509314ca89de019b7d71c227f016cf7"
+  },
+  {
+    "filename": "100kpa-2-污染.xlsx",
+    "relative_path": "raw_filtration/100kpa/100kpa-2-污染.xlsx",
+    "pressure_label_kpa": 100,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 587,
+    "columns": 12,
+    "timestamp_rows": 587,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 07:48:15",
+    "last_time": "2017-12-16 08:36:44",
+    "duration_seconds": 2909.0,
+    "duration_minutes": 48.483333333333334,
+    "step_seconds_counts": {
+      "4.0": 28,
+      "5.0": 551,
+      "6.0": 7
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 587,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 917.8,
+    "balance_decreases": 0,
+    "formula_cell_count": 654,
+    "formula_examples": [
+      {
+        "cell": "I1",
+        "formula": "=G1/H1"
+      },
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "I2",
+        "formula": "=G2/H2"
+      },
+      {
+        "cell": "I3",
+        "formula": "=G3/H3"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "D4",
+        "formula": "=AVERAGE(C3:C7)"
+      },
+      {
+        "cell": "I4",
+        "formula": "=G4/H4"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "D5",
+        "formula": "=AVERAGE(C5)"
+      },
+      {
+        "cell": "I5",
+        "formula": "=G5/H5"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "D6",
+        "formula": "=AVERAGE(C5:C7)"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "18e3bef9427ff4affea296835b140d37fc2e3dc89bf4dd4826a81619a47122fa"
+  },
+  {
+    "filename": "150kpa-1-污染.xlsx",
+    "relative_path": "raw_filtration/150kpa/150kpa-1-污染.xlsx",
+    "pressure_label_kpa": 150,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 443,
+    "columns": 17,
+    "timestamp_rows": 443,
+    "time_column": "B",
+    "balance_column": "C",
+    "first_time": "2017-12-16 13:06:04",
+    "last_time": "2017-12-16 13:42:41",
+    "duration_seconds": 2197.0,
+    "duration_minutes": 36.61666666666667,
+    "step_seconds_counts": {
+      "4.0": 19,
+      "5.0": 417,
+      "6.0": 6
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 443,
+    "balance_missing_count": 0,
+    "balance_first": 0.2,
+    "balance_last": 900.7,
+    "balance_decreases": 0,
+    "formula_cell_count": 533,
+    "formula_examples": [
+      {
+        "cell": "M1",
+        "formula": "=K1/L1"
+      },
+      {
+        "cell": "D2",
+        "formula": "=C2-C1"
+      },
+      {
+        "cell": "M2",
+        "formula": "=K2/L2"
+      },
+      {
+        "cell": "D3",
+        "formula": "=C3-C2"
+      },
+      {
+        "cell": "F3",
+        "formula": "=A3*5"
+      },
+      {
+        "cell": "M3",
+        "formula": "=K3/L3"
+      },
+      {
+        "cell": "D4",
+        "formula": "=C4-C3"
+      },
+      {
+        "cell": "F4",
+        "formula": "=A4*5"
+      },
+      {
+        "cell": "M4",
+        "formula": "=K4/L4"
+      },
+      {
+        "cell": "D5",
+        "formula": "=C5-C4"
+      },
+      {
+        "cell": "F5",
+        "formula": "=A5*5"
+      },
+      {
+        "cell": "M5",
+        "formula": "=K5/L5"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "7bc6fa9df026a062359b6d0195cc6655db1682bd0f8a00bfc32f00a192aac813"
+  },
+  {
+    "filename": "150kpa-1-滤饼.xlsx",
+    "relative_path": "raw_filtration/150kpa/150kpa-1-滤饼.xlsx",
+    "pressure_label_kpa": 150,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "滤饼",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 54,
+    "columns": 3,
+    "timestamp_rows": 53,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 13:45:58",
+    "last_time": "2017-12-16 13:50:17",
+    "duration_seconds": 259.0,
+    "duration_minutes": 4.316666666666666,
+    "step_seconds_counts": {
+      "4.0": 2,
+      "5.0": 49,
+      "6.0": 1
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 53,
+    "balance_missing_count": 0,
+    "balance_first": 0,
+    "balance_last": 72.5,
+    "balance_decreases": 0,
+    "formula_cell_count": 52,
+    "formula_examples": [
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      },
+      {
+        "cell": "C14",
+        "formula": "=B14-B13"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "4367839e895acdd00f722e2a5593206f4c4bd5e8d75971766dfd5d617a7a8205"
+  },
+  {
+    "filename": "150kpa-1-膜孔.xlsx",
+    "relative_path": "raw_filtration/150kpa/150kpa-1-膜孔.xlsx",
+    "pressure_label_kpa": 150,
+    "filename_number_not_confirmed_replicate": 1,
+    "stage_filename": "膜孔",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 17,
+    "columns": 3,
+    "timestamp_rows": 16,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 13:53:10",
+    "last_time": "2017-12-16 13:54:25",
+    "duration_seconds": 75.0,
+    "duration_minutes": 1.25,
+    "step_seconds_counts": {
+      "5.0": 15
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 5.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 16,
+    "balance_missing_count": 0,
+    "balance_first": 1.5,
+    "balance_last": 99.6,
+    "balance_decreases": 0,
+    "formula_cell_count": 16,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "d0b57fc447c5170d4f760ca825c4988b7170bf3a52f2708fb897f73d61f791f0"
+  },
+  {
+    "filename": "150kpa-2-恢复.xlsx",
+    "relative_path": "raw_filtration/150kpa/150kpa-2-恢复.xlsx",
+    "pressure_label_kpa": 150,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "恢复",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 21,
+    "columns": 3,
+    "timestamp_rows": 20,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 14:01:16",
+    "last_time": "2017-12-16 14:02:50",
+    "duration_seconds": 94.0,
+    "duration_minutes": 1.5666666666666667,
+    "step_seconds_counts": {
+      "4.0": 2,
+      "5.0": 16,
+      "6.0": 1
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 20,
+    "balance_missing_count": 0,
+    "balance_first": 2.2,
+    "balance_last": 131.1,
+    "balance_decreases": 0,
+    "formula_cell_count": 20,
+    "formula_examples": [
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      },
+      {
+        "cell": "C8",
+        "formula": "=B8-B7"
+      },
+      {
+        "cell": "C9",
+        "formula": "=B9-B8"
+      },
+      {
+        "cell": "C10",
+        "formula": "=B10-B9"
+      },
+      {
+        "cell": "C11",
+        "formula": "=B11-B10"
+      },
+      {
+        "cell": "C12",
+        "formula": "=B12-B11"
+      },
+      {
+        "cell": "C13",
+        "formula": "=B13-B12"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "2fdb6d1b661a784e003ec1d6891574d0be37186f4b4b6c872aa2bc66493f3c25"
+  },
+  {
+    "filename": "150kpa-2-污染.xlsx",
+    "relative_path": "raw_filtration/150kpa/150kpa-2-污染.xlsx",
+    "pressure_label_kpa": 150,
+    "filename_number_not_confirmed_replicate": 2,
+    "stage_filename": "污染",
+    "sheet": "电子天平输出",
+    "sheet_count": 1,
+    "rows": 443,
+    "columns": 15,
+    "timestamp_rows": 443,
+    "time_column": "A",
+    "balance_column": "B",
+    "first_time": "2017-12-16 13:06:06",
+    "last_time": "2017-12-16 13:42:41",
+    "duration_seconds": 2195.0,
+    "duration_minutes": 36.583333333333336,
+    "step_seconds_counts": {
+      "4.0": 20,
+      "5.0": 417,
+      "6.0": 5
+    },
+    "median_step_seconds": 5.0,
+    "max_step_seconds": 6.0,
+    "nonpositive_steps": 0,
+    "duplicate_timestamps": 0,
+    "balance_numeric_count": 443,
+    "balance_missing_count": 0,
+    "balance_first": 0.9,
+    "balance_last": 923.2,
+    "balance_decreases": 0,
+    "formula_cell_count": 502,
+    "formula_examples": [
+      {
+        "cell": "I1",
+        "formula": "=G1/H1"
+      },
+      {
+        "cell": "C2",
+        "formula": "=B2-B1"
+      },
+      {
+        "cell": "I2",
+        "formula": "=G2/H2"
+      },
+      {
+        "cell": "C3",
+        "formula": "=B3-B2"
+      },
+      {
+        "cell": "I3",
+        "formula": "=G3/H3"
+      },
+      {
+        "cell": "C4",
+        "formula": "=B4-B3"
+      },
+      {
+        "cell": "I4",
+        "formula": "=G4/H4"
+      },
+      {
+        "cell": "C5",
+        "formula": "=B5-B4"
+      },
+      {
+        "cell": "I5",
+        "formula": "=G5/H5"
+      },
+      {
+        "cell": "C6",
+        "formula": "=B6-B5"
+      },
+      {
+        "cell": "I6",
+        "formula": "=G6/H6"
+      },
+      {
+        "cell": "C7",
+        "formula": "=B7-B6"
+      }
+    ],
+    "span_only_native_origins_30min_history_30min_future": 0,
+    "span_only_minute_offset_origins_30min_history_30min_future": 0,
+    "has_60min_span": false,
+    "no_gap_over_10s_and_monotonic": true,
+    "pressure_measurement_column_verified": false,
+    "flow_measurement_column_verified": false,
+    "mass_or_volume_unit_verified": false,
+    "membrane_area_verified": false,
+    "sha256": "09102b0d48f2db201f630ff2c325375f55e08d571cfe5211e2eb2b606557aa7e"
+  }
+]

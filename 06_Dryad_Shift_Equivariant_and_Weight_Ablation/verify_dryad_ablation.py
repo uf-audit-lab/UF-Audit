@@ -23,7 +23,7 @@ def main() -> int:
     # 1. Exact agreement with 04_Figure_Source_Data_CSV
     assert ab.equals(pd.read_csv(CSV4 / "Supplementary_TableS20_Dryad_Shift_Equivariant_Weight_Ablation.csv")), "TableS20 CSV mismatch"
     assert al.equals(pd.read_csv(CSV4 / "Supplementary_TableS21_Dryad_Overpressure_Alarm_Reliability.csv")), "TableS21 CSV mismatch"
-    assert qt.equals(pd.read_csv(CSV4 / "Figure6ab_Dryad_Synthetic_Quantization_Curve.csv")), "Figure6ab quantization CSV mismatch"
+    assert qt.equals(pd.read_csv(CSV4 / "Figure7ab_Dryad_Synthetic_Quantization_Curve.csv")), "Figure7ab quantization CSV mismatch"
     mh4 = pd.read_csv(CSV4 / "Masked_HMean_CrossPlant_Audit.csv")
     mh4_dry = mh4[mh4["system"] == "Dryad_SWRO_UF"].drop(columns=["system", "unit"]).reset_index(drop=True)
     assert mh4_dry.shape == mh.shape, "Masked_HMean Dryad shape mismatch"

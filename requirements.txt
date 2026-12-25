@@ -1,10 +1,7 @@
-# Dependencies for UF-Audit v1.0 (installable uf_audit package + Modules 01-07).
-# Compatible with Python >= 3.10 (tested on Python 3.12 and 3.14).
 numpy>=1.26
 pandas>=2.0
 openpyxl>=3.1
 scikit-learn>=1.4
 xgboost>=2.0
-
-# Optional accelerator for end-to-end GRU retraining (--recompute in Module 06):
-# numba>=0.59
+matplotlib>=3.8
+# Optional (accelerates --recompute GRU retraining in Module 06): numba>=0.59

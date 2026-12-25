@@ -26,7 +26,7 @@ def main() -> int:
     # 1. Exact agreement with 04_Figure_Source_Data_CSV
     assert ab.equals(pd.read_csv(CSV4 / "Local_SiC_Uniform_DeltaL1_Ablation.csv")), "Local ablation CSV mismatch"
     assert al.equals(pd.read_csv(CSV4 / "Local_SiC_October_Threshold_Reliability.csv")), "Local threshold CSV mismatch"
-    assert hd.equals(pd.read_csv(CSV4 / "Figure6d_Local_SiC_Unit_Design_Tradeoff.csv")), "Figure6d CSV mismatch"
+    assert hd.equals(pd.read_csv(CSV4 / "Figure7d_Local_SiC_Unit_Design_Tradeoff.csv")), "Figure7d CSV mismatch"
     assert wf.equals(pd.read_csv(CSV4 / "Figure1a_Local_Representative_Waveforms_6h.csv")), "Figure1a CSV mismatch"
 
     # 2. Cross-file consistency between local_within_stage_r2_check.csv and local_sic_uniform_ablation.csv (ALL models incl. Causal RLS!)

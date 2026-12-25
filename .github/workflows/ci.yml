@@ -33,5 +33,8 @@ jobs:
       - name: Run full 11/11 manuscript & package verification CLI
         run: python uf_audit_cli.py --verify-all
 
-      - name: Run live external-plant audit on bundled CC0 14-day demo CSV
-        run: uf-audit audit --input examples/demo_dryad_14d.csv --output-dir ./ci_demo_out --pressure-col pressure --flow-col flow
+      - name: Run live cross-process CLI demos with --plot (Dryad SWRO-UF + Anaerobic DM)
+        run: |
+          uf-audit audit --input examples/demo_dryad_uf.csv --output-dir ./ci_demo_dryad --pressure-col pressure --flow-col flow --plot
+          uf-audit audit --input examples/demo_anaerobic_dm.csv --output-dir ./ci_demo_dm --pressure-col pressure --p-cut 0.0 --plot
+          uf-audit audit --input examples/demo_anaerobic_dm.csv --output-dir ./ci_demo_dm_5min --pressure-col pressure --p-cut 0.0 --freq 5min --horizon 30

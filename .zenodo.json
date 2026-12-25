@@ -1,7 +1,7 @@
 {
   "title": "UF-Audit: Causal benchmarking protocols, sensing-resolution bounds, and adaptive conformal early warning for pressurized ultrafiltration monitoring",
   "upload_type": "software",
-  "description": "UF-Audit v1.0.0 is an open-source Python software package, CLI, and reproducible benchmark archive accompanying the Environmental Modelling & Software manuscript. It provides strict 1-min NaN-preserving SCADA/PLC timestamp alignment, 256-bin Otsu active-filtration masking, ordered A->B->C censoring leakage audits, analytical PLC quantization and analog noise SNR bounds, causal linear/state-space/ML forecasting baselines (Active-Masked 30-Lag NLinear, 1D Damped Kalman, shift-equivariant DeltaP-L1 models), and ANSI/ISA-18.2 hysteresis-deadband and delayed online Adaptive Conformal Inference (ACI) early-warning audits.",
+  "description": "UF-Audit v1.1.0 is an open-source Python software package, CLI, interactive Jupyter tutorial, and 33-CSV reproducible benchmark archive accompanying the Environmental Modelling & Software manuscript. It provides arbitrary-frequency (--freq) NaN-preserving SCADA/PLC alignment, 256-bin Otsu active-cycle masking, unified purge-enforced chronological evaluation, ordered A->B->C censoring leakage audits, analytical PLC quantization and analog-noise SNR bounds (Eq. 12), reusable forecasting models (ActiveMaskedNLinear, DampedKalmanFilter1D, DeltaPL1XGBoost, LeakyCausalRLS, and scikit-learn custom-estimator plugins), ANSI/ISA-18.2 hysteresis-deadband and delayed online Adaptive Conformal Inference (ACI) early-warning audits, and automated 4-panel diagnostic plotting (--plot).",
   "creators": [
     {
       "name": "Chen, Chunlin",
