@@ -1,14 +1,16 @@
 # UF-Audit (v1.0) — Open-Source Ultrafiltration Benchmarking Software & Source Data Archive (*Environmental Modelling & Software*)
 
 [![UF-Audit CI](https://github.com/uf-audit-lab/UF-Audit/actions/workflows/ci.yml/badge.svg)](https://github.com/uf-audit-lab/UF-Audit/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25623589.svg)](https://doi.org/10.5281/zenodo.25623589)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10–3.14](https://img.shields.io/badge/Python-3.10--3.14-3776AB.svg)](pyproject.toml)
 
 **Manuscript Title:** UF-Audit: Causal benchmarking protocols, sensing-resolution bounds, and adaptive conformal early warning for pressurized ultrafiltration monitoring
 
 ## 1. Software Overview & Mandatory EMS Metadata
-- **Name of software:** `UF-Audit` (v1.0; installable Python package `uf_audit`)
+- **Name of software:** `UF-Audit` (v1.0.0; installable Python package `uf_audit`)
 - **Repository:** https://github.com/uf-audit-lab/UF-Audit
+- **Permanent Zenodo Archive (v1.0.0):** https://doi.org/10.5281/zenodo.25623589 (concept DOI: `10.5281/zenodo.25623588`)
 - **Developers:** Chunlin Chen, Shui Liu, Xin Yang, Jundong Zhao, Bifan Liang, Yuqian Zeng, Weichen Zeng, and Yunan Gao (Foshan University)
 - **Contact:** Yunan Gao (`gaoyunan@fosu.edu.cn`)
 - **Year first available:** 2026
