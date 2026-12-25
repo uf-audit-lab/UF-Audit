@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "checks": [
+    {
+      "table": "group_and_fold_contributions.csv",
+      "status": "PASS",
+      "rows": 144,
+      "columns": 27,
+      "numeric_cells_compared": 2480,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "fold_contributions.csv",
+      "status": "PASS",
+      "rows": 20,
+      "columns": 16,
+      "numeric_cells_compared": 176,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "paired_difference_totals.csv",
+      "status": "PASS",
+      "rows": 4,
+      "columns": 8,
+      "numeric_cells_compared": 20,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "count_duration_crosswalk.csv",
+      "status": "PASS",
+      "rows": 9,
+      "columns": 7,
+      "numeric_cells_compared": 36,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "nine_variant_rankings",
+      "status": "PASS",
+      "rows": 864,
+      "columns": 11,
+      "numeric_cells_compared": 4320,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "primary_summary_full.csv",
+      "status": "PASS",
+      "rows": 18,
+      "columns": 15,
+      "numeric_cells_compared": 234,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "primary_summary_all9_common.csv",
+      "status": "PASS",
+      "rows": 18,
+      "columns": 18,
+      "numeric_cells_compared": 288,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    }
+  ],
+  "sum_identities_checked": 168,
+  "maximum_sum_residual": 1.7763568394002505e-15,
+  "maximum_reference_absolute_difference": 0.0,
+  "scope": "Contributions recomputed from episode-level sufficient statistics; nine-variant ranks and formatted common/full-pool summaries recomputed from saved aggregate scores and coverage. No resegmentation, origin membership reconstruction, prediction generation, gate-grid reconstruction, model fitting, or full end-to-end replication.",
+  "new_model_fits": 0,
+  "local_pointwise_data_read": false,
+  "new_segmentation_computed": false,
+  "deidentified_aggregate_package": true
+}

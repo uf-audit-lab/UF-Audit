@@ -1,0 +1,216 @@
+{
+  "status": "PASS",
+  "artifact_status": "reconstructed deterministic split memberships matching saved SHA-256 receipts",
+  "configurations_verified": 96,
+  "original_set_hashes_verified": 192,
+  "matrix_files": [
+    {
+      "file": "local_window1_point30_reconstructed_membership.csv.gz",
+      "sha256": "76a67df2e906df0d729ff988f500fd18eaa423ab0e083e6aaf3b2cb521b176ce",
+      "source": "local",
+      "window": 1,
+      "target": "point30",
+      "rows": 7604,
+      "past_pool_rows": 4970,
+      "subsequent_rows": 2634,
+      "primary_subsequent_rows": 2634,
+      "original_outer_pool_ids_sha256": "a0b8439fe850cdea3de9d724c1a72fb604e7658cf437866883e42ebfb5ca4f52",
+      "original_outer_subsequent_ids_sha256": "11dd6eeab99670559d4b8e7b2bde022f7a0c426f61d7d542752a16dcc49baae3"
+    },
+    {
+      "file": "local_window1_mean30_reconstructed_membership.csv.gz",
+      "sha256": "c02599646b37e2d1c091c625481b04cfb1933fbe64362971c3be7f1bf77de826",
+      "source": "local",
+      "window": 1,
+      "target": "mean30",
+      "rows": 7604,
+      "past_pool_rows": 4970,
+      "subsequent_rows": 2634,
+      "primary_subsequent_rows": 2634,
+      "original_outer_pool_ids_sha256": "a0b8439fe850cdea3de9d724c1a72fb604e7658cf437866883e42ebfb5ca4f52",
+      "original_outer_subsequent_ids_sha256": "11dd6eeab99670559d4b8e7b2bde022f7a0c426f61d7d542752a16dcc49baae3"
+    },
+    {
+      "file": "local_window2_point30_reconstructed_membership.csv.gz",
+      "sha256": "7d000d2e7efd136d3c82e809713d8da30c612b6f509312a2e0ad6064fe006cba",
+      "source": "local",
+      "window": 2,
+      "target": "point30",
+      "rows": 10282,
+      "past_pool_rows": 8977,
+      "subsequent_rows": 1305,
+      "primary_subsequent_rows": 1283,
+      "original_outer_pool_ids_sha256": "2801edf2f2e6289f3d6e66a4f1a6095e6a297627c4cd54a7e2d81aabb5e82ecd",
+      "original_outer_subsequent_ids_sha256": "a3540cc17784d8f2bbac41335c5fc6ffa6dffa68afe1dadc3d33694aec268324"
+    },
+    {
+      "file": "local_window2_mean30_reconstructed_membership.csv.gz",
+      "sha256": "03126629a95f6704cc767717bea6a07edefc903badeb59c625aed946ffe08b67",
+      "source": "local",
+      "window": 2,
+      "target": "mean30",
+      "rows": 10282,
+      "past_pool_rows": 8977,
+      "subsequent_rows": 1305,
+      "primary_subsequent_rows": 1283,
+      "original_outer_pool_ids_sha256": "2801edf2f2e6289f3d6e66a4f1a6095e6a297627c4cd54a7e2d81aabb5e82ecd",
+      "original_outer_subsequent_ids_sha256": "a3540cc17784d8f2bbac41335c5fc6ffa6dffa68afe1dadc3d33694aec268324"
+    },
+    {
+      "file": "local_window3_point30_reconstructed_membership.csv.gz",
+      "sha256": "c563c106a2799425555dec1cdc4c6c4400f4895c2e4069dcf04642a398ac7d08",
+      "source": "local",
+      "window": 3,
+      "target": "point30",
+      "rows": 13108,
+      "past_pool_rows": 11785,
+      "subsequent_rows": 1323,
+      "primary_subsequent_rows": 1283,
+      "original_outer_pool_ids_sha256": "29bd0e1412b751ea2ccd0772dd3fc73b36b34e7c07e197a4785bc409b702a1a8",
+      "original_outer_subsequent_ids_sha256": "f58ebcae66a2d3873ffa84fa2c0142dfe8b390c75f96964877d702174170c2b8"
+    },
+    {
+      "file": "local_window3_mean30_reconstructed_membership.csv.gz",
+      "sha256": "2682644cd86a0007b46638eb897165593d7d10f98dbd8ed7dd46b0593ae952d5",
+      "source": "local",
+      "window": 3,
+      "target": "mean30",
+      "rows": 13108,
+      "past_pool_rows": 11785,
+      "subsequent_rows": 1323,
+      "primary_subsequent_rows": 1283,
+      "original_outer_pool_ids_sha256": "29bd0e1412b751ea2ccd0772dd3fc73b36b34e7c07e197a4785bc409b702a1a8",
+      "original_outer_subsequent_ids_sha256": "f58ebcae66a2d3873ffa84fa2c0142dfe8b390c75f96964877d702174170c2b8"
+    },
+    {
+      "file": "public_window1_point30_reconstructed_membership.csv.gz",
+      "sha256": "77f1b383a791fa8c507e683fbfa1d28df8b880735bdc543701f9af7bef67352d",
+      "source": "public",
+      "window": 1,
+      "target": "point30",
+      "rows": 19141,
+      "past_pool_rows": 8334,
+      "subsequent_rows": 10807,
+      "primary_subsequent_rows": 2988,
+      "original_outer_pool_ids_sha256": "b4375d251622f6a1cedca1ffe1b344e0b9b8c913294f1a45b0e2771c4fa06bbe",
+      "original_outer_subsequent_ids_sha256": "447cda78a95f8a298c8319f22f17ff384060c1c28f97071a93aca85bcccee131"
+    },
+    {
+      "file": "public_window1_mean30_reconstructed_membership.csv.gz",
+      "sha256": "1f40b91147f9005ce4b5643d5724835f66803bc584ba7c2b3f42841fea346dc6",
+      "source": "public",
+      "window": 1,
+      "target": "mean30",
+      "rows": 19141,
+      "past_pool_rows": 8334,
+      "subsequent_rows": 10807,
+      "primary_subsequent_rows": 2988,
+      "original_outer_pool_ids_sha256": "b4375d251622f6a1cedca1ffe1b344e0b9b8c913294f1a45b0e2771c4fa06bbe",
+      "original_outer_subsequent_ids_sha256": "447cda78a95f8a298c8319f22f17ff384060c1c28f97071a93aca85bcccee131"
+    },
+    {
+      "file": "public_window2_point30_reconstructed_membership.csv.gz",
+      "sha256": "9e1b5269ae00f3ad66bc16ef9511ea603c28f1428cdd68bb66229bdae875b89f",
+      "source": "public",
+      "window": 2,
+      "target": "point30",
+      "rows": 77716,
+      "past_pool_rows": 18779,
+      "subsequent_rows": 58937,
+      "primary_subsequent_rows": 28488,
+      "original_outer_pool_ids_sha256": "1a757fe9c333748aa82f1132dc5969dd598e4b2e077904f6bbd14e4bc887b423",
+      "original_outer_subsequent_ids_sha256": "d577a9a5e459fbbc9798d29056a7bc4e3df18ce7d507d777a5ff7cebbec9c2ba"
+    },
+    {
+      "file": "public_window2_mean30_reconstructed_membership.csv.gz",
+      "sha256": "3ada510bd62ceef507b9f528441b36f60069ea508489cce7522713aa31410692",
+      "source": "public",
+      "window": 2,
+      "target": "mean30",
+      "rows": 77716,
+      "past_pool_rows": 18779,
+      "subsequent_rows": 58937,
+      "primary_subsequent_rows": 28488,
+      "original_outer_pool_ids_sha256": "1a757fe9c333748aa82f1132dc5969dd598e4b2e077904f6bbd14e4bc887b423",
+      "original_outer_subsequent_ids_sha256": "d577a9a5e459fbbc9798d29056a7bc4e3df18ce7d507d777a5ff7cebbec9c2ba"
+    },
+    {
+      "file": "public_window3_point30_reconstructed_membership.csv.gz",
+      "sha256": "688588c49d7511c77d925f106e20f7d244c89bb5d239649759df112ea78ffb60",
+      "source": "public",
+      "window": 3,
+      "target": "point30",
+      "rows": 147975,
+      "past_pool_rows": 76002,
+      "subsequent_rows": 71973,
+      "primary_subsequent_rows": 39974,
+      "original_outer_pool_ids_sha256": "95fb7bac9996cf6162fa87d0f88e3155291ca39a49f5e2d751905767d3a4eb09",
+      "original_outer_subsequent_ids_sha256": "5fd708aac8f39fa88f399f1eb6fec54816eccdf94db55dca9e967af7868fffda"
+    },
+    {
+      "file": "public_window3_mean30_reconstructed_membership.csv.gz",
+      "sha256": "86641231cb9e8bdefc599a56a2d8655b16924d36045568f53fbb6189c937d4ce",
+      "source": "public",
+      "window": 3,
+      "target": "mean30",
+      "rows": 147975,
+      "past_pool_rows": 76002,
+      "subsequent_rows": 71973,
+      "primary_subsequent_rows": 39973,
+      "original_outer_pool_ids_sha256": "95fb7bac9996cf6162fa87d0f88e3155291ca39a49f5e2d751905767d3a4eb09",
+      "original_outer_subsequent_ids_sha256": "5fd708aac8f39fa88f399f1eb6fec54816eccdf94db55dca9e967af7868fffda"
+    }
+  ],
+  "source_identity": [
+    {
+      "relative_path": "cache/src/controlled_validation.py",
+      "sha256": "92b98b2593d8c436b2c0aa9a9a92aa61fc035a0e7019a7252905844bb90d29bc",
+      "bytes": 17923
+    },
+    {
+      "relative_path": "modeling/src/model_public.py",
+      "sha256": "bd3ce2874ba46342615b521731f6f17abb0b2fb0c076e7f5fe9897ef21776bf5",
+      "bytes": 36529
+    },
+    {
+      "relative_path": "modeling/protocol.json",
+      "sha256": "6504f8e73cea40dfa7c684e4f004387b950ace34fdfae2dac60b80e19c7409fb",
+      "bytes": 4339
+    },
+    {
+      "relative_path": "work/research/data/origin_manifest.csv.gz",
+      "sha256": "d372cec5c27597309af6fdbbb13e3a089daa2cc57279daea2e03299d6d335f36",
+      "bytes": 3003259
+    },
+    {
+      "relative_path": "work/research/data/run_file_audit.csv",
+      "sha256": "3c7fc6429b73e7fe3dd5efbc4ad949f094cbe963b2ffb741f42d1610fd5913c1",
+      "bytes": 9106
+    },
+    {
+      "relative_path": "work/research/config.json",
+      "sha256": "e0b20b84356b46d6aade25d446c662f5d78d5db872f5180fe4be9e8f59585a1c",
+      "bytes": 1582
+    },
+    {
+      "relative_path": "modeling/data/train_features.csv.gz",
+      "sha256": "e141f28738f778a387940a830fa80ac677d12b716d8b92f8160f7e583cd6cd56",
+      "bytes": 59242269
+    },
+    {
+      "relative_path": "data_processing/data/public_batches.csv",
+      "sha256": "7c387d68372ab3c223276f2827c36a1919f15b40c243d3a2b305151b06e939e2",
+      "bytes": 34287
+    }
+  ],
+  "model_fits": 0,
+  "model_predictions_generated": 0,
+  "measurement_or_timestamp_columns_exported": 0,
+  "token_method": "HMAC-SHA256 truncated to 128 bits, private random key not distributed; pseudonymous sample/run tokens consistent only within this reconstruction",
+  "source_path_binding": "Original controller BASE rebound in memory; imported model BASE/ROOT/DATA rebound. Source bytes checked against original frozen plan; files unchanged.",
+  "limits": [
+    "Original runtime row-ID files were not persisted; reconstruction matches original sorted-set hashes, not an independently archived row ordering.",
+    "Token membership matrices support assignment/count/group-overlap checks; they cannot reveal original timestamps or independently repeat timing purges without authorized original inputs.",
+    "Inner pointwise predictions and all-candidate outer pointwise predictions are not supplied. This run does not recreate model losses."
+  ]
+}

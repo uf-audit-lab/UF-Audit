@@ -1,0 +1,14 @@
+{
+  "n_original": "Number of original task-specific scoreable origins in this complete signal-proxy episode; not physical-cycle duration or independent samples.",
+  "n_retained": "Origins surviving the original future-state diagnostic; zero identifies a fully lost episode.",
+  "observed_proxy_minutes": "Inclusive observed signal-state duration based on minute-grid endpoints, not a verified filtration cycle.",
+  "source_group": "Public acquisition batch; local treatment/month campaign label, not an independent acquisition cluster.",
+  "A_minus_B_whole_episode_loss": "Ordered loss plus weight renormalization; positive denotes lower MAE at B. Not a causal component.",
+  "B_minus_C_within_survivors": "Filtering among the same surviving episodes; positive denotes lower MAE at C. Under point-equal weighting it also redistributes episode weights.",
+  "rank_historical": "Rank only among last/mean10/mean30; exact numeric ties share minimum rank.",
+  "rank_available": "Rank among all fixed E05/E07 candidates available for that system; not the entire original fitting pool.",
+  "drop_id": "One episode or fold removed for influence diagnosis; no deployment strategy or primary support was replaced.",
+  "minimum_origins": "Threshold applied once to original episode eligible counts for each target, identically for all models.",
+  "fold_equal": "Mean of available fold episode-means; empty folds are NA and excluded from this average, with counts separately reported.",
+  "sum_abs_retained": "Zero for episodes without retained origins is an empty sum, not a zero-errored evaluable episode; it is never divided by zero or averaged as a scored episode."
+}

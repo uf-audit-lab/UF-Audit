@@ -1,0 +1,13 @@
+﻿system,target,period,first_origin,last_origin,origins,episodes,batches_or_campaigns
+local,point30,development_primary,2026-06-26 08:30:00,2026-07-15 08:33:00,7537,132,2
+local,point30,later_all_emitted,2026-10-11 06:30:00,2026-10-21 21:09:00,9351,64,1
+local,point30,later_primary,2026-10-11 10:12:00,2026-10-21 20:30:00,9044,61,1
+local,mean30,development_primary,2026-06-26 08:30:00,2026-07-15 08:33:00,7537,132,2
+local,mean30,later_all_emitted,2026-10-11 06:30:00,2026-10-21 21:09:00,9351,64,1
+local,mean30,later_primary,2026-10-11 10:12:00,2026-10-21 20:30:00,9044,61,1
+public,point30,development_primary,2012-10-15 15:58:00,2014-03-29 07:04:00,73272,89,23
+public,point30,later_all_emitted,2014-08-18 16:42:00,2015-04-01 20:18:00,86018,45,24
+public,point30,later_primary,2014-08-18 16:42:00,2015-04-01 19:48:00,59085,20,19
+public,mean30,development_primary,2012-10-15 15:58:00,2014-03-29 07:04:00,73271,89,23
+public,mean30,later_all_emitted,2014-08-18 16:42:00,2015-04-01 20:18:00,86018,45,24
+public,mean30,later_primary,2014-08-18 16:42:00,2015-04-01 19:48:00,59085,20,19

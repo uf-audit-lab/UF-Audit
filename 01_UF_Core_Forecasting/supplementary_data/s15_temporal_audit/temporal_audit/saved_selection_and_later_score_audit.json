@@ -1,0 +1,10 @@
+{
+  "source_inner_candidate_scores_sha256": "d0fba33fe5e3209174ececf6c7e354466fcedaa418c577ceffbfc2f71c98d09c",
+  "check": "Existing-score argmin/tie-order audit only; no reselection or fitting",
+  "later_all_model_primary_mae_values_verified": 56,
+  "max_abs_difference_later": 0.0,
+  "inner_choice_rows_verified": 96,
+  "inner_choices_estimable": 88,
+  "inner_choices_unestimable_fallback": 8,
+  "all_match": true
+}

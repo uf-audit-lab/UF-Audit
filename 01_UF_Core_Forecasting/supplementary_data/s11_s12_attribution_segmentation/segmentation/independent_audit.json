@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checked_utc": "2026-11-07T06:21:03.105292+00:00",
+  "plan_sha256": "33e3b419e65b8fa12cfcc55547a7d86175e7d3cec79c8c14a7a2508b3c08e9d5",
+  "independent_support_checks": 36,
+  "score_rows_recomputed": 864,
+  "bridge_unknown_points_changed": 0,
+  "original_files_unchanged": true,
+  "baseline_reproduction_receipt_unchanged": true
+}

@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "checks": [
+    {
+      "table": "fixed_forecast_summary",
+      "status": "PASS",
+      "rows": 56,
+      "columns": 14,
+      "numeric_cells_compared": 616,
+      "max_numeric_absolute_difference": 2.6645352591003757e-15,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact",
+      "not_recomputed_from_run_statistics": [
+        "all_base_point_mae",
+        "emitted_base_origins",
+        "scoreable_base_origins",
+        "bootstrap intervals",
+        "pointwise policy identity"
+      ],
+      "input_scope": "per-run errors of already-fixed forecasts; forecasts themselves are not regenerated"
+    },
+    {
+      "table": "candidate_scores_and_ranks",
+      "status": "PASS",
+      "rows": 594,
+      "columns": 10,
+      "numeric_cells_compared": 2376,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact",
+      "original_locked_choices_reproduced": 20,
+      "public_fold2_missing_retained": true
+    },
+    {
+      "table": "contribution_identity_checks.csv",
+      "status": "PASS",
+      "rows": 24,
+      "columns": 5,
+      "numeric_cells_compared": 24,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "deletion_bridge.csv",
+      "status": "PASS",
+      "rows": 192,
+      "columns": 22,
+      "numeric_cells_compared": 2932,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "episode_group_coverage.csv",
+      "status": "PASS",
+      "rows": 12,
+      "columns": 7,
+      "numeric_cells_compared": 48,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "leave_one_influence.csv",
+      "status": "PASS",
+      "rows": 3524,
+      "columns": 14,
+      "numeric_cells_compared": 27440,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "minimum_origin_fold_support.csv",
+      "status": "PASS",
+      "rows": 240,
+      "columns": 13,
+      "numeric_cells_compared": 2040,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "minimum_origin_sensitivity.csv",
+      "status": "PASS",
+      "rows": 144,
+      "columns": 11,
+      "numeric_cells_compared": 972,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "pair_episode_contributions.csv",
+      "status": "PASS",
+      "rows": 1326,
+      "columns": 11,
+      "numeric_cells_compared": 7956,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    },
+    {
+      "table": "pair_group_contributions.csv",
+      "status": "PASS",
+      "rows": 36,
+      "columns": 9,
+      "numeric_cells_compared": 180,
+      "max_numeric_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-10,
+      "NA_and_categorical_values": "exact"
+    }
+  ],
+  "max_numeric_absolute_difference": 2.6645352591003757e-15,
+  "absolute_tolerance": 1e-10,
+  "bridge_closure_residual": 4.440892098500626e-16,
+  "new_model_fits": 0,
+  "local_pointwise_data_read": false,
+  "pointwise_predictions_recreated": false,
+  "independent_end_to_end_model_replication": false,
+  "anonymized_aggregate_replay_verified": true,
+  "seconds": 3.047000000020489
+}

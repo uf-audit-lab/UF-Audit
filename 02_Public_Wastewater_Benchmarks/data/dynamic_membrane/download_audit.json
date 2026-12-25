@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-11-08T06:43:29.776884+00:00",
+  "completed_utc": "2026-11-08T06:45:28.249044+00:00",
+  "metadata_requests": [
+    {
+      "name": "dataset_record",
+      "url": "https://data.mendeley.com/public-api/datasets/v6b6kf6pch",
+      "retrieved_utc": "2026-11-08T06:43:32.127910+00:00",
+      "http_status": 200,
+      "bytes": 197512,
+      "sha256": "4840e78de32107a48e65e2f250f39730eb847c87252ff8a0ee227d7797966010"
+    },
+    {
+      "name": "folders",
+      "url": "https://data.mendeley.com/public-api/datasets/v6b6kf6pch/folders/1",
+      "retrieved_utc": "2026-11-08T06:43:34.927865+00:00",
+      "http_status": 200,
+      "bytes": 226,
+      "sha256": "1b50c87f7b90c2d8684ae8e5801189d876e3cd137d5320a5f17d2d81a2178f6c"
+    },
+    {
+      "name": "pressure_files",
+      "url": "https://data.mendeley.com/public-api/datasets/v6b6kf6pch/files?folder_id=0260a98f-4a17-4936-b8b7-cd095d5e9fce&version=1&$start=0&$limit=1000",
+      "retrieved_utc": "2026-11-08T06:43:37.074891+00:00",
+      "http_status": 200,
+      "bytes": 51686,
+      "sha256": "c26155ba9eaf5205228f1c8b6855108400a82405199c374ca7713f5451aee2fa"
+    }
+  ],
+  "files": 67,
+  "bytes": 7447613,
+  "all_sha256_and_size_match": true,
+  "same_inventory_as_prior_cache": true,
+  "retrieval_modes": {
+    "copied_verified_prior_cache": 1,
+    "downloaded_public_file": 47,
+    "verified_existing_raw": 19
+  },
+  "license": {
+    "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+    "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+    "url": "http://creativecommons.org/licenses/by/4.0",
+    "category": "Creative",
+    "short_name": "CC BY 4.0",
+    "full_name": "Creative Commons Attribution 4.0 International"
+  },
+  "raw_mutated": false
+}

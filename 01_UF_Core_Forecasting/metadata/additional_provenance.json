@@ -1,0 +1,121 @@
+[
+  {
+    "workspace_source": "src/temporal_rules/engineering_main_8rows.csv",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/engineering_main_8rows.csv",
+    "source_sha256": "103742b907b4488b2e903808b99e01669d8a0616977de8f49942352b1a8a7459",
+    "packaged_sha256": "103742b907b4488b2e903808b99e01669d8a0616977de8f49942352b1a8a7459",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/engineering_case_all_six_point30_windows.csv",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/engineering_case_all_six_point30_windows.csv",
+    "source_sha256": "29d4466779329217e768a870c6169fe3c6a050e1b72be6aca6e3082eac8d9f67",
+    "packaged_sha256": "29d4466779329217e768a870c6169fe3c6a050e1b72be6aca6e3082eac8d9f67",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/inner_selection_argmin_verification.csv",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/inner_selection_argmin_verification.csv",
+    "source_sha256": "c6a267b224780cd2bbfc5d89a69da11b0a474dceacf8915f8e600d0359c08a5e",
+    "packaged_sha256": "c6a267b224780cd2bbfc5d89a69da11b0a474dceacf8915f8e600d0359c08a5e",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/arithmetic_audit.json",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/arithmetic_audit.json",
+    "source_sha256": "fa756bee56b23544dc51549ee07efe1bf3012a2a0600318e87db5f21d83da898",
+    "packaged_sha256": "fa756bee56b23544dc51549ee07efe1bf3012a2a0600318e87db5f21d83da898",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/source_code_line_evidence.md",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/source_code_line_evidence.md",
+    "source_sha256": "921d9485cd99223176605e0363703e19077d049578d8d46ce23a8bec913d1d0c",
+    "packaged_sha256": "921d9485cd99223176605e0363703e19077d049578d8d46ce23a8bec913d1d0c",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/local_future_transition_verification_summary.csv",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/local_future_transition_verification_summary.csv",
+    "source_sha256": "3c67dc51e89e4335d65d1ba09bafc7430fe48119d639b8c6f67552db438a48c1",
+    "packaged_sha256": "3c67dc51e89e4335d65d1ba09bafc7430fe48119d639b8c6f67552db438a48c1",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/saved_selection_and_later_score_audit.json",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/saved_selection_and_later_score_audit.json",
+    "source_sha256": "3840776e98e39fbdeaa34ce20f22ef99a6182dbf56794c20644dba8501387603",
+    "packaged_sha256": "3840776e98e39fbdeaa34ce20f22ef99a6182dbf56794c20644dba8501387603",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/local_missing_category_implementation_probes.csv",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/local_missing_category_implementation_probes.csv",
+    "source_sha256": "c5285328facf236231f0edaad95bbc6bfb8b32f980e01d46a247ada2223fa5af",
+    "packaged_sha256": "c5285328facf236231f0edaad95bbc6bfb8b32f980e01d46a247ada2223fa5af",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/temporal_protocol.json",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/temporal_protocol.json",
+    "source_sha256": "903a31da3396caa3227ee7bfbbc3138dfd2588ac15680948338cc7177243708b",
+    "packaged_sha256": "903a31da3396caa3227ee7bfbbc3138dfd2588ac15680948338cc7177243708b",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/audit_plan_locked.sha256",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/audit_plan_locked.sha256",
+    "source_sha256": "62c430414c0e7c6a4951852d710c5e079b979dbce17c358a48861c8c6ef768d1",
+    "packaged_sha256": "62c430414c0e7c6a4951852d710c5e079b979dbce17c358a48861c8c6ef768d1",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/audit_plan_engineering_amendment.json",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/audit_plan_engineering_amendment.json",
+    "source_sha256": "586b4c5a9b75059e7051c849b14c7dd99a19e24e2ac561e250cddb375e3861f6",
+    "packaged_sha256": "586b4c5a9b75059e7051c849b14c7dd99a19e24e2ac561e250cddb375e3861f6",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/temporal_boundaries.csv",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/temporal_boundaries.csv",
+    "source_sha256": "c07712bb643f771669ee52f9ee2585319f5b8b03b74dc4937935718a87cc372b",
+    "packaged_sha256": "c07712bb643f771669ee52f9ee2585319f5b8b03b74dc4937935718a87cc372b",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/engineering_primary_window_dates.csv",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/engineering_primary_window_dates.csv",
+    "source_sha256": "35c962f9c5d3b3ba4b972333733a6c4de00820eb2abee10db1f233d480bc25da",
+    "packaged_sha256": "35c962f9c5d3b3ba4b972333733a6c4de00820eb2abee10db1f233d480bc25da",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/validation_choices_all_designs_recomputed.csv",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/validation_choices_all_designs.csv",
+    "source_sha256": "f9a0e31751449b2b1020da7aeb124bcd54450577ca2ece3e241c863f1a072f35",
+    "packaged_sha256": "f9a0e31751449b2b1020da7aeb124bcd54450577ca2ece3e241c863f1a072f35",
+    "transformation": "none; filename alias only where different"
+  },
+  {
+    "workspace_source": "src/temporal_rules/arithmetic_audit.json",
+    "package_path": "supplementary_data/s15_temporal_audit/temporal_audit/local_future_transition_verification.json",
+    "source_sha256": "fa756bee56b23544dc51549ee07efe1bf3012a2a0600318e87db5f21d83da898",
+    "packaged_sha256": "8f3b625fa54e64a68b7b8a8dd6184ac8b92bee48719b900f35ba626a18c5524d",
+    "transformation": "Extract future_transition aggregate, annotate reproduction scope"
+  },
+  {
+    "workspace_source": "src/engineering_evidence/engineering_evidence_report.md",
+    "package_path": "supplementary_data/s15_temporal_audit/engineering_evidence/engineering_evidence_report.md",
+    "source_sha256": "dc9e04281b7d4f00ec7938928dcadeffcbe1feddff69ee9bb3c451c679b77cda",
+    "packaged_sha256": "4cb5902961ccdf18fb81100bb3ba42b490cb0269ea9d05841d7666ab23bd5faf",
+    "transformation": "Extract evidence-level table and concise interpretation; omit private paths/extracts/images"
+  },
+  {
+    "workspace_source": "src/engineering_evidence/identity_inventory.json",
+    "package_path": "supplementary_data/s15_temporal_audit/engineering_evidence/source_identity_432_summary.json",
+    "source_sha256": "3c0657af9d1fad277ed7a4d6cda090a037c8bcda62128a035ec98e45c9332ef2",
+    "packaged_sha256": "728046c5c81adf4813d5036ce471e436b98b98416d3eb0eaee56c60a9c29fb5d",
+    "transformation": "Aggregate counts only; omit private source-root and item inventory"
+  }
+]

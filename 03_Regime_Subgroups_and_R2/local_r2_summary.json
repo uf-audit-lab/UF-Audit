@@ -1,0 +1,102 @@
+{
+  "dev": {
+    "point30": {
+      "n_episodes": 132,
+      "n_origins": 7537,
+      "single_origin_episodes": 1,
+      "zero_variance_episodes_R2_div_by_zero": 21,
+      "sst_global": 55763201.645216934,
+      "global_origin_equal_R2": {
+        "last": -0.447462,
+        "mean10": -0.151095,
+        "mean30": -0.15118
+      }
+    },
+    "mean30": {
+      "n_episodes": 132,
+      "n_origins": 7537,
+      "single_origin_episodes": 1,
+      "zero_variance_episodes_R2_div_by_zero": 12,
+      "sst_global": 18796913.437884223,
+      "global_origin_equal_R2": {
+        "last": -0.844063,
+        "mean10": 0.115638,
+        "mean30": 0.029131
+      }
+    }
+  },
+  "october": {
+    "point30": {
+      "n_episodes": 61,
+      "n_origins": 9044,
+      "single_origin_episodes": 0,
+      "zero_variance_episodes_R2_div_by_zero": 1,
+      "sst_global": 35289565.23662096,
+      "global_origin_equal_R2": {
+        "hist_last": 0.333593,
+        "hist_mean10": 0.306186,
+        "hist_mean30": 0.323181,
+        "hist_trend10": -3.412158,
+        "hist_trend30": -1.48333,
+        "hybrid_P": 0.301574,
+        "hybrid_PQ": 0.339897,
+        "matched_P_at_PQ_spec": 0.266367,
+        "simple_P": 0.333593,
+        "simple_PQ": 0.333593,
+        "xgb_P": 0.266367,
+        "xgb_PQ": 0.20292
+      },
+      "global_episode_equal_R2_table_S14": {
+        "hist_last": 0.313,
+        "hist_mean10": 0.285,
+        "hist_mean30": 0.308,
+        "hist_trend10": -4.32,
+        "hist_trend30": -1.765,
+        "hybrid_P": 0.283,
+        "hybrid_PQ": 0.319,
+        "matched_P_at_PQ_spec": 0.269,
+        "simple_P": 0.313,
+        "simple_PQ": 0.313,
+        "xgb_P": 0.269,
+        "xgb_PQ": 0.217
+      }
+    },
+    "mean30": {
+      "n_episodes": 61,
+      "n_origins": 9044,
+      "single_origin_episodes": 0,
+      "zero_variance_episodes_R2_div_by_zero": 0,
+      "sst_global": 20764989.6267507,
+      "global_origin_equal_R2": {
+        "hist_last": 0.618909,
+        "hist_mean10": 0.553016,
+        "hist_mean30": 0.58997,
+        "hist_trend10": -1.204505,
+        "hist_trend30": -0.749843,
+        "hybrid_P": 0.522804,
+        "hybrid_PQ": 0.528493,
+        "matched_P_at_PQ_spec": 0.521902,
+        "simple_P": 0.553016,
+        "simple_PQ": 0.553016,
+        "xgb_P": 0.521902,
+        "xgb_PQ": 0.484029
+      },
+      "global_episode_equal_R2_table_S14": {
+        "hist_last": 0.537,
+        "hist_mean10": 0.491,
+        "hist_mean30": 0.581,
+        "hist_trend10": -1.881,
+        "hist_trend30": -1.054,
+        "hybrid_P": 0.501,
+        "hybrid_PQ": 0.504,
+        "matched_P_at_PQ_spec": 0.503,
+        "simple_P": 0.491,
+        "simple_PQ": 0.491,
+        "xgb_P": 0.503,
+        "xgb_PQ": 0.476
+      }
+    }
+  },
+  "unit_note": "kPa^2 for sst_global (calibrated from raw kPa (1e-3 cache) via 1,000× cache-to-kPa factor; dimensionless R2 invariant)",
+  "episode_equal_R2_note": "Episode-weighted pooled R_E^2 (Eq. 4, 3-decimal frozen Table S14 summary; algebraically consistent with exact per-run MSE_E in 01_UF_Core_Forecasting/supplementary_data/fixed_forecast_summaries/per_run_errors.csv)."
+}

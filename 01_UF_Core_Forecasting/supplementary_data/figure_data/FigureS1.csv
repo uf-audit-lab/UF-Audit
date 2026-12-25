@@ -1,0 +1,10 @@
+source,target,comparison,relative_gain_percent,scheme,gain,runs,resamples,identity_prediction,ci_low,ci_high,interval_type,clusters,block_length,nonoverlapping_block_equivalent,reason
+local,point30,hybrid_PQ vs simple_PQ,1.1870238382373575,adjacent2,0.0003125625394839218,61,10000,False,0.00018116494573187963,0.00045221780238627877,conditional_fixed_prediction_bootstrap_95,61,2.0,31.0,
+local,point30,xgb_PQ vs simple_PQ,-61.93548416511694,adjacent2,-0.0163086128443397,61,10000,False,-0.02153719130968241,-0.011326102232354605,conditional_fixed_prediction_bootstrap_95,61,2.0,31.0,
+local,point30,xgb_PQ vs matched_P_at_PQ_spec,-5.673047503370948,adjacent2,-0.0022891365416066885,61,10000,False,-0.004563899294312172,-0.0001083149999603978,conditional_fixed_prediction_bootstrap_95,61,2.0,31.0,
+local,point30,hist_mean30 vs simple_PQ,-12.143896765571247,adjacent2,-0.0031976840649753984,61,10000,False,-0.003706437046282162,-0.00271235355501644,conditional_fixed_prediction_bootstrap_95,61,2.0,31.0,
+public,point30,hybrid_PQ vs simple_PQ,0.0,acquisition,0.0,20,10000,True,0.0,0.0,deterministic_identity_not_sampling_CI,19,,,
+public,point30,xgb_PQ vs simple_PQ,-167.0389550607952,acquisition,-4.826133928682284,20,10000,False,-5.662817046734375,-3.968804248133534,conditional_fixed_prediction_bootstrap_95,19,,,
+public,point30,xgb_PQ vs matched_P_at_PQ_spec,-15.560235394368108,acquisition,-1.0388766138409162,20,10000,False,-1.5403658456681995,-0.46876693807418346,conditional_fixed_prediction_bootstrap_95,19,,,
+public,point30,hist_mean30 vs simple_PQ,8.70986790253965,acquisition,0.2516478206145892,20,10000,False,0.12916076088013156,0.3702024229043278,conditional_fixed_prediction_bootstrap_95,19,,,
+public,point30,xgb_PQT vs matched_PQ_at_PQT_spec,-42.323392282386095,acquisition,-2.212283861610076,20,10000,False,-3.7570456557514,-0.7878917755816554,conditional_fixed_prediction_bootstrap_95,19,,,

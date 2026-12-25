@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "aggregate_exports": [
+    {
+      "file": "inner_candidate_scores",
+      "rows": 352,
+      "all_retained_values_exact": true,
+      "original_work_and_historical_output_copy_hash_equal": true
+    },
+    {
+      "file": "validation_design_results",
+      "rows": 96,
+      "all_retained_values_exact": true,
+      "original_work_and_historical_output_copy_hash_equal": true
+    },
+    {
+      "file": "common_subsequent_candidate_scores",
+      "rows": 48,
+      "all_retained_values_exact": true,
+      "original_work_and_historical_output_copy_hash_equal": true
+    }
+  ],
+  "three_reference_algorithm_AST_comparisons": "equal after excluding BASE path binding and __main__ execution guard",
+  "historical_pointwise_cache_audit": {
+    "source_relative_path": "cache/review/e06_implementation_review.json",
+    "source_sha256": "f2d16a1bc9af40a85c097800cb24068e8432d4fcfb9e943169c4f74e580787c3",
+    "represented_outer_candidate_combinations": 26,
+    "total_outer_candidate_combinations": 48,
+    "note": "Original historical audit result; not a newly generated full-candidate prediction archive"
+  }
+}

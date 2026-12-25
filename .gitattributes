@@ -1,0 +1,2 @@
+﻿# Preserve verbatim line endings across OSes so SHA-256 manifests remain bit-exact
+* -text

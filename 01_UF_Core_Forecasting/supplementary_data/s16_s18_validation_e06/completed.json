@@ -1,0 +1,9 @@
+{
+  "plan_sha256": "bbdf750789e06f3712200ac946102ff2dc73d4aca9ac53b411de0c0dca6081ca",
+  "rows": 96,
+  "outer_candidate_rows": 48,
+  "public_test_predictions": 0,
+  "calibration_used": false,
+  "deployed_models_or_thresholds_changed": false,
+  "note": "Retrospective pseudo-futures; natural/matched comparisons do not isolate every distribution or chronology factor."
+}

@@ -1,0 +1,51 @@
+{
+  "title": "UF-Audit: Causal benchmarking protocols, sensing-resolution bounds, and adaptive conformal early warning for pressurized ultrafiltration monitoring",
+  "upload_type": "software",
+  "description": "UF-Audit v1.0.0 is an open-source Python software package, CLI, and reproducible benchmark archive accompanying the Environmental Modelling & Software manuscript. It provides strict 1-min NaN-preserving SCADA/PLC timestamp alignment, 256-bin Otsu active-filtration masking, ordered A->B->C censoring leakage audits, analytical PLC quantization and analog noise SNR bounds, causal linear/state-space/ML forecasting baselines (Active-Masked 30-Lag NLinear, 1D Damped Kalman, shift-equivariant DeltaP-L1 models), and ANSI/ISA-18.2 hysteresis-deadband and delayed online Adaptive Conformal Inference (ACI) early-warning audits.",
+  "creators": [
+    {
+      "name": "Chen, Chunlin",
+      "affiliation": "School of Environmental and Chemical Engineering, Foshan University, Foshan 528000, China"
+    },
+    {
+      "name": "Liu, Shui",
+      "affiliation": "Guangdong Foshui Environmental Technology Group Co., Ltd., Foshan 528000, China"
+    },
+    {
+      "name": "Yang, Xin",
+      "affiliation": "School of Environmental and Chemical Engineering, Foshan University, Foshan 528000, China"
+    },
+    {
+      "name": "Zhao, Jundong",
+      "affiliation": "School of Environmental and Chemical Engineering, Foshan University, Foshan 528000, China"
+    },
+    {
+      "name": "Liang, Bifan",
+      "affiliation": "School of Environmental and Chemical Engineering, Foshan University, Foshan 528000, China"
+    },
+    {
+      "name": "Zeng, Yuqian",
+      "affiliation": "School of Environmental and Chemical Engineering, Foshan University, Foshan 528000, China"
+    },
+    {
+      "name": "Zeng, Weichen",
+      "affiliation": "College of Civil Engineering, Fuzhou University, Fuzhou 350108, China"
+    },
+    {
+      "name": "Gao, Yunan",
+      "affiliation": "School of Environmental and Chemical Engineering, Foshan University, Foshan 528000, China"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ultrafiltration",
+    "environmental modelling and software",
+    "time-series benchmarking",
+    "data leakage",
+    "sensor quantization",
+    "adaptive conformal inference",
+    "ANSI/ISA-18.2",
+    "water treatment"
+  ],
+  "access_right": "open"
+}

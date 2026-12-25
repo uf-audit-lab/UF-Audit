@@ -1,0 +1,11 @@
+{
+  "created_date": "2026-11-08",
+  "dataset_doi": "10.17632/v6b6kf6pch.1",
+  "scope": "Download all 67 pressure TSV files of public version 1, verify repository SHA-256 and bytes, audit raw provenance and data quality only.",
+  "performance_blind": true,
+  "not_authorized_until_parent_freeze": ["prediction fitting", "prediction errors", "candidate scoring", "winner selection", "new scientific comparisons"],
+  "audit_checks": ["file counts and repository hashes", "raw row widths", "date/time parse and filename agreement", "within-file order and time differences", "same-time duplicates and conflicts within/across files", "day-boundary continuity", "nonfinite, missing, negative and zero counts", "raw documented column 3/5 distributions by date and treatment configuration", "undocumented column inventory without assigning meanings"],
+  "documented_columns_1based": {"1":"date", "2":"time", "3":"raw water-column pressure, sludge configuration", "5":"raw water-column pressure, no-sludge control"},
+  "prohibited_assumptions": ["other columns are flow", "one daily file equals one experimental filtration run", "filename continuity proves uninterrupted operation", "raw water-column reading is already corrected TMP", "NaN or negative values can be silently removed"],
+  "transformation_policy": "Keep downloaded bytes unchanged. Build audit summaries separately. Do not convert raw pressure into TMP until the official mapping is unambiguous."
+}

@@ -1,0 +1,877 @@
+﻿check,new,reference,absolute_error,passed
+pair difference local/A_coagulant_R101/last minus mean10,0.025999999999999995,0.025999999999999995,0,True
+pair difference local/A_coagulant_R103/last minus mean10,0.027000000000000024,0.027000000000000024,0,True
+pair difference local/A_coagulant_R105/last minus mean10,0.035000000000000003,0.035000000000000003,0,True
+pair difference local/A_coagulant_R107/last minus mean10,0.027000000000000024,0.027000000000000024,0,True
+pair difference local/A_coagulant_R109/last minus mean10,0.030000000000000027,0.030000000000000027,0,True
+pair difference local/A_coagulant_R111/last minus mean10,0.026666666666666713,0.026666666666666713,0,True
+pair difference local/A_coagulant_R113/last minus mean10,0.0037175141242937956,0.0037175141242937956,0,True
+pair difference local/A_coagulant_R115/last minus mean10,0.0059943502824858774,0.0059943502824858774,0,True
+pair difference local/A_coagulant_R117/last minus mean10,-0.0044745762711864562,-0.0044745762711864562,0,True
+pair difference local/A_coagulant_R119/last minus mean10,0.0069748427672955832,0.0069748427672955832,0,True
+pair difference local/A_coagulant_R121/last minus mean10,0.0084117647058823408,0.0084117647058823408,0,True
+pair difference local/A_coagulant_R125/last minus mean10,-0.012500000000000011,-0.012500000000000011,0,True
+pair difference local/A_coagulant_R127/last minus mean10,0.00020512820512821883,0.00020512820512821883,0,True
+pair difference local/A_coagulant_R129/last minus mean10,0.012049999999999977,0.012049999999999977,0,True
+pair difference local/A_coagulant_R131/last minus mean10,-0.0039145299145298962,-0.0039145299145298962,0,True
+pair difference local/A_coagulant_R133/last minus mean10,-0.0072905982905982977,-0.0072905982905982977,0,True
+pair difference local/A_coagulant_R135/last minus mean10,-0.012743589743589752,-0.012743589743589752,0,True
+pair difference local/A_coagulant_R137/last minus mean10,0.0034152542372881123,0.0034152542372881123,0,True
+pair difference local/A_coagulant_R139/last minus mean10,0.0030254237288135644,0.0030254237288135644,0,True
+pair difference local/A_coagulant_R141/last minus mean10,0.0011355932203389874,0.0011355932203389874,0,True
+pair difference local/A_coagulant_R143/last minus mean10,0.0055726495726495795,0.0055726495726495795,0,True
+pair difference local/A_coagulant_R145/last minus mean10,-0.010086956521739146,-0.010086956521739146,0,True
+pair difference local/A_coagulant_R147/last minus mean10,-0.01385714285714286,-0.01385714285714286,0,True
+pair difference local/A_coagulant_R149/last minus mean10,0.022857142857142868,0.022857142857142868,0,True
+pair difference local/A_coagulant_R151/last minus mean10,-0.0080000000000000071,-0.0080000000000000071,0,True
+pair difference local/A_coagulant_R153/last minus mean10,0.0048000000000000057,0.0048000000000000057,0,True
+pair difference local/A_coagulant_R155/last minus mean10,-1.3877787807814457e-17,-1.3877787807814457e-17,0,True
+pair difference local/A_coagulant_R157/last minus mean10,0.026666666666666672,0.026666666666666672,0,True
+pair difference local/A_coagulant_R159/last minus mean10,0.022499999999999992,0.022499999999999992,0,True
+pair difference local/A_coagulant_R161/last minus mean10,0.013899999999999996,0.013899999999999996,0,True
+pair difference local/A_coagulant_R163/last minus mean10,0.032666666666666636,0.032666666666666636,0,True
+pair difference local/A_coagulant_R165/last minus mean10,0.041999999999999982,0.041999999999999982,0,True
+pair difference local/A_coagulant_R167/last minus mean10,0.0024444444444444297,0.0024444444444444297,0,True
+pair difference local/A_coagulant_R169/last minus mean10,0.034333333333333334,0.034333333333333334,0,True
+pair difference local/A_coagulant_R202/last minus mean10,-0.0019491525423728645,-0.0019491525423728645,0,True
+pair difference local/A_coagulant_R204/last minus mean10,0.0020168539325842588,0.0020168539325842588,0,True
+pair difference local/A_coagulant_R206/last minus mean10,-0.0017752808988764079,-0.0017752808988764079,0,True
+pair difference local/A_coagulant_R208/last minus mean10,0.0017808988764044797,0.0017808988764044797,0,True
+pair difference local/A_coagulant_R210/last minus mean10,0.001307262569832407,0.001307262569832407,0,True
+pair difference local/A_coagulant_R212/last minus mean10,-0.004423728813559305,-0.004423728813559305,0,True
+pair difference local/A_coagulant_R214/last minus mean10,-0.0039836065573770618,-0.0039836065573770618,0,True
+pair difference local/A_coagulant_R216/last minus mean10,-0.060461538461538435,-0.060461538461538435,0,True
+pair difference local/A_coagulant_R218/last minus mean10,-0.0009000000000000119,-0.0009000000000000119,0,True
+pair difference local/A_coagulant_R220/last minus mean10,0.016531249999999997,0.016531249999999997,0,True
+pair difference local/A_coagulant_R222/last minus mean10,0.0076590909090909209,0.0076590909090909209,0,True
+pair difference local/A_coagulant_R224/last minus mean10,-0.0040000000000000036,-0.0040000000000000036,0,True
+pair difference local/A_coagulant_R226/last minus mean10,-0.032000000000000021,-0.032000000000000021,0,True
+pair difference local/A_coagulant_R228/last minus mean10,-0.00350000000000001,-0.00350000000000001,0,True
+pair difference local/A_coagulant_R23/last minus mean10,0.020728476821192048,0.020728476821192048,0,True
+pair difference local/A_coagulant_R230/last minus mean10,-0.012100000000000014,-0.012100000000000014,0,True
+pair difference local/A_coagulant_R232/last minus mean10,-0.04433333333333335,-0.04433333333333335,0,True
+pair difference local/A_coagulant_R234/last minus mean10,0.0056666666666667087,0.0056666666666667087,0,True
+pair difference local/A_coagulant_R236/last minus mean10,0.030666666666666689,0.030666666666666689,0,True
+pair difference local/A_coagulant_R238/last minus mean10,0.018782608695652209,0.018782608695652209,0,True
+pair difference local/A_coagulant_R240/last minus mean10,0.0032316384180790941,0.0032316384180790941,0,True
+pair difference local/A_coagulant_R242/last minus mean10,-0.0012033898305084806,-0.0012033898305084806,0,True
+pair difference local/A_coagulant_R244/last minus mean10,0.0017457627118644126,0.0017457627118644126,0,True
+pair difference local/A_coagulant_R246/last minus mean10,-0.0002994350282485847,-0.0002994350282485847,0,True
+pair difference local/A_coagulant_R248/last minus mean10,-0.0040169491525423595,-0.0040169491525423595,0,True
+pair difference local/A_coagulant_R25/last minus mean10,0.0081073446327683679,0.0081073446327683679,0,True
+pair difference local/A_coagulant_R250/last minus mean10,-0.005768361581920893,-0.005768361581920893,0,True
+pair difference local/A_coagulant_R252/last minus mean10,-0.005711267605633813,-0.005711267605633813,0,True
+pair difference local/A_coagulant_R254/last minus mean10,-0.082600000000000021,-0.082600000000000021,0,True
+pair difference local/A_coagulant_R256/last minus mean10,-0.010999999999999996,-0.010999999999999996,0,True
+pair difference local/A_coagulant_R258/last minus mean10,-0.044500000000000012,-0.044500000000000012,0,True
+pair difference local/A_coagulant_R260/last minus mean10,-0.050666666666666679,-0.050666666666666679,0,True
+pair difference local/A_coagulant_R262/last minus mean10,-0.0073333333333333375,-0.0073333333333333375,0,True
+pair difference local/A_coagulant_R264/last minus mean10,-0.015999999999999986,-0.015999999999999986,0,True
+pair difference local/A_coagulant_R266/last minus mean10,-0.050000000000000003,-0.050000000000000003,0,True
+pair difference local/A_coagulant_R27/last minus mean10,0.08199999999999999,0.08199999999999999,0,True
+pair difference local/A_coagulant_R29/last minus mean10,-0.0025000000000000022,-0.0025000000000000022,0,True
+pair difference local/A_coagulant_R31/last minus mean10,-0.037857142857142853,-0.037857142857142853,0,True
+pair difference local/A_coagulant_R33/last minus mean10,-0.053999999999999992,-0.053999999999999992,0,True
+pair difference local/A_coagulant_R35/last minus mean10,-0.053500000000000006,-0.053500000000000006,0,True
+pair difference local/A_coagulant_R37/last minus mean10,-0.052499999999999991,-0.052499999999999991,0,True
+pair difference local/A_coagulant_R39/last minus mean10,-0.051999999999999991,-0.051999999999999991,0,True
+pair difference local/A_coagulant_R41/last minus mean10,0,0,0,True
+pair difference local/A_coagulant_R43/last minus mean10,0.00049999999999997269,0.00049999999999997269,0,True
+pair difference local/A_coagulant_R45/last minus mean10,0.00050000000000001432,0.00050000000000001432,0,True
+pair difference local/A_coagulant_R47/last minus mean10,-0.00049999999999998657,-0.00049999999999998657,0,True
+pair difference local/A_coagulant_R49/last minus mean10,-2.7755575615628914e-17,-2.7755575615628914e-17,0,True
+pair difference local/A_coagulant_R51/last minus mean10,-0.049999999999999989,-0.049999999999999989,0,True
+pair difference local/A_coagulant_R53/last minus mean10,-0.053999999999999992,-0.053999999999999992,0,True
+pair difference local/A_coagulant_R55/last minus mean10,-0.054999999999999993,-0.054999999999999993,0,True
+pair difference local/A_coagulant_R57/last minus mean10,-0.016166666666666683,-0.016166666666666683,0,True
+pair difference local/A_coagulant_R59/last minus mean10,-0.004500000000000004,-0.004500000000000004,0,True
+pair difference local/A_coagulant_R61/last minus mean10,0.0008333333333333387,0.0008333333333333387,0,True
+pair difference local/A_coagulant_R63/last minus mean10,-0.048000000000000043,-0.048000000000000043,0,True
+pair difference local/A_coagulant_R65/last minus mean10,-0.040999999999999988,-0.040999999999999988,0,True
+pair difference local/A_coagulant_R67/last minus mean10,-0.049000000000000016,-0.049000000000000016,0,True
+pair difference local/A_coagulant_R69/last minus mean10,-0.0099999999999999881,-0.0099999999999999881,0,True
+pair difference local/A_coagulant_R71/last minus mean10,-0.003333333333333327,-0.003333333333333327,0,True
+pair difference local/A_coagulant_R73/last minus mean10,-0.0066666666666666818,-0.0066666666666666818,0,True
+pair difference local/A_coagulant_R75/last minus mean10,-0.01266666666666668,-0.01266666666666668,0,True
+pair difference local/A_coagulant_R77/last minus mean10,-0.017999999999999999,-0.017999999999999999,0,True
+pair difference local/A_coagulant_R79/last minus mean10,-0.018000000000000002,-0.018000000000000002,0,True
+pair difference local/A_coagulant_R81/last minus mean10,-0.019999999999999997,-0.019999999999999997,0,True
+pair difference local/A_coagulant_R83/last minus mean10,-0.038333333333333358,-0.038333333333333358,0,True
+pair difference local/A_coagulant_R85/last minus mean10,-0.036333333333333336,-0.036333333333333336,0,True
+pair difference local/A_coagulant_R87/last minus mean10,-0.041666666666666664,-0.041666666666666664,0,True
+pair difference local/A_coagulant_R89/last minus mean10,-0.0076666666666666619,-0.0076666666666666619,0,True
+pair difference local/A_coagulant_R91/last minus mean10,-0.011999999999999983,-0.011999999999999983,0,True
+pair difference local/A_coagulant_R93/last minus mean10,-0.0063333333333333366,-0.0063333333333333366,0,True
+pair difference local/A_coagulant_R95/last minus mean10,-0.0048750000000000043,-0.0048750000000000043,0,True
+pair difference local/A_coagulant_R97/last minus mean10,-0.0079999999999999793,-0.0079999999999999793,0,True
+pair difference local/A_coagulant_R99/last minus mean10,0.017000000000000015,0.017000000000000015,0,True
+pair difference local/B_carbon_R23/last minus mean10,-0.026249999999999968,-0.026249999999999968,0,True
+pair difference local/B_carbon_R25/last minus mean10,-0.030499999999999972,-0.030499999999999972,0,True
+pair difference local/B_carbon_R27/last minus mean10,-0.0092499999999999666,-0.0092499999999999666,0,True
+pair difference local/B_carbon_R29/last minus mean10,-0.0031428571428571278,-0.0031428571428571278,0,True
+pair difference local/B_carbon_R31/last minus mean10,0.0022608695652173993,0.0022608695652173993,0,True
+pair difference local/B_carbon_R33/last minus mean10,0.0029137931034482548,0.0029137931034482548,0,True
+pair difference local/B_carbon_R35/last minus mean10,0.010698275862068951,0.010698275862068951,0,True
+pair difference local/B_carbon_R37/last minus mean10,0.0059999999999999845,0.0059999999999999845,0,True
+pair difference local/B_carbon_R39/last minus mean10,0.0010854700854700805,0.0010854700854700805,0,True
+pair difference local/B_carbon_R41/last minus mean10,0.0074871794871794739,0.0074871794871794739,0,True
+pair difference local/B_carbon_R43/last minus mean10,0.0051623931623931418,0.0051623931623931418,0,True
+pair difference local/B_carbon_R45/last minus mean10,0.01361538461538464,0.01361538461538464,0,True
+pair difference local/B_carbon_R47/last minus mean10,-0.0013333333333333114,-0.0013333333333333114,0,True
+pair difference local/B_carbon_R49/last minus mean10,-0.0045470085470085478,-0.0045470085470085478,0,True
+pair difference local/B_carbon_R51/last minus mean10,-0.0067155172413793096,-0.0067155172413793096,0,True
+pair difference local/B_carbon_R75/last minus mean10,-0.0065982905982905973,-0.0065982905982905973,0,True
+pair difference local/B_carbon_R77/last minus mean10,-0.0063589743589743536,-0.0063589743589743536,0,True
+pair difference local/B_carbon_R79/last minus mean10,-0.0063760683760683834,-0.0063760683760683834,0,True
+pair difference local/B_carbon_R81/last minus mean10,-0.0065128205128205038,-0.0065128205128205038,0,True
+pair difference local/B_carbon_R83/last minus mean10,-0.0054700854700854701,-0.0054700854700854701,0,True
+pair difference local/B_carbon_R85/last minus mean10,-0.0047777777777777836,-0.0047777777777777836,0,True
+pair difference local/B_carbon_R87/last minus mean10,0.0069310344827586134,0.0069310344827586134,0,True
+pair difference local/B_carbon_R89/last minus mean10,0.00068103448275859402,0.00068103448275859402,0,True
+pair difference local/B_carbon_R91/last minus mean10,-0.0024224137931034562,-0.0024224137931034562,0,True
+pair difference local/B_carbon_R93/last minus mean10,-0.00026724137931034841,-0.00026724137931034841,0,True
+pair difference local/B_carbon_R95/last minus mean10,0.0068034188034188092,0.0068034188034188092,0,True
+pair difference local/A_coagulant_R101/last minus mean30,0.028111111111111087,0.028111111111111087,0,True
+pair difference local/A_coagulant_R103/last minus mean30,0.030916666666666676,0.030916666666666676,0,True
+pair difference local/A_coagulant_R105/last minus mean30,0.032777777777777767,0.032777777777777767,0,True
+pair difference local/A_coagulant_R107/last minus mean30,0.030666666666666648,0.030666666666666648,0,True
+pair difference local/A_coagulant_R109/last minus mean30,0.032666666666666677,0.032666666666666677,0,True
+pair difference local/A_coagulant_R111/last minus mean30,0.02755555555555559,0.02755555555555559,0,True
+pair difference local/A_coagulant_R113/last minus mean30,0.0018097928436911492,0.0018097928436911492,0,True
+pair difference local/A_coagulant_R115/last minus mean30,0.0066534839924670408,0.0066534839924670408,0,True
+pair difference local/A_coagulant_R117/last minus mean30,-0.00049717514124293649,-0.00049717514124293649,0,True
+pair difference local/A_coagulant_R119/last minus mean30,0.0056918238993710762,0.0056918238993710762,0,True
+pair difference local/A_coagulant_R121/last minus mean30,0.016372549019607829,0.016372549019607829,0,True
+pair difference local/A_coagulant_R125/last minus mean30,-0.090666666666666673,-0.090666666666666673,0,True
+pair difference local/A_coagulant_R127/last minus mean30,-0.01299145299145299,-0.01299145299145299,0,True
+pair difference local/A_coagulant_R129/last minus mean30,0.010933333333333323,0.010933333333333323,0,True
+pair difference local/A_coagulant_R131/last minus mean30,-0.0024700854700854674,-0.0024700854700854674,0,True
+pair difference local/A_coagulant_R133/last minus mean30,-0.0060427350427350521,-0.0060427350427350521,0,True
+pair difference local/A_coagulant_R135/last minus mean30,-0.011509971509971517,-0.011509971509971517,0,True
+pair difference local/A_coagulant_R137/last minus mean30,-0.0013050847457627274,-0.0013050847457627274,0,True
+pair difference local/A_coagulant_R139/last minus mean30,0.0036214689265536837,0.0036214689265536837,0,True
+pair difference local/A_coagulant_R141/last minus mean30,0.0031158192090395484,0.0031158192090395484,0,True
+pair difference local/A_coagulant_R143/last minus mean30,0.0076467236467236688,0.0076467236467236688,0,True
+pair difference local/A_coagulant_R145/last minus mean30,-0.050115942028985561,-0.050115942028985561,0,True
+pair difference local/A_coagulant_R147/last minus mean30,-0.0321904761904762,-0.0321904761904762,0,True
+pair difference local/A_coagulant_R149/last minus mean30,0.018190476190476201,0.018190476190476201,0,True
+pair difference local/A_coagulant_R151/last minus mean30,-0.013833333333333364,-0.013833333333333364,0,True
+pair difference local/A_coagulant_R153/last minus mean30,-0.0025333333333333249,-0.0025333333333333249,0,True
+pair difference local/A_coagulant_R155/last minus mean30,0.0021666666666666501,0.0021666666666666501,0,True
+pair difference local/A_coagulant_R157/last minus mean30,0.026407407407407407,0.026407407407407407,0,True
+pair difference local/A_coagulant_R159/last minus mean30,0.031944444444444442,0.031944444444444442,0,True
+pair difference local/A_coagulant_R161/last minus mean30,0.020833333333333343,0.020833333333333343,0,True
+pair difference local/A_coagulant_R163/last minus mean30,0.034222222222222196,0.034222222222222196,0,True
+pair difference local/A_coagulant_R165/last minus mean30,0.032500000000000015,0.032500000000000015,0,True
+pair difference local/A_coagulant_R167/last minus mean30,0.0043589743589743657,0.0043589743589743657,0,True
+pair difference local/A_coagulant_R169/last minus mean30,0.055888888888888884,0.055888888888888884,0,True
+pair difference local/A_coagulant_R202/last minus mean30,-0.0051148775894538506,-0.0051148775894538506,0,True
+pair difference local/A_coagulant_R204/last minus mean30,0.00091385767790262695,0.00091385767790262695,0,True
+pair difference local/A_coagulant_R206/last minus mean30,-0.0063052434456928735,-0.0063052434456928735,0,True
+pair difference local/A_coagulant_R208/last minus mean30,0.0024588014981273276,0.0024588014981273276,0,True
+pair difference local/A_coagulant_R210/last minus mean30,0.000944134078212297,0.000944134078212297,0,True
+pair difference local/A_coagulant_R212/last minus mean30,-0.0094990583804143019,-0.0094990583804143019,0,True
+pair difference local/A_coagulant_R214/last minus mean30,-0.02079234972677596,-0.02079234972677596,0,True
+pair difference local/A_coagulant_R216/last minus mean30,-0.13917948717948722,-0.13917948717948722,0,True
+pair difference local/A_coagulant_R218/last minus mean30,-0.010266666666666674,-0.010266666666666674,0,True
+pair difference local/A_coagulant_R220/last minus mean30,0.019213541666666667,0.019213541666666667,0,True
+pair difference local/A_coagulant_R222/last minus mean30,0.0034090909090909172,0.0034090909090909172,0,True
+pair difference local/A_coagulant_R224/last minus mean30,-0.0047407407407407398,-0.0047407407407407398,0,True
+pair difference local/A_coagulant_R226/last minus mean30,-0.039666666666666676,-0.039666666666666676,0,True
+pair difference local/A_coagulant_R228/last minus mean30,-0.007222222222222234,-0.007222222222222234,0,True
+pair difference local/A_coagulant_R23/last minus mean30,0.020399558498896235,0.020399558498896235,0,True
+pair difference local/A_coagulant_R230/last minus mean30,-0.01490000000000001,-0.01490000000000001,0,True
+pair difference local/A_coagulant_R232/last minus mean30,-0.047333333333333324,-0.047333333333333324,0,True
+pair difference local/A_coagulant_R234/last minus mean30,0.015444444444444455,0.015444444444444455,0,True
+pair difference local/A_coagulant_R236/last minus mean30,0.036555555555555563,0.036555555555555563,0,True
+pair difference local/A_coagulant_R238/last minus mean30,0.048521739130434824,0.048521739130434824,0,True
+pair difference local/A_coagulant_R240/last minus mean30,0.0024463276836158288,0.0024463276836158288,0,True
+pair difference local/A_coagulant_R242/last minus mean30,-0.0028738229755178868,-0.0028738229755178868,0,True
+pair difference local/A_coagulant_R244/last minus mean30,-0.00024482109227870474,-0.00024482109227870474,0,True
+pair difference local/A_coagulant_R246/last minus mean30,-0.0014369114877589573,-0.0014369114877589573,0,True
+pair difference local/A_coagulant_R248/last minus mean30,-0.0067947269303201552,-0.0067947269303201552,0,True
+pair difference local/A_coagulant_R25/last minus mean30,0.0064896421845574565,0.0064896421845574565,0,True
+pair difference local/A_coagulant_R250/last minus mean30,-0.010111111111111112,-0.010111111111111112,0,True
+pair difference local/A_coagulant_R252/last minus mean30,-0.0077300469483568002,-0.0077300469483568002,0,True
+pair difference local/A_coagulant_R254/last minus mean30,-0.11906666666666667,-0.11906666666666667,0,True
+pair difference local/A_coagulant_R256/last minus mean30,-0.024000000000000007,-0.024000000000000007,0,True
+pair difference local/A_coagulant_R258/last minus mean30,-0.157,-0.157,0,True
+pair difference local/A_coagulant_R260/last minus mean30,-0.14266666666666669,-0.14266666666666669,0,True
+pair difference local/A_coagulant_R262/last minus mean30,-0.083333333333333343,-0.083333333333333343,0,True
+pair difference local/A_coagulant_R264/last minus mean30,-0.036666666666666653,-0.036666666666666653,0,True
+pair difference local/A_coagulant_R266/last minus mean30,-0.090499999999999983,-0.090499999999999983,0,True
+pair difference local/A_coagulant_R27/last minus mean30,0.018333333333333313,0.018333333333333313,0,True
+pair difference local/A_coagulant_R29/last minus mean30,0.0053333333333333288,0.0053333333333333288,0,True
+pair difference local/A_coagulant_R31/last minus mean30,-0.036999999999999991,-0.036999999999999991,0,True
+pair difference local/A_coagulant_R33/last minus mean30,-0.079500000000000001,-0.079500000000000001,0,True
+pair difference local/A_coagulant_R35/last minus mean30,-0.079833333333333353,-0.079833333333333353,0,True
+pair difference local/A_coagulant_R37/last minus mean30,-0.080500000000000002,-0.080500000000000002,0,True
+pair difference local/A_coagulant_R39/last minus mean30,-0.084166666666666681,-0.084166666666666681,0,True
+pair difference local/A_coagulant_R41/last minus mean30,0.0028333333333333266,0.0028333333333333266,0,True
+pair difference local/A_coagulant_R43/last minus mean30,0.003166666666666651,0.003166666666666651,0,True
+pair difference local/A_coagulant_R45/last minus mean30,0.00066666666666666263,0.00066666666666666263,0,True
+pair difference local/A_coagulant_R47/last minus mean30,-0.00033333333333332438,-0.00033333333333332438,0,True
+pair difference local/A_coagulant_R49/last minus mean30,-0.00033333333333332438,-0.00033333333333332438,0,True
+pair difference local/A_coagulant_R51/last minus mean30,-0.060166666666666688,-0.060166666666666688,0,True
+pair difference local/A_coagulant_R53/last minus mean30,-0.059500000000000011,-0.059500000000000011,0,True
+pair difference local/A_coagulant_R55/last minus mean30,-0.058833333333333321,-0.058833333333333321,0,True
+pair difference local/A_coagulant_R57/last minus mean30,-0.02288888888888891,-0.02288888888888891,0,True
+pair difference local/A_coagulant_R59/last minus mean30,-0.0023333333333333539,-0.0023333333333333539,0,True
+pair difference local/A_coagulant_R61/last minus mean30,-0.0019444444444444431,-0.0019444444444444431,0,True
+pair difference local/A_coagulant_R63/last minus mean30,-0.052166666666666667,-0.052166666666666667,0,True
+pair difference local/A_coagulant_R65/last minus mean30,-0.049999999999999989,-0.049999999999999989,0,True
+pair difference local/A_coagulant_R67/last minus mean30,-0.047833333333333353,-0.047833333333333353,0,True
+pair difference local/A_coagulant_R69/last minus mean30,-0.013555555555555564,-0.013555555555555564,0,True
+pair difference local/A_coagulant_R71/last minus mean30,-0.0073333333333333167,-0.0073333333333333167,0,True
+pair difference local/A_coagulant_R73/last minus mean30,-0.014666666666666661,-0.014666666666666661,0,True
+pair difference local/A_coagulant_R75/last minus mean30,-0.013666666666666681,-0.013666666666666681,0,True
+pair difference local/A_coagulant_R77/last minus mean30,-0.01433333333333334,-0.01433333333333334,0,True
+pair difference local/A_coagulant_R79/last minus mean30,-0.013666666666666674,-0.013666666666666674,0,True
+pair difference local/A_coagulant_R81/last minus mean30,-0.018666666666666665,-0.018666666666666665,0,True
+pair difference local/A_coagulant_R83/last minus mean30,-0.046555555555555572,-0.046555555555555572,0,True
+pair difference local/A_coagulant_R85/last minus mean30,-0.045888888888888903,-0.045888888888888903,0,True
+pair difference local/A_coagulant_R87/last minus mean30,-0.047111111111111124,-0.047111111111111124,0,True
+pair difference local/A_coagulant_R89/last minus mean30,-0.012444444444444445,-0.012444444444444445,0,True
+pair difference local/A_coagulant_R91/last minus mean30,-0.01875000000000001,-0.01875000000000001,0,True
+pair difference local/A_coagulant_R93/last minus mean30,-0.01177777777777779,-0.01177777777777779,0,True
+pair difference local/A_coagulant_R95/last minus mean30,-0.0081666666666666832,-0.0081666666666666832,0,True
+pair difference local/A_coagulant_R97/last minus mean30,-0.011444444444444452,-0.011444444444444452,0,True
+pair difference local/A_coagulant_R99/last minus mean30,0.015166666666666662,0.015166666666666662,0,True
+pair difference local/B_carbon_R23/last minus mean30,-0.045250000000000012,-0.045250000000000012,0,True
+pair difference local/B_carbon_R25/last minus mean30,-0.064944444444444402,-0.064944444444444402,0,True
+pair difference local/B_carbon_R27/last minus mean30,-0.06147222222222222,-0.06147222222222222,0,True
+pair difference local/B_carbon_R29/last minus mean30,-0.017374149659863933,-0.017374149659863933,0,True
+pair difference local/B_carbon_R31/last minus mean30,0.0067536231884057982,0.0067536231884057982,0,True
+pair difference local/B_carbon_R33/last minus mean30,0.0040977011494252868,0.0040977011494252868,0,True
+pair difference local/B_carbon_R35/last minus mean30,0.011709770114942508,0.011709770114942508,0,True
+pair difference local/B_carbon_R37/last minus mean30,0.0068821839080459857,0.0068821839080459857,0,True
+pair difference local/B_carbon_R39/last minus mean30,0.0016752136752136715,0.0016752136752136715,0,True
+pair difference local/B_carbon_R41/last minus mean30,0.0089943019943019703,0.0089943019943019703,0,True
+pair difference local/B_carbon_R43/last minus mean30,0.00630484330484328,0.00630484330484328,0,True
+pair difference local/B_carbon_R45/last minus mean30,0.013478632478632513,0.013478632478632513,0,True
+pair difference local/B_carbon_R47/last minus mean30,-0.0034843304843304723,-0.0034843304843304723,0,True
+pair difference local/B_carbon_R49/last minus mean30,-0.0056296296296296372,-0.0056296296296296372,0,True
+pair difference local/B_carbon_R51/last minus mean30,-0.0091666666666666702,-0.0091666666666666702,0,True
+pair difference local/B_carbon_R75/last minus mean30,-0.0084672364672364678,-0.0084672364672364678,0,True
+pair difference local/B_carbon_R77/last minus mean30,-0.0075555555555555584,-0.0075555555555555584,0,True
+pair difference local/B_carbon_R79/last minus mean30,-0.0089515669515669583,-0.0089515669515669583,0,True
+pair difference local/B_carbon_R81/last minus mean30,-0.0083988603988604041,-0.0083988603988604041,0,True
+pair difference local/B_carbon_R83/last minus mean30,-0.0078917378917379016,-0.0078917378917379016,0,True
+pair difference local/B_carbon_R85/last minus mean30,-0.0049173789173789367,-0.0049173789173789367,0,True
+pair difference local/B_carbon_R87/last minus mean30,0.0087902298850574684,0.0087902298850574684,0,True
+pair difference local/B_carbon_R89/last minus mean30,0.00064942528735630056,0.00064942528735630056,0,True
+pair difference local/B_carbon_R91/last minus mean30,-0.0029597701149425421,-0.0029597701149425421,0,True
+pair difference local/B_carbon_R93/last minus mean30,-0.0011551724137931069,-0.0011551724137931069,0,True
+pair difference local/B_carbon_R95/last minus mean30,0.0079401709401709514,0.0079401709401709514,0,True
+pair difference public/UF021_B001_R0004/last minus mean10,-0.21127996400714366,-0.21127996400714366,0,True
+pair difference public/UF022_B001_R0003/last minus mean10,0.026010530000000642,0.026010530000000642,0,True
+pair difference public/UF023_B001_R0006/last minus mean10,0.11354277399999901,0.11354277399999901,0,True
+pair difference public/UF024_B001_R0004/last minus mean10,0.053422408958333722,0.053422408958333722,0,True
+pair difference public/UF024_B001_R0006/last minus mean10,-19.537701155100002,-19.537701155100002,0,True
+pair difference public/UF024_B001_R0008/last minus mean10,-1.1601181688675659,-1.1601181688675659,0,True
+pair difference public/UF025_B001_R0006/last minus mean10,0.074233452560002189,0.074233452560002189,0,True
+pair difference public/UF025_B001_R0008/last minus mean10,-19.815678242300002,-19.815678242300002,0,True
+pair difference public/UF025_B001_R0010/last minus mean10,-0.24066909272352888,-0.24066909272352888,0,True
+pair difference public/UF025_B001_R0012/last minus mean10,-21.614438155999999,-21.614438155999999,0,True
+pair difference public/UF025_B001_R0014/last minus mean10,-12.295068881799999,-12.295068881799999,0,True
+pair difference public/UF025_B001_R0016/last minus mean10,0.86875141285624835,0.86875141285624835,0,True
+pair difference public/UF025_B001_R0018/last minus mean10,-21.094688563799998,-21.094688563799998,0,True
+pair difference public/UF025_B001_R0020/last minus mean10,-16.754891839899997,-16.754891839899997,0,True
+pair difference public/UF025_B001_R0022/last minus mean10,0.47906565671249979,0.47906565671249979,0,True
+pair difference public/UF025_B001_R0024/last minus mean10,-18.422841676100003,-18.422841676100003,0,True
+pair difference public/UF025_B001_R0026/last minus mean10,-0.37228130485588196,-0.37228130485588196,0,True
+pair difference public/UF025_B001_R0028/last minus mean10,-19.529739219850001,-19.529739219850001,0,True
+pair difference public/UF025_B001_R0030/last minus mean10,-0.28259740621765062,-0.28259740621765062,0,True
+pair difference public/UF026_B001_R0003/last minus mean10,0.1092330369642861,0.1092330369642861,0,True
+pair difference public/UF026_B001_R0005/last minus mean10,-21.891842479899999,-21.891842479899999,0,True
+pair difference public/UF026_B001_R0007/last minus mean10,-1.8184834201863627,-1.8184834201863627,0,True
+pair difference public/UF026_B001_R0009/last minus mean10,-19.259594846350002,-19.259594846350002,0,True
+pair difference public/UF026_B001_R0011/last minus mean10,-1.5584823797159117,-1.5584823797159117,0,True
+pair difference public/UF026_B001_R0013/last minus mean10,-21.354361670299998,-21.354361670299998,0,True
+pair difference public/UF026_B001_R0015/last minus mean10,-18.243173835699999,-18.243173835699999,0,True
+pair difference public/UF026_B001_R0017/last minus mean10,-1.2172185304292675,-1.2172185304292675,0,True
+pair difference public/UF026_B001_R0019/last minus mean10,-20.980706903799998,-20.980706903799998,0,True
+pair difference public/UF026_B001_R0021/last minus mean10,-1.88877192856744,-1.88877192856744,0,True
+pair difference public/UF026_B001_R0023/last minus mean10,-21.380949765900002,-21.380949765900002,0,True
+pair difference public/UF026_B001_R0025/last minus mean10,-1.8918125715181819,-1.8918125715181819,0,True
+pair difference public/UF026_B001_R0027/last minus mean10,-21.233403822499998,-21.233403822499998,0,True
+pair difference public/UF026_B001_R0029/last minus mean10,-1.6148511945090913,-1.6148511945090913,0,True
+pair difference public/UF026_B001_R0031/last minus mean10,-20.768833346299999,-20.768833346299999,0,True
+pair difference public/UF026_B001_R0033/last minus mean10,-1.9505778089431871,-1.9505778089431871,0,True
+pair difference public/UF027_B001_R0006/last minus mean10,0.37815361278399706,0.37815361278399706,0,True
+pair difference public/UF027_B001_R0008/last minus mean10,-22.2392950672,-22.2392950672,0,True
+pair difference public/UF027_B001_R0010/last minus mean10,-18.6082615985,-18.6082615985,0,True
+pair difference public/UF027_B001_R0012/last minus mean10,-1.3026541614021312,-1.3026541614021312,0,True
+pair difference public/UF027_B001_R0014/last minus mean10,-22.178971557600001,-22.178971557600001,0,True
+pair difference public/UF027_B001_R0016/last minus mean10,-17.7761621308,-17.7761621308,0,True
+pair difference public/UF027_B001_R0018/last minus mean10,-1.3148026040434786,-1.3148026040434786,0,True
+pair difference public/UF027_B001_R0020/last minus mean10,-20.719657768400001,-20.719657768400001,0,True
+pair difference public/UF027_B001_R0022/last minus mean10,-1.5998818336469398,-1.5998818336469398,0,True
+pair difference public/UF027_B001_R0024/last minus mean10,-20.998516701900002,-20.998516701900002,0,True
+pair difference public/UF027_B001_R0026/last minus mean10,-1.5765138216510204,-1.5765138216510204,0,True
+pair difference public/UF027_B001_R0028/last minus mean10,-22.550729918600002,-22.550729918600002,0,True
+pair difference public/UF027_B001_R0030/last minus mean10,-1.5296205659816335,-1.5296205659816335,0,True
+pair difference public/UF027_B001_R0032/last minus mean10,-22.2662463783,-22.2662463783,0,True
+pair difference public/UF027_B001_R0034/last minus mean10,-18.652322469299996,-18.652322469299996,0,True
+pair difference public/UF027_B001_R0036/last minus mean10,-1.2322133307127663,-1.2322133307127663,0,True
+pair difference public/UF027_B001_R0038/last minus mean10,-21.7100966255,-21.7100966255,0,True
+pair difference public/UF027_B001_R0040/last minus mean10,-1.6231244021163267,-1.6231244021163267,0,True
+pair difference public/UF027_B001_R0042/last minus mean10,-22.340843570400001,-22.340843570400001,0,True
+pair difference public/UF027_B001_R0044/last minus mean10,-17.685094498799998,-17.685094498799998,0,True
+pair difference public/UF027_B001_R0046/last minus mean10,-1.0455463038021291,-1.0455463038021291,0,True
+pair difference public/UF027_B001_R0048/last minus mean10,-22.191106108699998,-22.191106108699998,0,True
+pair difference public/UF027_B001_R0050/last minus mean10,-18.787946901400002,-18.787946901400002,0,True
+pair difference public/UF027_B001_R0052/last minus mean10,-1.1402298573297873,-1.1402298573297873,0,True
+pair difference public/UF027_B001_R0054/last minus mean10,-23.159311967700003,-23.159311967700003,0,True
+pair difference public/UF027_B001_R0056/last minus mean10,-1.7019227735693878,-1.7019227735693878,0,True
+pair difference public/UF027_B001_R0058/last minus mean10,-22.282261051799999,-22.282261051799999,0,True
+pair difference public/UF027_B001_R0060/last minus mean10,-1.4968919640458322,-1.4968919640458322,0,True
+pair difference public/UF027_B001_R0062/last minus mean10,-20.340487535649999,-20.340487535649999,0,True
+pair difference public/UF027_B001_R0064/last minus mean10,-1.3956242972244901,-1.3956242972244901,0,True
+pair difference public/UF028_B001_R0004/last minus mean10,0.034621771275000768,0.034621771275000768,0,True
+pair difference public/UF028_B001_R0006/last minus mean10,-21.8916416631,-21.8916416631,0,True
+pair difference public/UF028_B001_R0008/last minus mean10,-18.647024407900002,-18.647024407900002,0,True
+pair difference public/UF028_B001_R0010/last minus mean10,-1.2121049370063801,-1.2121049370063801,0,True
+pair difference public/UF028_B001_R0012/last minus mean10,-20.71723749405,-20.71723749405,0,True
+pair difference public/UF028_B001_R0014/last minus mean10,-15.780441463199999,-15.780441463199999,0,True
+pair difference public/UF028_B001_R0016/last minus mean10,-0.8154032068361694,-0.8154032068361694,0,True
+pair difference public/UF028_B001_R0018/last minus mean10,-22.033308050900001,-22.033308050900001,0,True
+pair difference public/UF028_B001_R0020/last minus mean10,-1.9564007659871816,-1.9564007659871816,0,True
+pair difference public/UF029_B001_R0002/last minus mean10,0.096893437684389072,0.096893437684389072,0,True
+pair difference public/UF057_B001_R0006/last minus mean10,0.092705985107362776,0.092705985107362776,0,True
+pair difference public/UF063_B001_R0006/last minus mean10,0.138669287650241,0.138669287650241,0,True
+pair difference public/UF064_B001_R0003/last minus mean10,0.07600903067589132,0.07600903067589132,0,True
+pair difference public/UF065_B001_R0006/last minus mean10,0.062533858704798162,0.062533858704798162,0,True
+pair difference public/UF070_B001_R0004/last minus mean10,0.10104352524545501,0.10104352524545501,0,True
+pair difference public/UF071_B001_R0004/last minus mean10,0.10082389346336063,0.10082389346336063,0,True
+pair difference public/UF072_B001_R0004/last minus mean10,0.087911434879706984,0.087911434879706984,0,True
+pair difference public/UF076_B001_R0006/last minus mean10,0.10331560426507314,0.10331560426507314,0,True
+pair difference public/UF078_B001_R0006/last minus mean10,0.15980653061050509,0.15980653061050509,0,True
+pair difference public/UF079_B001_R0005/last minus mean10,0.15423313016340157,0.15423313016340157,0,True
+pair difference public/UF080_B001_R0006/last minus mean10,-0.57598492787618838,-0.57598492787618838,0,True
+pair difference public/UF081_B001_R0006/last minus mean10,0.1059542365283821,0.1059542365283821,0,True
+pair difference public/UF083_B001_R0004/last minus mean10,0.19998934558565651,0.19998934558565651,0,True
+pair difference public/UF084_B001_R0004/last minus mean10,0.10865471349446321,0.10865471349446321,0,True
+pair difference public/UF021_B001_R0004/last minus mean30,-0.013906329948806473,-0.013906329948806473,0,True
+pair difference public/UF022_B001_R0003/last minus mean30,0.26067747998333957,0.26067747998333957,0,True
+pair difference public/UF023_B001_R0006/last minus mean30,3.5460353442999981,3.5460353442999981,0,True
+pair difference public/UF024_B001_R0004/last minus mean30,0.19763276205833347,0.19763276205833347,0,True
+pair difference public/UF024_B001_R0006/last minus mean30,-8.553485095116665,-8.553485095116665,0,True
+pair difference public/UF024_B001_R0008/last minus mean30,2.777125887681084,2.777125887681084,0,True
+pair difference public/UF025_B001_R0006/last minus mean30,-0.8167022602433327,-0.8167022602433327,0,True
+pair difference public/UF025_B001_R0008/last minus mean30,-9.7593717506666628,-9.7593717506666628,0,True
+pair difference public/UF025_B001_R0010/last minus mean30,3.9924889022480397,3.9924889022480397,0,True
+pair difference public/UF025_B001_R0012/last minus mean30,-9.7909150650000001,-9.7909150650000001,0,True
+pair difference public/UF025_B001_R0014/last minus mean30,-6.3333258731166673,-6.3333258731166673,0,True
+pair difference public/UF025_B001_R0016/last minus mean30,4.5905641309947915,4.5905641309947915,0,True
+pair difference public/UF025_B001_R0018/last minus mean30,-9.468743228400001,-9.468743228400001,0,True
+pair difference public/UF025_B001_R0020/last minus mean30,-11.693573905933334,-11.693573905933334,0,True
+pair difference public/UF025_B001_R0022/last minus mean30,3.4547949144593737,3.4547949144593737,0,True
+pair difference public/UF025_B001_R0024/last minus mean30,-9.4002392139333324,-9.4002392139333324,0,True
+pair difference public/UF025_B001_R0026/last minus mean30,2.6949956458274498,2.6949956458274498,0,True
+pair difference public/UF025_B001_R0028/last minus mean30,-9.1955499371999991,-9.1955499371999991,0,True
+pair difference public/UF025_B001_R0030/last minus mean30,4.6576528385088238,4.6576528385088238,0,True
+pair difference public/UF026_B001_R0003/last minus mean30,0.18070676429523813,0.18070676429523813,0,True
+pair difference public/UF026_B001_R0005/last minus mean30,-8.2918361296,-8.2918361296,0,True
+pair difference public/UF026_B001_R0007/last minus mean30,-1.3650548167651504,-1.3650548167651504,0,True
+pair difference public/UF026_B001_R0009/last minus mean30,-6.8492069839166696,-6.8492069839166696,0,True
+pair difference public/UF026_B001_R0011/last minus mean30,-1.1382592757651544,-1.1382592757651544,0,True
+pair difference public/UF026_B001_R0013/last minus mean30,-7.8592979118333339,-7.8592979118333339,0,True
+pair difference public/UF026_B001_R0015/last minus mean30,-9.3116547212999983,-9.3116547212999983,0,True
+pair difference public/UF026_B001_R0017/last minus mean30,-0.6429387665097579,-0.6429387665097579,0,True
+pair difference public/UF026_B001_R0019/last minus mean30,-7.071280269599999,-7.071280269599999,0,True
+pair difference public/UF026_B001_R0021/last minus mean30,-0.91153297161860358,-0.91153297161860358,0,True
+pair difference public/UF026_B001_R0023/last minus mean30,-8.1273051915000067,-8.1273051915000067,0,True
+pair difference public/UF026_B001_R0025/last minus mean30,-1.2425778682340916,-1.2425778682340916,0,True
+pair difference public/UF026_B001_R0027/last minus mean30,-7.7399128350999966,-7.7399128350999966,0,True
+pair difference public/UF026_B001_R0029/last minus mean30,-0.85942232871818192,-0.85942232871818192,0,True
+pair difference public/UF026_B001_R0031/last minus mean30,-7.6297437769333314,-7.6297437769333314,0,True
+pair difference public/UF026_B001_R0033/last minus mean30,-1.3415379163833343,-1.3415379163833343,0,True
+pair difference public/UF027_B001_R0006/last minus mean30,0.91610772059999945,0.91610772059999945,0,True
+pair difference public/UF027_B001_R0008/last minus mean30,-8.9430925436000024,-8.9430925436000024,0,True
+pair difference public/UF027_B001_R0010/last minus mean30,-10.236345115333332,-10.236345115333332,0,True
+pair difference public/UF027_B001_R0012/last minus mean30,-3.0563933219638351,-3.0563933219638351,0,True
+pair difference public/UF027_B001_R0014/last minus mean30,-8.5264706281666669,-8.5264706281666669,0,True
+pair difference public/UF027_B001_R0016/last minus mean30,-10.933931916899997,-10.933931916899997,0,True
+pair difference public/UF027_B001_R0018/last minus mean30,-2.9464540547963782,-2.9464540547963782,0,True
+pair difference public/UF027_B001_R0020/last minus mean30,-8.1012968438999984,-8.1012968438999984,0,True
+pair difference public/UF027_B001_R0022/last minus mean30,-3.0829985530823141,-3.0829985530823141,0,True
+pair difference public/UF027_B001_R0024/last minus mean30,-9.2674931510999983,-9.2674931510999983,0,True
+pair difference public/UF027_B001_R0026/last minus mean30,-3.2353733323469411,-3.2353733323469411,0,True
+pair difference public/UF027_B001_R0028/last minus mean30,-9.0080284283666643,-9.0080284283666643,0,True
+pair difference public/UF027_B001_R0030/last minus mean30,-2.837788327871432,-2.837788327871432,0,True
+pair difference public/UF027_B001_R0032/last minus mean30,-9.0924289541666639,-9.0924289541666639,0,True
+pair difference public/UF027_B001_R0034/last minus mean30,-10.560659575233331,-10.560659575233331,0,True
+pair difference public/UF027_B001_R0036/last minus mean30,-3.0096434799070932,-3.0096434799070932,0,True
+pair difference public/UF027_B001_R0038/last minus mean30,-9.6249248600000037,-9.6249248600000037,0,True
+pair difference public/UF027_B001_R0040/last minus mean30,-3.3262833757816317,-3.3262833757816317,0,True
+pair difference public/UF027_B001_R0042/last minus mean30,-8.8202866025666715,-8.8202866025666715,0,True
+pair difference public/UF027_B001_R0044/last minus mean30,-11.081731644966666,-11.081731644966666,0,True
+pair difference public/UF027_B001_R0046/last minus mean30,-2.587969697275887,-2.587969697275887,0,True
+pair difference public/UF027_B001_R0048/last minus mean30,-9.0611173068666631,-9.0611173068666631,0,True
+pair difference public/UF027_B001_R0050/last minus mean30,-10.741098667466666,-10.741098667466666,0,True
+pair difference public/UF027_B001_R0052/last minus mean30,-3.0181828288014199,-3.0181828288014199,0,True
+pair difference public/UF027_B001_R0054/last minus mean30,-8.9995923914333353,-8.9995923914333353,0,True
+pair difference public/UF027_B001_R0056/last minus mean30,-3.208912224777551,-3.208912224777551,0,True
+pair difference public/UF027_B001_R0058/last minus mean30,-8.8920019331333329,-8.8920019331333329,0,True
+pair difference public/UF027_B001_R0060/last minus mean30,-3.0940828461736123,-3.0940828461736123,0,True
+pair difference public/UF027_B001_R0062/last minus mean30,-7.9285461107166668,-7.9285461107166668,0,True
+pair difference public/UF027_B001_R0064/last minus mean30,-2.8695021304326573,-2.8695021304326573,0,True
+pair difference public/UF028_B001_R0004/last minus mean30,0.46988165807499982,0.46988165807499982,0,True
+pair difference public/UF028_B001_R0006/last minus mean30,-8.4255175894333334,-8.4255175894333334,0,True
+pair difference public/UF028_B001_R0008/last minus mean30,-9.9626823792333283,-9.9626823792333283,0,True
+pair difference public/UF028_B001_R0010/last minus mean30,-2.9184810812156012,-2.9184810812156012,0,True
+pair difference public/UF028_B001_R0012/last minus mean30,-8.5437254165833334,-8.5437254165833334,0,True
+pair difference public/UF028_B001_R0014/last minus mean30,-10.253427899633333,-10.253427899633333,0,True
+pair difference public/UF028_B001_R0016/last minus mean30,-2.4597407839078009,-2.4597407839078009,0,True
+pair difference public/UF028_B001_R0018/last minus mean30,-8.8707025864666669,-8.8707025864666669,0,True
+pair difference public/UF028_B001_R0020/last minus mean30,-3.9939487873427328,-3.9939487873427328,0,True
+pair difference public/UF029_B001_R0002/last minus mean30,0.37872915847028676,0.37872915847028676,0,True
+pair difference public/UF057_B001_R0006/last minus mean30,0.16283961945397146,0.16283961945397146,0,True
+pair difference public/UF063_B001_R0006/last minus mean30,0.17988259876526025,0.17988259876526025,0,True
+pair difference public/UF064_B001_R0003/last minus mean30,0.074004408240831876,0.074004408240831876,0,True
+pair difference public/UF065_B001_R0006/last minus mean30,0.1293293562543924,0.1293293562543924,0,True
+pair difference public/UF070_B001_R0004/last minus mean30,-0.12375669545319901,-0.12375669545319901,0,True
+pair difference public/UF071_B001_R0004/last minus mean30,0.17466162368959537,0.17466162368959537,0,True
+pair difference public/UF072_B001_R0004/last minus mean30,0.14018501443072862,0.14018501443072862,0,True
+pair difference public/UF076_B001_R0006/last minus mean30,0.20997999407869894,0.20997999407869894,0,True
+pair difference public/UF078_B001_R0006/last minus mean30,0.30068983063781718,0.30068983063781718,0,True
+pair difference public/UF079_B001_R0005/last minus mean30,0.31052951482686286,0.31052951482686286,0,True
+pair difference public/UF080_B001_R0006/last minus mean30,0.0042558947777813216,0.0042558947777813216,0,True
+pair difference public/UF081_B001_R0006/last minus mean30,0.23327154048595833,0.23327154048595833,0,True
+pair difference public/UF083_B001_R0004/last minus mean30,0.32032271262310585,0.32032271262310585,0,True
+pair difference public/UF084_B001_R0004/last minus mean30,0.26007197001464244,0.26007197001464244,0,True
+local/last minus mean10/EE total,-0.005676367318910509,-0.0056763673189105081,8.6736173798840355e-19,True
+local/last minus mean10/PE total,0.0004228472867188525,0.0004228472867188525,0,True
+local/last minus mean10/one/n_episodes,1,1,0,True
+local/last minus mean10/one/n_origins,1,1,0,True
+local/last minus mean10/one/old EE,0.00062121212121212118,0.00062121212121212118,0,True
+local/last minus mean10/one/old PE,1.0879660342311263e-05,1.0879660342311263e-05,0,True
+local/last minus mean10/2_to_29/n_episodes,74,74,0,True
+local/last minus mean10/2_to_29/n_origins,341,341,0,True
+local/last minus mean10/2_to_29/old EE,-0.006775653518476408,-0.006775653518476408,0,True
+local/last minus mean10/2_to_29/old PE,-0.00035889611251160917,-0.00035889611251160923,5.4210108624275222e-20,True
+local/last minus mean10/at_least_30/n_episodes,57,57,0,True
+local/last minus mean10/at_least_30/n_origins,7195,7195,0,True
+local/last minus mean10/at_least_30/old EE,0.00047807407835377788,0.00047807407835377788,0,True
+local/last minus mean10/at_least_30/old PE,0.00077086373888815053,0.00077086373888815042,1.0842021724855044e-19,True
+local/last minus mean30/EE total,-0.013181491417666454,-0.013181491417666454,0,True
+local/last minus mean30/PE total,-0.001352217947016939,-0.0013522179470169388,2.1684043449710089e-19,True
+local/last minus mean30/one/n_episodes,1,1,0,True
+local/last minus mean30/one/n_origins,1,1,0,True
+local/last minus mean30/one/old EE,0.00013888888888888873,0.00013888888888888873,0,True
+local/last minus mean30/one/old PE,2.4324443854760928e-06,2.4324443854760928e-06,0,True
+local/last minus mean30/2_to_29/n_episodes,74,74,0,True
+local/last minus mean30/2_to_29/n_origins,341,341,0,True
+local/last minus mean30/2_to_29/old EE,-0.013115160159533564,-0.013115160159533564,0,True
+local/last minus mean30/2_to_29/old PE,-0.0008610410861969839,-0.00086104108619698401,1.0842021724855044e-19,True
+local/last minus mean30/at_least_30/n_episodes,57,57,0,True
+local/last minus mean30/at_least_30/n_origins,7195,7195,0,True
+local/last minus mean30/at_least_30/old EE,-0.00020522014702177978,-0.00020522014702177978,0,True
+local/last minus mean30/at_least_30/old PE,-0.00049360930520543091,-0.00049360930520543091,0,True
+public/last minus mean10/EE total,-8.9857906088640913,-8.9857906088640895,1.7763568394002505e-15,True
+public/last minus mean10/PE total,0.087450474435390058,0.087450474435390071,1.3877787807814457e-17,True
+public/last minus mean10/one/n_episodes,32,32,0,True
+public/last minus mean10/one/n_origins,32,32,0,True
+public/last minus mean10/one/old EE,-7.3714050584550561,-7.3714050584550561,0,True
+public/last minus mean10/one/old PE,-0.0089536937739177307,-0.0089536937739177307,0,True
+public/last minus mean10/2_to_29/n_episodes,15,15,0,True
+public/last minus mean10/2_to_29/n_origins,153,153,0,True
+public/last minus mean10/2_to_29/old EE,-1.2548076004285584,-1.2548076004285587,2.2204460492503131e-16,True
+public/last minus mean10/2_to_29/old PE,-0.0031079959810077521,-0.0031079959810077521,0,True
+public/last minus mean10/at_least_30/n_episodes,42,42,0,True
+public/last minus mean10/at_least_30/n_origins,73087,73087,0,True
+public/last minus mean10/at_least_30/old EE,-0.35957794998047515,-0.35957794998047515,0,True
+public/last minus mean10/at_least_30/old PE,0.099512164190315541,0.099512164190315541,0,True
+public/last minus mean30/EE total,-4.1172423730781098,-4.1172423730781098,0,True
+public/last minus mean30/PE total,0.19468043781439159,0.19468043781439162,2.7755575615628914e-17,True
+public/last minus mean30/one/n_episodes,32,32,0,True
+public/last minus mean30/one/n_origins,32,32,0,True
+public/last minus mean30/one/old EE,-3.3207494945816478,-3.3207494945816478,0,True
+public/last minus mean30/one/old PE,-0.0040335558605984097,-0.0040335558605984097,0,True
+public/last minus mean30/2_to_29/n_episodes,15,15,0,True
+public/last minus mean30/2_to_29/n_origins,153,153,0,True
+public/last minus mean30/2_to_29/old EE,-0.47931629643542079,-0.47931629643542079,0,True
+public/last minus mean30/2_to_29/old PE,-0.00071667960854760111,-0.00071667960854760111,0,True
+public/last minus mean30/at_least_30/n_episodes,42,42,0,True
+public/last minus mean30/at_least_30/n_origins,73087,73087,0,True
+public/last minus mean30/at_least_30/old EE,-0.31717658206104099,-0.31717658206104099,0,True
+public/last minus mean30/at_least_30/old PE,0.19943067328353761,0.19943067328353761,0,True
+local/last minus mean10/eligible_count_group/sum EE,-0.005676367318910509,-0.0056763673189105081,8.6736173798840355e-19,True
+local/last minus mean10/eligible_count_group/sum PE,0.00042284728671885261,0.0004228472867188525,1.0842021724855044e-19,True
+local/last minus mean10/observed_duration_group/sum EE,-0.0056763673189105081,-0.0056763673189105081,0,True
+local/last minus mean10/observed_duration_group/sum PE,0.00042284728671885256,0.0004228472867188525,5.4210108624275222e-20,True
+local/last minus mean10/fold sum EE,-0.0056763673189105081,-0.0056763673189105081,0,True
+local/last minus mean10/fold sum PE,0.00042284728671885261,0.0004228472867188525,1.0842021724855044e-19,True
+local/last minus mean10/F1/eligible_count_group/sum EE,-0.003730599185311195,-0.0037305991853111959,8.6736173798840355e-19,True
+local/last minus mean10/F1/eligible_count_group/sum PE,0.00070134005572508921,0.00070134005572508942,2.1684043449710089e-19,True
+local/last minus mean10/F1/observed_duration_group/sum EE,-0.003730599185311195,-0.0037305991853111959,8.6736173798840355e-19,True
+local/last minus mean10/F1/observed_duration_group/sum PE,0.00070134005572508921,0.00070134005572508942,2.1684043449710089e-19,True
+local/last minus mean10/F2/eligible_count_group/sum EE,0.0012059051939763059,0.0012059051939763057,2.1684043449710089e-19,True
+local/last minus mean10/F2/eligible_count_group/sum PE,3.781345362876444e-05,3.7813453628764467e-05,2.7105054312137611e-20,True
+local/last minus mean10/F2/observed_duration_group/sum EE,0.0012059051939763059,0.0012059051939763057,2.1684043449710089e-19,True
+local/last minus mean10/F2/observed_duration_group/sum PE,3.781345362876444e-05,3.7813453628764467e-05,2.7105054312137611e-20,True
+local/last minus mean10/F3/eligible_count_group/sum EE,-0.0027207374572656854,-0.0027207374572656854,0,True
+local/last minus mean10/F3/eligible_count_group/sum PE,-0.00040957940825261989,-0.00040957940825261989,0,True
+local/last minus mean10/F3/observed_duration_group/sum EE,-0.0027207374572656854,-0.0027207374572656854,0,True
+local/last minus mean10/F3/observed_duration_group/sum PE,-0.00040957940825261995,-0.00040957940825261989,5.4210108624275222e-20,True
+local/last minus mean10/F4/eligible_count_group/sum EE,-0.00024632841199557782,-0.00024632841199557793,1.0842021724855044e-19,True
+local/last minus mean10/F4/eligible_count_group/sum PE,0.00047220379461324091,0.0004722037946132408,1.0842021724855044e-19,True
+local/last minus mean10/F4/observed_duration_group/sum EE,-0.00024632841199557782,-0.00024632841199557793,1.0842021724855044e-19,True
+local/last minus mean10/F4/observed_duration_group/sum PE,0.00047220379461324091,0.0004722037946132408,1.0842021724855044e-19,True
+local/last minus mean10/F5/eligible_count_group/sum EE,-0.00018460745831435515,-0.00018460745831435515,0,True
+local/last minus mean10/F5/eligible_count_group/sum PE,-0.00037893060899562225,-0.00037893060899562225,0,True
+local/last minus mean10/F5/observed_duration_group/sum EE,-0.00018460745831435515,-0.00018460745831435515,0,True
+local/last minus mean10/F5/observed_duration_group/sum PE,-0.00037893060899562225,-0.00037893060899562225,0,True
+local/last minus mean30/eligible_count_group/sum EE,-0.013181491417666455,-0.013181491417666454,1.7347234759768071e-18,True
+local/last minus mean30/eligible_count_group/sum PE,-0.0013522179470169386,-0.0013522179470169388,2.1684043449710089e-19,True
+local/last minus mean30/observed_duration_group/sum EE,-0.013181491417666454,-0.013181491417666454,0,True
+local/last minus mean30/observed_duration_group/sum PE,-0.001352217947016939,-0.0013522179470169388,2.1684043449710089e-19,True
+local/last minus mean30/fold sum EE,-0.013181491417666455,-0.013181491417666454,1.7347234759768071e-18,True
+local/last minus mean30/fold sum PE,-0.0013522179470169386,-0.0013522179470169388,2.1684043449710089e-19,True
+local/last minus mean30/F1/eligible_count_group/sum EE,-0.0055321741770402956,-0.0055321741770402964,8.6736173798840355e-19,True
+local/last minus mean30/F1/eligible_count_group/sum PE,0.00063990977842642979,0.00063990977842642979,0,True
+local/last minus mean30/F1/observed_duration_group/sum EE,-0.0055321741770402964,-0.0055321741770402964,0,True
+local/last minus mean30/F1/observed_duration_group/sum PE,0.00063990977842642979,0.00063990977842642979,0,True
+local/last minus mean30/F2/eligible_count_group/sum EE,0.00021341422208530955,0.00021341422208530966,1.0842021724855044e-19,True
+local/last minus mean30/F2/eligible_count_group/sum PE,-0.00019158816505240807,-0.0001915881650524081,2.7105054312137611e-20,True
+local/last minus mean30/F2/observed_duration_group/sum EE,0.00021341422208530955,0.00021341422208530966,1.0842021724855044e-19,True
+local/last minus mean30/F2/observed_duration_group/sum PE,-0.00019158816505240807,-0.0001915881650524081,2.7105054312137611e-20,True
+local/last minus mean30/F3/eligible_count_group/sum EE,-0.0064964994483793963,-0.0064964994483793963,0,True
+local/last minus mean30/F3/eligible_count_group/sum PE,-0.0015829021272831798,-0.0015829021272831796,2.1684043449710089e-19,True
+local/last minus mean30/F3/observed_duration_group/sum EE,-0.0064964994483793963,-0.0064964994483793963,0,True
+local/last minus mean30/F3/observed_duration_group/sum PE,-0.0015829021272831796,-0.0015829021272831796,0,True
+local/last minus mean30/F4/eligible_count_group/sum EE,-0.0011168573734344418,-0.0011168573734344415,2.1684043449710089e-19,True
+local/last minus mean30/F4/eligible_count_group/sum PE,0.00029406041307328241,0.00029406041307328262,2.1684043449710089e-19,True
+local/last minus mean30/F4/observed_duration_group/sum EE,-0.0011168573734344418,-0.0011168573734344415,2.1684043449710089e-19,True
+local/last minus mean30/F4/observed_duration_group/sum PE,0.00029406041307328241,0.00029406041307328262,2.1684043449710089e-19,True
+local/last minus mean30/F5/eligible_count_group/sum EE,-0.00024937464089762996,-0.00024937464089762996,0,True
+local/last minus mean30/F5/eligible_count_group/sum PE,-0.00051169784618106335,-0.00051169784618106335,0,True
+local/last minus mean30/F5/observed_duration_group/sum EE,-0.00024937464089762996,-0.00024937464089762996,0,True
+local/last minus mean30/F5/observed_duration_group/sum PE,-0.00051169784618106335,-0.00051169784618106335,0,True
+public/last minus mean10/eligible_count_group/sum EE,-8.9857906088640895,-8.9857906088640895,0,True
+public/last minus mean10/eligible_count_group/sum PE,0.087450474435390058,0.087450474435390071,1.3877787807814457e-17,True
+public/last minus mean10/observed_duration_group/sum EE,-8.9857906088640913,-8.9857906088640895,1.7763568394002505e-15,True
+public/last minus mean10/observed_duration_group/sum PE,0.087450474435390044,0.087450474435390071,2.7755575615628914e-17,True
+public/last minus mean10/fold sum EE,-8.9857906088640913,-8.9857906088640895,1.7763568394002505e-15,True
+public/last minus mean10/fold sum PE,0.087450474435390071,0.087450474435390071,0,True
+public/last minus mean10/F1/eligible_count_group/sum EE,-8.9960789869371016,-8.9960789869371034,1.7763568394002505e-15,True
+public/last minus mean10/F1/eligible_count_group/sum PE,-0.032299307685263144,-0.032299307685263137,6.9388939039072284e-18,True
+public/last minus mean10/F1/observed_duration_group/sum EE,-8.9960789869371034,-8.9960789869371034,0,True
+public/last minus mean10/F1/observed_duration_group/sum PE,-0.032299307685263144,-0.032299307685263137,6.9388939039072284e-18,True
+public/last minus mean10/F2/eligible_count_group/sum EE,0,0,0,True
+public/last minus mean10/F2/eligible_count_group/sum PE,0,0,0,True
+public/last minus mean10/F2/observed_duration_group/sum EE,0,0,0,True
+public/last minus mean10/F2/observed_duration_group/sum PE,0,0,0,True
+public/last minus mean10/F3/eligible_count_group/sum EE,0.0010416402821051998,0.0010416402821051998,0,True
+public/last minus mean10/F3/eligible_count_group/sum PE,0.0037805093828583904,0.0037805093828583904,0,True
+public/last minus mean10/F3/observed_duration_group/sum EE,0.0010416402821051998,0.0010416402821051998,0,True
+public/last minus mean10/F3/observed_duration_group/sum PE,0.0037805093828583904,0.0037805093828583904,0,True
+public/last minus mean10/F4/eligible_count_group/sum EE,0.0063706857372972268,0.0063706857372972268,0,True
+public/last minus mean10/F4/eligible_count_group/sum PE,0.036194843166621644,0.036194843166621644,0,True
+public/last minus mean10/F4/observed_duration_group/sum EE,0.0063706857372972268,0.0063706857372972268,0,True
+public/last minus mean10/F4/observed_duration_group/sum PE,0.036194843166621644,0.036194843166621644,0,True
+public/last minus mean10/F5/eligible_count_group/sum EE,0.0028760520536100362,0.0028760520536100357,4.3368086899420177e-19,True
+public/last minus mean10/F5/eligible_count_group/sum PE,0.079774429571173172,0.079774429571173172,0,True
+public/last minus mean10/F5/observed_duration_group/sum EE,0.0028760520536100362,0.0028760520536100357,4.3368086899420177e-19,True
+public/last minus mean10/F5/observed_duration_group/sum PE,0.079774429571173172,0.079774429571173172,0,True
+public/last minus mean30/eligible_count_group/sum EE,-4.1172423730781098,-4.1172423730781098,0,True
+public/last minus mean30/eligible_count_group/sum PE,0.19468043781439159,0.19468043781439162,2.7755575615628914e-17,True
+public/last minus mean30/observed_duration_group/sum EE,-4.1172423730781089,-4.1172423730781098,8.8817841970012523e-16,True
+public/last minus mean30/observed_duration_group/sum PE,0.19468043781439159,0.19468043781439162,2.7755575615628914e-17,True
+public/last minus mean30/fold sum EE,-4.1172423730781098,-4.1172423730781098,0,True
+public/last minus mean30/fold sum PE,0.19468043781439159,0.19468043781439162,2.7755575615628914e-17,True
+public/last minus mean30/F1/eligible_count_group/sum EE,-4.1439420065930133,-4.1439420065930141,8.8817841970012523e-16,True
+public/last minus mean30/F1/eligible_count_group/sum PE,-0.026104059614201432,-0.026104059614201432,0,True
+public/last minus mean30/F1/observed_duration_group/sum EE,-4.1439420065930133,-4.1439420065930141,8.8817841970012523e-16,True
+public/last minus mean30/F1/observed_duration_group/sum PE,-0.026104059614201435,-0.026104059614201432,3.4694469519536142e-18,True
+public/last minus mean30/F2/eligible_count_group/sum EE,0,0,0,True
+public/last minus mean30/F2/eligible_count_group/sum PE,0,0,0,True
+public/last minus mean30/F2/observed_duration_group/sum EE,0,0,0,True
+public/last minus mean30/F2/observed_duration_group/sum PE,0,0,0,True
+public/last minus mean30/F3/eligible_count_group/sum EE,0.0018296586455502411,0.0018296586455502411,0,True
+public/last minus mean30/F3/eligible_count_group/sum PE,0.0066405282089811489,0.0066405282089811489,0,True
+public/last minus mean30/F3/observed_duration_group/sum EE,0.0018296586455502411,0.0018296586455502411,0,True
+public/last minus mean30/F3/observed_duration_group/sum PE,0.0066405282089811489,0.0066405282089811489,0,True
+public/last minus mean30/F4/eligible_count_group/sum EE,0.0064528798418832523,0.0064528798418832523,0,True
+public/last minus mean30/F4/eligible_count_group/sum PE,0.059021280972823179,0.059021280972823179,0,True
+public/last minus mean30/F4/observed_duration_group/sum EE,0.0064528798418832523,0.0064528798418832523,0,True
+public/last minus mean30/F4/observed_duration_group/sum PE,0.059021280972823179,0.059021280972823179,0,True
+public/last minus mean30/F5/eligible_count_group/sum EE,0.018417095027470416,0.018417095027470416,0,True
+public/last minus mean30/F5/eligible_count_group/sum PE,0.15512268824678871,0.15512268824678871,0,True
+public/last minus mean30/F5/observed_duration_group/sum EE,0.018417095027470416,0.018417095027470416,0,True
+public/last minus mean30/F5/observed_duration_group/sum PE,0.15512268824678871,0.15512268824678871,0,True
+local/2_to_29/coverage/n_episodes,74,74,0,True
+local/2_to_29/coverage/n_origins,341,341,0,True
+local/2_to_29/coverage/retained_origins,0,0,0,True
+local/2_to_29/coverage/lost_episodes,74,74,0,True
+local/at_least_30/coverage/n_episodes,57,57,0,True
+local/at_least_30/coverage/n_origins,7195,7195,0,True
+local/at_least_30/coverage/retained_origins,5485,5485,0,True
+local/at_least_30/coverage/lost_episodes,0,0,0,True
+local/one/coverage/n_episodes,1,1,0,True
+local/one/coverage/n_origins,1,1,0,True
+local/one/coverage/retained_origins,0,0,0,True
+local/one/coverage/lost_episodes,1,1,0,True
+public/2_to_29/coverage/n_episodes,15,15,0,True
+public/2_to_29/coverage/n_origins,153,153,0,True
+public/2_to_29/coverage/retained_origins,0,0,0,True
+public/2_to_29/coverage/lost_episodes,15,15,0,True
+public/at_least_30/coverage/n_episodes,42,42,0,True
+public/at_least_30/coverage/n_origins,73087,73087,0,True
+public/at_least_30/coverage/retained_origins,72140,72140,0,True
+public/at_least_30/coverage/lost_episodes,0,0,0,True
+public/one/coverage/n_episodes,32,32,0,True
+public/one/coverage/n_origins,32,32,0,True
+public/one/coverage/retained_origins,0,0,0,True
+public/one/coverage/lost_episodes,32,32,0,True
+local/point30/P/0.5/grid loss,0.058616323001662259,0.058616323001662259,0,True
+local/point30/P/0.5/grid uptake,0.31773584905660379,0.31773584905660379,0,True
+local/point30/P/0.5/primary episodes,11,11,0,True
+local/point30/P/0.5/primary origins,1255,1255,0,True
+local/point30/P/selected prediction maximum difference,0,0,0,True
+local/point30/P/0.6/grid loss,0.059207385425660466,0.059207385425660466,0,True
+local/point30/P/0.6/grid uptake,0.24981132075471699,0.24981132075471699,0,True
+local/point30/P/0.6/primary episodes,11,11,0,True
+local/point30/P/0.6/primary origins,1255,1255,0,True
+local/point30/P/0.7/grid loss,0.063858390568408474,0.063858390568408474,0,True
+local/point30/P/0.7/grid uptake,0.083773584905660378,0.083773584905660378,0,True
+local/point30/P/0.7/primary episodes,11,11,0,True
+local/point30/P/0.7/primary origins,1255,1255,0,True
+local/point30/P/0.8/grid loss,0.066477464967671832,0.066477464967671832,0,True
+local/point30/P/0.8/grid uptake,0.0030188679245283017,0.0030188679245283017,0,True
+local/point30/P/0.8/primary episodes,11,11,0,True
+local/point30/P/0.8/primary origins,1255,1255,0,True
+local/point30/P/0.9/grid loss,0.066697094343271257,0.066697094343271257,0,True
+local/point30/P/0.9/grid uptake,0,0,0,True
+local/point30/P/0.9/primary episodes,11,11,0,True
+local/point30/P/0.9/primary origins,1255,1255,0,True
+local/point30/P/always_baseline/grid loss,0.066697094343271257,0.066697094343271257,0,True
+local/point30/P/always_baseline/grid uptake,0,0,0,True
+local/point30/P/always_baseline/primary episodes,11,11,0,True
+local/point30/P/always_baseline/primary origins,1255,1255,0,True
+local/point30/PQ/0.5/grid loss,0.060464101342057382,0.060464101342057382,0,True
+local/point30/PQ/0.5/grid uptake,0.390188679245283,0.390188679245283,0,True
+local/point30/PQ/0.5/primary episodes,11,11,0,True
+local/point30/PQ/0.5/primary origins,1255,1255,0,True
+local/point30/PQ/0.6/grid loss,0.059599539350349694,0.059599539350349694,0,True
+local/point30/PQ/0.6/grid uptake,0.28754716981132078,0.28754716981132078,0,True
+local/point30/PQ/0.6/primary episodes,11,11,0,True
+local/point30/PQ/0.6/primary origins,1255,1255,0,True
+local/point30/PQ/selected prediction maximum difference,0,0,0,True
+local/point30/PQ/0.7/grid loss,0.059731699609575403,0.059731699609575403,0,True
+local/point30/PQ/0.7/grid uptake,0.21358490566037736,0.21358490566037736,0,True
+local/point30/PQ/0.7/primary episodes,11,11,0,True
+local/point30/PQ/0.7/primary origins,1255,1255,0,True
+local/point30/PQ/0.8/grid loss,0.065632656589367774,0.065632656589367774,0,True
+local/point30/PQ/0.8/grid uptake,0.036981132075471698,0.036981132075471698,0,True
+local/point30/PQ/0.8/primary episodes,11,11,0,True
+local/point30/PQ/0.8/primary origins,1255,1255,0,True
+local/point30/PQ/0.9/grid loss,0.066698461579424037,0.066698461579424037,0,True
+local/point30/PQ/0.9/grid uptake,0.0015094339622641509,0.0015094339622641509,0,True
+local/point30/PQ/0.9/primary episodes,11,11,0,True
+local/point30/PQ/0.9/primary origins,1255,1255,0,True
+local/point30/PQ/always_baseline/grid loss,0.066697094343271257,0.066697094343271257,0,True
+local/point30/PQ/always_baseline/grid uptake,0,0,0,True
+local/point30/PQ/always_baseline/primary episodes,11,11,0,True
+local/point30/PQ/always_baseline/primary origins,1255,1255,0,True
+local/mean30/P/0.5/grid loss,0.01988236299620643,0.01988236299620643,0,True
+local/mean30/P/0.5/grid uptake,0.19773584905660377,0.19773584905660377,0,True
+local/mean30/P/0.5/primary episodes,11,11,0,True
+local/mean30/P/0.5/primary origins,1255,1255,0,True
+local/mean30/P/selected prediction maximum difference,0,0,0,True
+local/mean30/P/0.6/grid loss,0.020005910306673914,0.020005910306673914,0,True
+local/mean30/P/0.6/grid uptake,0.17660377358490567,0.17660377358490567,0,True
+local/mean30/P/0.6/primary episodes,11,11,0,True
+local/mean30/P/0.6/primary origins,1255,1255,0,True
+local/mean30/P/0.7/grid loss,0.020026236986162009,0.020026236986162009,0,True
+local/mean30/P/0.7/grid uptake,0.13132075471698113,0.13132075471698113,0,True
+local/mean30/P/0.7/primary episodes,11,11,0,True
+local/mean30/P/0.7/primary origins,1255,1255,0,True
+local/mean30/P/0.8/grid loss,0.020370763701801412,0.020370763701801412,0,True
+local/mean30/P/0.8/grid uptake,0.080000000000000002,0.080000000000000002,0,True
+local/mean30/P/0.8/primary episodes,11,11,0,True
+local/mean30/P/0.8/primary origins,1255,1255,0,True
+local/mean30/P/0.9/grid loss,0.021025314582577934,0.021025314582577934,0,True
+local/mean30/P/0.9/grid uptake,0.018867924528301886,0.018867924528301886,0,True
+local/mean30/P/0.9/primary episodes,11,11,0,True
+local/mean30/P/0.9/primary origins,1255,1255,0,True
+local/mean30/P/always_baseline/grid loss,0.021385290823896518,0.021385290823896518,0,True
+local/mean30/P/always_baseline/grid uptake,0,0,0,True
+local/mean30/P/always_baseline/primary episodes,11,11,0,True
+local/mean30/P/always_baseline/primary origins,1255,1255,0,True
+local/mean30/PQ/0.5/grid loss,0.019987044194461932,0.019987044194461932,0,True
+local/mean30/PQ/0.5/grid uptake,0.31396226415094342,0.31396226415094342,0,True
+local/mean30/PQ/0.5/primary episodes,11,11,0,True
+local/mean30/PQ/0.5/primary origins,1255,1255,0,True
+local/mean30/PQ/selected prediction maximum difference,0,0,0,True
+local/mean30/PQ/0.6/grid loss,0.020144697452410574,0.020144697452410574,0,True
+local/mean30/PQ/0.6/grid uptake,0.22339622641509435,0.22339622641509435,0,True
+local/mean30/PQ/0.6/primary episodes,11,11,0,True
+local/mean30/PQ/0.6/primary origins,1255,1255,0,True
+local/mean30/PQ/0.7/grid loss,0.020370424031772336,0.020370424031772336,0,True
+local/mean30/PQ/0.7/grid uptake,0.14415094339622642,0.14415094339622642,0,True
+local/mean30/PQ/0.7/primary episodes,11,11,0,True
+local/mean30/PQ/0.7/primary origins,1255,1255,0,True
+local/mean30/PQ/0.8/grid loss,0.02084112959519719,0.02084112959519719,0,True
+local/mean30/PQ/0.8/grid uptake,0.092830188679245279,0.092830188679245279,0,True
+local/mean30/PQ/0.8/primary episodes,11,11,0,True
+local/mean30/PQ/0.8/primary origins,1255,1255,0,True
+local/mean30/PQ/0.9/grid loss,0.021304087244065201,0.021304087244065201,0,True
+local/mean30/PQ/0.9/grid uptake,0.020377358490566037,0.020377358490566037,0,True
+local/mean30/PQ/0.9/primary episodes,11,11,0,True
+local/mean30/PQ/0.9/primary origins,1255,1255,0,True
+local/mean30/PQ/always_baseline/grid loss,0.021385290823896518,0.021385290823896518,0,True
+local/mean30/PQ/always_baseline/grid uptake,0,0,0,True
+local/mean30/PQ/always_baseline/primary episodes,11,11,0,True
+local/mean30/PQ/always_baseline/primary origins,1255,1255,0,True
+public/point30/P/0.5/grid loss,1.3564322847133057,1.3564322847133057,0,True
+public/point30/P/0.5/grid uptake,0.00043673141018273759,0.00043673141018273759,0,True
+public/point30/P/0.5/primary episodes,10,10,0,True
+public/point30/P/0.5/primary origins,9956,9956,0,True
+public/point30/P/0.6/grid loss,1.3256686529845094,1.3256686529845094,0,True
+public/point30/P/0.6/grid uptake,6.8957591081484889e-05,6.8957591081484889e-05,0,True
+public/point30/P/0.6/primary episodes,10,10,0,True
+public/point30/P/0.6/primary origins,9956,9956,0,True
+public/point30/P/0.7/grid loss,1.3256686529845094,1.3256686529845094,0,True
+public/point30/P/0.7/grid uptake,4.5971727387656588e-05,4.5971727387656588e-05,0,True
+public/point30/P/0.7/primary episodes,10,10,0,True
+public/point30/P/0.7/primary origins,9956,9956,0,True
+public/point30/P/0.8/grid loss,1.3249572834870555,1.3249572834870555,0,True
+public/point30/P/0.8/grid uptake,0,0,0,True
+public/point30/P/0.8/primary episodes,10,10,0,True
+public/point30/P/0.8/primary origins,9956,9956,0,True
+public/point30/P/0.9/grid loss,1.3249572834870555,1.3249572834870555,0,True
+public/point30/P/0.9/grid uptake,0,0,0,True
+public/point30/P/0.9/primary episodes,10,10,0,True
+public/point30/P/0.9/primary origins,9956,9956,0,True
+public/point30/P/always_baseline/grid loss,1.3249572834870555,1.3249572834870555,0,True
+public/point30/P/always_baseline/grid uptake,0,0,0,True
+public/point30/P/always_baseline/primary episodes,10,10,0,True
+public/point30/P/always_baseline/primary origins,9956,9956,0,True
+public/point30/P/selected prediction maximum difference,0,0,0,True
+public/point30/PQ/0.5/grid loss,1.4106259417382103,1.4106259417382103,0,True
+public/point30/PQ/0.5/grid uptake,0.0016549821859556373,0.0016549821859556373,0,True
+public/point30/PQ/0.5/primary episodes,10,10,0,True
+public/point30/PQ/0.5/primary origins,9956,9956,0,True
+public/point30/PQ/0.6/grid loss,1.3895228713320387,1.3895228713320387,0,True
+public/point30/PQ/0.6/grid uptake,0.00098839213883461681,0.00098839213883461681,0,True
+public/point30/PQ/0.6/primary episodes,10,10,0,True
+public/point30/PQ/0.6/primary origins,9956,9956,0,True
+public/point30/PQ/0.7/grid loss,1.3499814066338498,1.3499814066338498,0,True
+public/point30/PQ/0.7/grid uptake,0.00039075968279508102,0.00039075968279508102,0,True
+public/point30/PQ/0.7/primary episodes,10,10,0,True
+public/point30/PQ/0.7/primary origins,9956,9956,0,True
+public/point30/PQ/0.8/grid loss,1.3483987729576179,1.3483987729576179,0,True
+public/point30/PQ/0.8/grid uptake,0.00027583036432593955,0.00027583036432593955,0,True
+public/point30/PQ/0.8/primary episodes,10,10,0,True
+public/point30/PQ/0.8/primary origins,9956,9956,0,True
+public/point30/PQ/0.9/grid loss,1.3303026632281618,1.3303026632281618,0,True
+public/point30/PQ/0.9/grid uptake,0.00013791518216296978,0.00013791518216296978,0,True
+public/point30/PQ/0.9/primary episodes,10,10,0,True
+public/point30/PQ/0.9/primary origins,9956,9956,0,True
+public/point30/PQ/always_baseline/grid loss,1.3249572834870555,1.3249572834870555,0,True
+public/point30/PQ/always_baseline/grid uptake,0,0,0,True
+public/point30/PQ/always_baseline/primary episodes,10,10,0,True
+public/point30/PQ/always_baseline/primary origins,9956,9956,0,True
+public/point30/PQ/selected prediction maximum difference,0,0,0,True
+public/point30/PQT/0.5/grid loss,1.3328893977602223,1.3328893977602223,0,True
+public/point30/PQT/0.5/grid uptake,0.010090794161590621,0.010090794161590621,0,True
+public/point30/PQT/0.5/primary episodes,10,10,0,True
+public/point30/PQT/0.5/primary origins,9956,9956,0,True
+public/point30/PQT/0.6/grid loss,1.3277247513644082,1.3277247513644082,0,True
+public/point30/PQT/0.6/grid uptake,0.0053097345132743362,0.0053097345132743362,0,True
+public/point30/PQT/0.6/primary episodes,10,10,0,True
+public/point30/PQT/0.6/primary origins,9956,9956,0,True
+public/point30/PQT/0.7/grid loss,1.3267713373815391,1.3267713373815391,0,True
+public/point30/PQT/0.7/grid uptake,0.0029421905528100216,0.0029421905528100216,0,True
+public/point30/PQT/0.7/primary episodes,10,10,0,True
+public/point30/PQT/0.7/primary origins,9956,9956,0,True
+public/point30/PQT/0.8/grid loss,1.3260514041608176,1.3260514041608176,0,True
+public/point30/PQT/0.8/grid uptake,0.0013561659579358694,0.0013561659579358694,0,True
+public/point30/PQT/0.8/primary episodes,10,10,0,True
+public/point30/PQT/0.8/primary origins,9956,9956,0,True
+public/point30/PQT/0.9/grid loss,1.3249572834870555,1.3249572834870555,0,True
+public/point30/PQT/0.9/grid uptake,0.00043673141018273759,0.00043673141018273759,0,True
+public/point30/PQT/0.9/primary episodes,10,10,0,True
+public/point30/PQT/0.9/primary origins,9956,9956,0,True
+public/point30/PQT/always_baseline/grid loss,1.3249572834870555,1.3249572834870555,0,True
+public/point30/PQT/always_baseline/grid uptake,0,0,0,True
+public/point30/PQT/always_baseline/primary episodes,10,10,0,True
+public/point30/PQT/always_baseline/primary origins,9956,9956,0,True
+public/point30/PQT/selected prediction maximum difference,0,0,0,True
+public/mean30/P/0.5/grid loss,1.7594047231696941,1.7594047231696941,0,True
+public/mean30/P/0.5/grid uptake,0.98678312837604876,0.98678312837604876,0,True
+public/mean30/P/0.5/primary episodes,10,10,0,True
+public/mean30/P/0.5/primary origins,9956,9956,0,True
+public/mean30/P/selected prediction maximum difference,0,0,0,True
+public/mean30/P/0.6/grid loss,1.7674575826572734,1.7674575826572734,0,True
+public/mean30/P/0.6/grid uptake,0.98287553154809792,0.98287553154809792,0,True
+public/mean30/P/0.6/primary episodes,10,10,0,True
+public/mean30/P/0.6/primary origins,9956,9956,0,True
+public/mean30/P/0.7/grid loss,1.8095182145138733,1.8095182145138733,0,True
+public/mean30/P/0.7/grid uptake,0.97722100907941611,0.97722100907941611,0,True
+public/mean30/P/0.7/primary episodes,10,10,0,True
+public/mean30/P/0.7/primary origins,9956,9956,0,True
+public/mean30/P/0.8/grid loss,2.3680134563547783,2.3680134563547783,0,True
+public/mean30/P/0.8/grid uptake,0.89649465578669119,0.89649465578669119,0,True
+public/mean30/P/0.8/primary episodes,10,10,0,True
+public/mean30/P/0.8/primary origins,9956,9956,0,True
+public/mean30/P/0.9/grid loss,7.429304902153679,7.429304902153679,0,True
+public/mean30/P/0.9/grid uptake,0.014779910355131595,0.014779910355131595,0,True
+public/mean30/P/0.9/primary episodes,10,10,0,True
+public/mean30/P/0.9/primary origins,9956,9956,0,True
+public/mean30/P/always_baseline/grid loss,7.4324120517651853,7.4324120517651853,0,True
+public/mean30/P/always_baseline/grid uptake,0,0,0,True
+public/mean30/P/always_baseline/primary episodes,10,10,0,True
+public/mean30/P/always_baseline/primary origins,9956,9956,0,True
+public/mean30/PQ/0.5/grid loss,4.223626338256067,4.223626338256067,0,True
+public/mean30/PQ/0.5/grid uptake,0.97112975520055167,0.97112975520055167,0,True
+public/mean30/PQ/0.5/primary episodes,10,10,0,True
+public/mean30/PQ/0.5/primary origins,9956,9956,0,True
+public/mean30/PQ/selected prediction maximum difference,0,0,0,True
+public/mean30/PQ/0.6/grid loss,4.2563430525899451,4.2563430525899451,0,True
+public/mean30/PQ/0.6/grid uptake,0.94593724859211581,0.94593724859211581,0,True
+public/mean30/PQ/0.6/primary episodes,10,10,0,True
+public/mean30/PQ/0.6/primary origins,9956,9956,0,True
+public/mean30/PQ/0.7/grid loss,4.3430746404663125,4.3430746404663125,0,True
+public/mean30/PQ/0.7/grid uptake,0.88992069877025626,0.88992069877025626,0,True
+public/mean30/PQ/0.7/primary episodes,10,10,0,True
+public/mean30/PQ/0.7/primary origins,9956,9956,0,True
+public/mean30/PQ/0.8/grid loss,4.6247274430882896,4.6247274430882896,0,True
+public/mean30/PQ/0.8/grid uptake,0.69086311918170329,0.69086311918170329,0,True
+public/mean30/PQ/0.8/primary episodes,10,10,0,True
+public/mean30/PQ/0.8/primary origins,9956,9956,0,True
+public/mean30/PQ/0.9/grid loss,6.12450884621874,6.12450884621874,0,True
+public/mean30/PQ/0.9/grid uptake,0.11554993678887485,0.11554993678887485,0,True
+public/mean30/PQ/0.9/primary episodes,10,10,0,True
+public/mean30/PQ/0.9/primary origins,9956,9956,0,True
+public/mean30/PQ/always_baseline/grid loss,6.5117688468861159,6.5117688468861159,0,True
+public/mean30/PQ/always_baseline/grid uptake,0,0,0,True
+public/mean30/PQ/always_baseline/primary episodes,10,10,0,True
+public/mean30/PQ/always_baseline/primary origins,9956,9956,0,True
+public/mean30/PQT/0.5/grid loss,5.3014477710503707,5.3014477710503707,0,True
+public/mean30/PQT/0.5/grid uptake,0.85477531318239286,0.85477531318239286,0,True
+public/mean30/PQT/0.5/primary episodes,10,10,0,True
+public/mean30/PQT/0.5/primary origins,9956,9956,0,True
+public/mean30/PQT/selected prediction maximum difference,0,0,0,True
+public/mean30/PQT/0.6/grid loss,5.6146632459898811,5.6146632459898811,0,True
+public/mean30/PQT/0.6/grid uptake,0.81429720721756116,0.81429720721756116,0,True
+public/mean30/PQT/0.6/primary episodes,10,10,0,True
+public/mean30/PQT/0.6/primary origins,9956,9956,0,True
+public/mean30/PQT/0.7/grid loss,5.9460834936713969,5.9460834936713969,0,True
+public/mean30/PQT/0.7/grid uptake,0.77239397770371221,0.77239397770371221,0,True
+public/mean30/PQT/0.7/primary episodes,10,10,0,True
+public/mean30/PQT/0.7/primary origins,9956,9956,0,True
+public/mean30/PQT/0.8/grid loss,6.271522770620809,6.271522770620809,0,True
+public/mean30/PQT/0.8/grid uptake,0.7265371796345248,0.7265371796345248,0,True
+public/mean30/PQT/0.8/primary episodes,10,10,0,True
+public/mean30/PQT/0.8/primary origins,9956,9956,0,True
+public/mean30/PQT/0.9/grid loss,6.4905051908744387,6.4905051908744387,0,True
+public/mean30/PQT/0.9/grid uptake,0.66553269739110443,0.66553269739110443,0,True
+public/mean30/PQT/0.9/primary episodes,10,10,0,True
+public/mean30/PQT/0.9/primary origins,9956,9956,0,True
+public/mean30/PQT/always_baseline/grid loss,6.5117688468861159,6.5117688468861159,0,True
+public/mean30/PQT/always_baseline/grid uptake,0,0,0,True
+public/mean30/PQT/always_baseline/primary episodes,10,10,0,True
+public/mean30/PQT/always_baseline/primary origins,9956,9956,0,True

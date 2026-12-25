@@ -1,0 +1,13 @@
+﻿system,target,eligible_count_group,n_episodes,n_origins,retained_origins,lost_episodes
+local,mean30,2_to_29,74,341,0,74
+local,mean30,at_least_30,57,7195,5485,0
+local,mean30,one,1,1,0,1
+local,point30,2_to_29,74,341,0,74
+local,point30,at_least_30,57,7195,5485,0
+local,point30,one,1,1,0,1
+public,mean30,2_to_29,15,153,0,15
+public,mean30,at_least_30,42,73086,72140,0
+public,mean30,one,32,32,0,32
+public,point30,2_to_29,15,153,0,15
+public,point30,at_least_30,42,73087,72140,0
+public,point30,one,32,32,0,32

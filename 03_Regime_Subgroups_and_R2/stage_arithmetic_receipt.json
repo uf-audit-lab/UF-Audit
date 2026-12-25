@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-11-10T08:58:46.691960+00:00",
+  "scope": "Retrospective descriptive arithmetic on frozen caches; no fits, model loads, reselection, new predictions or threshold changes",
+  "source_files_unchanged": true,
+  "input_sha256": {
+    "work/research/data/origin_manifest.csv.gz": "d372cec5c27597309af6fdbbb13e3a089daa2cc57279daea2e03299d6d335f36",
+    "work/research/results/development_predictions.csv.gz": "a7a34f321afbb0da55b7f5f39156d264dae8615ac60da01845de7b9bdf71e28d",
+    "work/research/data/run_file_audit.csv": "3c7fc6429b73e7fe3dd5efbc4ad949f094cbe963b2ffb741f42d1610fd5913c1",
+    "cache/e05_e07/main_support_manifest.csv.gz": "294aa57d5ac35b2cd4788404fcbf571543866b985a56778030107b284ceea0bd",
+    "cache/e05_e07/e05_segment_errors.csv.gz": "f8161f0fe9a3e4137da6817bd695cc1d28266caf5664ecab2a7ee4fa14322e57",
+    "evaluation/results/prequential_predictions.csv.gz": "8dc6cd8f5a310273d7417da5b9c7bd381da6a259961f38d28449340d4456d767",
+    "evaluation/results/development_scores.csv": "b0aa1136aaa039b7f3a57dcb2c48da5845bd7f2bc887c6e51e10530960cbb571",
+    "evaluation/results/selection_locked.json": "684b8f9386aab3d7474f3fc35a46f851058cadd94b8213e67aca919738425116",
+    "modeling/results/models_ready.json": "ef95c03f964a70f0c162002949b4299ab7b3526be9fec011ced4c1c6692f2328",
+    "modeling/results/predictor_selection_locked.json": "e37f8bad278ceba85779a597f3847256df535ce2ae725b26ca3d786bb9badca3",
+    "cache/final/local_known_predictions_point30.csv.gz": "8cf6bc584589002ad2aab92f7534fa413aba01b8390a7f1a9500dce23dcd5b5d",
+    "cache/final/local_known_predictions_mean30.csv.gz": "4c21b83fb9b0f780c750087c6d32e32a0ca30f8af0e6eb293233b77cd4e001bb",
+    "cache/final/public_predictions_point30.csv.gz": "9e477ba3d38d0afbfac1a099996c4169304febb6aedca26507cf9d41a0602a55",
+    "cache/final/public_predictions_mean30.csv.gz": "73b85f1d6b3e553b29ed1f5b85c4a468c7fe336c9d0a1797f04f46b093355b15"
+  },
+  "O": "All scoreable primary origins equally weighted, 1/n",
+  "E": "Equal total weight per observed proxy episode: origin i in episode r receives 1/(N*n_r)",
+  "RMSE": "Square root after weighted mean squared errors, not mean of episode RMSEs",
+  "R2": "1 - weighted MSE / weighted squared deviations around the same-weight global truth mean; not mean of episode R2",
+  "units": "Local kPa calibrated from raw 10 kPa PLC registers via exact 1,000× cache-to-kPa factor (x1,000 on MAE/RMSE/mean, x10^6 on variance); public PSIG",
+  "short_group": "Less than 30 scoreable origins per episode in unchanged primary support; not physical filtration duration or rapid fouling",
+  "development_Gated_PQ": "NA: no held-out gated prediction cache; final gate trained from these development labels",
+  "source_cache_checks": {
+    "candidate_fold_metric_rows": 80,
+    "exact_matching_prequential_points": 15198
+  },
+  "output_rows": 120
+}

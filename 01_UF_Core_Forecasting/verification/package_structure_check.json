@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "original_public_functions_preserved_exactly_at_AST_level": [
+    "sha",
+    "write_json",
+    "csv_out",
+    "log",
+    "check_sources",
+    "process_file",
+    "build_origins",
+    "validate_tables"
+  ],
+  "processor_original_sha256": "7c5551d7f049263a916787422ab41e4243819523700a28dbea601cfaed23dfad",
+  "processor_adapted_sha256": "c31268e8ec6eb49ec3e7d50608f2ee053bc61c944dad7501686b0f224dc4edac",
+  "absolute_drive_paths_found": [],
+  "compressed_or_binary_data_files_in_attachment": 0,
+  "public_code_csv_scope": "Public aggregate batch/block/partition/fold and nine-segmentation score/coverage references only",
+  "local_pointwise_files_copied": false,
+  "raw_to_model_end_to_end_claim": false,
+  "local_aggregate_distribution_cleared": false,
+  "checked_utc": "2026-11-07T07:43:21.438587+00:00",
+  "release_status": "PASS",
+  "public_pointwise_outputs_copied": false,
+  "core_manifest_files_verified": 102,
+  "new_public_check_imports_original_analysis": false,
+  "compute_entry_points": 4,
+  "integrity_entry_points": 1
+}

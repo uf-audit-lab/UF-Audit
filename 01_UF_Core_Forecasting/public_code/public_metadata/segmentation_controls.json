@@ -1,0 +1,135 @@
+{
+  "format": "public-segmentation-controls-v1",
+  "created_date": "2026-11-07",
+  "status": "Independent public check of a retrospective nine-variant diagnostic; not prospective preregistration. No definitions selected using release results.",
+  "historical_plan_sha256": "33e3b419e65b8fa12cfcc55547a7d86175e7d3cec79c8c14a7a2508b3c08e9d5",
+  "historical_state_proxy_sha256": "a4510f2db7c8edb00ba9f743f6f052a0d4984a30a3917b232045e9315abd20e3",
+  "historical_forward_folds_sha256": "4bcbe7755691636b1bf4d1429abe220ecd665350c92a2078ccee4161eca106a0",
+  "pressure_threshold": 18.141307537433594,
+  "flow_threshold": 11.762858244679688,
+  "threshold_origin": "Previously locked 256-bin Otsu cuts fitted on known UF001-UF020 minutes; reuse without refitting.",
+  "units": {
+    "pressure": "PSIG",
+    "flow": "GPM"
+  },
+  "models": [
+    "last",
+    "mean10",
+    "mean30"
+  ],
+  "targets": [
+    "point30",
+    "mean30"
+  ],
+  "variants": [
+    {
+      "name": "baseline",
+      "pressure_multiplier": 1.0,
+      "flow_multiplier": 1.0,
+      "bridge_max_gridpoints": 0
+    },
+    {
+      "name": "P090",
+      "pressure_multiplier": 0.9,
+      "flow_multiplier": 1.0,
+      "bridge_max_gridpoints": 0
+    },
+    {
+      "name": "P110",
+      "pressure_multiplier": 1.1,
+      "flow_multiplier": 1.0,
+      "bridge_max_gridpoints": 0
+    },
+    {
+      "name": "Q090",
+      "pressure_multiplier": 1.0,
+      "flow_multiplier": 0.9,
+      "bridge_max_gridpoints": 0
+    },
+    {
+      "name": "Q110",
+      "pressure_multiplier": 1.0,
+      "flow_multiplier": 1.1,
+      "bridge_max_gridpoints": 0
+    },
+    {
+      "name": "PQ090",
+      "pressure_multiplier": 0.9,
+      "flow_multiplier": 0.9,
+      "bridge_max_gridpoints": 0
+    },
+    {
+      "name": "PQ110",
+      "pressure_multiplier": 1.1,
+      "flow_multiplier": 1.1,
+      "bridge_max_gridpoints": 0
+    },
+    {
+      "name": "bridge1",
+      "pressure_multiplier": 1.0,
+      "flow_multiplier": 1.0,
+      "bridge_max_gridpoints": 1
+    },
+    {
+      "name": "bridge2",
+      "pressure_multiplier": 1.0,
+      "flow_multiplier": 1.0,
+      "bridge_max_gridpoints": 2
+    }
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "validation_batch_min": 21,
+      "validation_batch_max": 33,
+      "validation_base_rows": 8740,
+      "primary_complete_runs": 75
+    },
+    {
+      "fold": 2,
+      "validation_batch_min": 34,
+      "validation_batch_max": 46,
+      "validation_base_rows": 3606,
+      "primary_complete_runs": 0
+    },
+    {
+      "fold": 3,
+      "validation_batch_min": 47,
+      "validation_batch_max": 59,
+      "validation_base_rows": 10807,
+      "primary_complete_runs": 1
+    },
+    {
+      "fold": 4,
+      "validation_batch_min": 60,
+      "validation_batch_max": 72,
+      "validation_base_rows": 58937,
+      "primary_complete_runs": 6
+    },
+    {
+      "fold": 5,
+      "validation_batch_min": 73,
+      "validation_batch_max": 85,
+      "validation_base_rows": 71973,
+      "primary_complete_runs": 7
+    }
+  ],
+  "candidate_rule": "31 finite pressure/flow gridpoints t-30 through t within one clock-valid, source/epoch-specific one-minute block. Preserve all public-process origins; score only original validation batches UF021-UF085.",
+  "target_rule": "point30=P(t+30); mean30=arithmetic mean P(t+1..t+30). Same block, available future grid, finite required pressure, history_start >= partition start and target_end < partition end. No future-flow or active-state filter for labels.",
+  "history_prediction_rule": "last=P(t); mean10=mean P(t-9..t); mean30=mean P(t-29..t). Finite 31-minute PQ history already required; no fitting.",
+  "state_rule": "known iff clock_valid and finite P and Q; active iff known and P>cutP*multP and Q>cutQ*multQ; known nonactive=0, unknown=-1.",
+  "completeness_rule": "State run must have an existing adjacent known point on both sides in the same original block. Block endpoints or adjacent unknowns censor the run. Public validation folds are whole batches; no new full-active-window condition.",
+  "bridge_rule": "Single pass over baseline low-state runs; length <=1 or <=2 valid gridpoints, bounded on both sides by active in same continuous block, all run and bounding points have same source key. Retrospective regrouping only, never a causal state detector.",
+  "comparison_pools": [
+    "variant_full_available",
+    "pairwise_with_baseline",
+    "all9_common"
+  ],
+  "numerical_comparison": {
+    "absolute_tolerance": 1e-10,
+    "relative_tolerance": 1e-12,
+    "counts_categories_NA_masks_and_ranks": "exact"
+  },
+  "source_authentication": "Extracted-file hashes match the study admission manifest; this does not authenticate an official archive or a fresh official download.",
+  "implementation": "Standalone numpy window arithmetic and explicit state-run scan; does not import original analyze.py, audit.py, modeling code or saved pointwise predictions."
+}

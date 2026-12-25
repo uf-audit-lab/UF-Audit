@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-11-07T06:18:45.332303+00:00",
+  "plan_sha256": "33e3b419e65b8fa12cfcc55547a7d86175e7d3cec79c8c14a7a2508b3c08e9d5",
+  "input_files_unchanged": true,
+  "no_models_fit": true,
+  "only_three_fixed_historical_rules": true,
+  "scored_variants": 9,
+  "scores_rows": 864,
+  "baseline_reproduced": true,
+  "support_rows": 1443646
+}

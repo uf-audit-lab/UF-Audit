@@ -1,0 +1,25 @@
+﻿system,target,comparison,weighting,residual
+local,mean30,last minus mean10,episode_equal,0
+local,mean30,last minus mean10,point_equal,0
+local,mean30,last minus mean30,episode_equal,1.0408340855860843e-17
+local,mean30,last minus mean30,point_equal,-8.6736173798840355e-18
+local,mean30,mean10 minus mean30,episode_equal,8.6736173798840355e-18
+local,mean30,mean10 minus mean30,point_equal,-8.6736173798840355e-18
+local,point30,last minus mean10,episode_equal,1.7347234759768071e-18
+local,point30,last minus mean10,point_equal,5.4210108624275222e-18
+local,point30,last minus mean30,episode_equal,-6.9388939039072284e-18
+local,point30,last minus mean30,point_equal,1.474514954580286e-17
+local,point30,mean10 minus mean30,episode_equal,-8.6736173798840355e-18
+local,point30,mean10 minus mean30,point_equal,9.3241386833753381e-18
+public,mean30,last minus mean10,episode_equal,-1.7763568394002505e-15
+public,mean30,last minus mean10,point_equal,6.9388939039072284e-17
+public,mean30,last minus mean30,episode_equal,-1.3322676295501878e-15
+public,mean30,last minus mean30,point_equal,5.5511151231257827e-17
+public,mean30,mean10 minus mean30,episode_equal,0
+public,mean30,mean10 minus mean30,point_equal,-2.7755575615628914e-17
+public,point30,last minus mean10,episode_equal,-1.7763568394002505e-15
+public,point30,last minus mean10,point_equal,-1.6653345369377348e-16
+public,point30,last minus mean30,episode_equal,-8.8817841970012523e-16
+public,point30,last minus mean30,point_equal,0
+public,point30,mean10 minus mean30,episode_equal,-1.7763568394002505e-15
+public,point30,mean10 minus mean30,point_equal,1.8041124150158794e-16

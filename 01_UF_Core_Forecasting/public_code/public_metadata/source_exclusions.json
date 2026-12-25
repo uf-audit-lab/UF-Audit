@@ -1,0 +1,202 @@
+{
+  "category_counts": {
+    "other_200_series_relative_seconds": 4,
+    "UF_relative_seconds_no_verified_absolute_clock": 15,
+    "processed_UF_table_no_time_column": 11,
+    "clocked_UF_120s_outside_minute_admission": 4,
+    "malformed_or_mixed_field_schema": 3,
+    "headerless_numeric_time_like_but_unmapped": 1
+  },
+  "files": [
+    {
+      "relative_path": "test/20120926.csv",
+      "exclusion_category": "other_200_series_relative_seconds",
+      "rationale": "Header TIME in relative seconds starting at 0 with 200-series tags (FE/FT-202/205, Con/Cont-20x, PT-20x) distinct from UF100 channels; isolated as a non-UF100 stream."
+    },
+    {
+      "relative_path": "test/20121014.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "test/20121102.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "test/20121104.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "test/20130621.xlsx",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "Rows 1-3 contain UF quantities, 100-series tags and units, with observations starting on row 4 and no Time, Time Elapsed or wall-clock column; Cycle index cannot reconstruct 1-min timestamps."
+    },
+    {
+      "relative_path": "test/20130723.xlsx",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "Rows 1-3 contain UF quantities, 100-series tags and units, with observations starting on row 4 and no Time, Time Elapsed or wall-clock column; Cycle index cannot reconstruct 1-min timestamps."
+    },
+    {
+      "relative_path": "test/20130811.xlsx",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "Rows 1-3 contain UF quantities, 100-series tags and units, with observations starting on row 4 and no Time, Time Elapsed or wall-clock column; Cycle index cannot reconstruct 1-min timestamps."
+    },
+    {
+      "relative_path": "test/20130818.csv",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "First three rows give UF physical quantities, 100-series tags and units, followed by data without Time or Time Elapsed columns; Cycle or row index cannot substitute for 1-min wall-clock timestamps."
+    },
+    {
+      "relative_path": "test/20130910.csv",
+      "exclusion_category": "clocked_UF_120s_outside_minute_admission",
+      "rationale": "Valid UF100 wall-clock file whose modal sampling interval is 120 s (>60 s primary-grid admission threshold); excluded by the <=60 s cadence rule rather than file corruption."
+    },
+    {
+      "relative_path": "training/20120723.csv",
+      "exclusion_category": "malformed_or_mixed_field_schema",
+      "rationale": "Begins as an 18-column UF100 log with Time/Time Elapsed, but mid-file schema corruption and subsequent clock jumps/Elapsed resets preclude treating the file as a single contiguous UF block."
+    },
+    {
+      "relative_path": "training/20120725.csv",
+      "exclusion_category": "malformed_or_mixed_field_schema",
+      "rationale": "Begins as an 18-column UF100 log with Time/Time Elapsed, but mid-file schema corruption and subsequent clock jumps/Elapsed resets preclude treating the file as a single contiguous UF block."
+    },
+    {
+      "relative_path": "training/20120726.csv",
+      "exclusion_category": "malformed_or_mixed_field_schema",
+      "rationale": "Begins as an 18-column UF100 log with Time/Time Elapsed, but mid-file schema corruption and subsequent clock jumps/Elapsed resets preclude treating the file as a single contiguous UF block."
+    },
+    {
+      "relative_path": "training/20120919.csv",
+      "exclusion_category": "other_200_series_relative_seconds",
+      "rationale": "Header TIME in relative seconds starting at 0 with 200-series tags (FE/FT-202/205, Con/Cont-20x, PT-20x) distinct from UF100 channels; isolated as a non-UF100 stream."
+    },
+    {
+      "relative_path": "training/20120920.csv",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20120921.csv",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20120922.csv",
+      "exclusion_category": "other_200_series_relative_seconds",
+      "rationale": "Header TIME in relative seconds starting at 0 with 200-series tags (FE/FT-202/205, Con/Cont-20x, PT-20x) distinct from UF100 channels; isolated as a non-UF100 stream."
+    },
+    {
+      "relative_path": "training/20120928.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20120930.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20121001.xlsx",
+      "exclusion_category": "other_200_series_relative_seconds",
+      "rationale": "Header TIME in relative seconds starting at 0 with 200-series tags (FE/FT-202/205, Con/Cont-20x, PT-20x) distinct from UF100 channels; isolated as a non-UF100 stream."
+    },
+    {
+      "relative_path": "training/20121002.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20121003.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20121004.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20121018.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20121019.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20121025.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20121027.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20121111.xlsx",
+      "exclusion_category": "UF_relative_seconds_no_verified_absolute_clock",
+      "rationale": "TIME header in relative seconds starting at 0 (0.25/0.5/1/2 s steps); valid UF100 channels exist, but unverified absolute wall-clock timestamps preclude global deduplication, sorting or concatenation."
+    },
+    {
+      "relative_path": "training/20130715.xlsx",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "Rows 1-3 contain UF quantities, 100-series tags and units, with observations starting on row 4 and no Time, Time Elapsed or wall-clock column; Cycle index cannot reconstruct 1-min timestamps."
+    },
+    {
+      "relative_path": "training/20130717.xlsx",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "Rows 1-3 contain UF quantities, 100-series tags and units, with observations starting on row 4 and no Time, Time Elapsed or wall-clock column; Cycle index cannot reconstruct 1-min timestamps."
+    },
+    {
+      "relative_path": "training/20130731.xlsx",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "Rows 1-3 contain UF quantities, 100-series tags and units, with observations starting on row 4 and no Time, Time Elapsed or wall-clock column; Cycle index cannot reconstruct 1-min timestamps."
+    },
+    {
+      "relative_path": "training/20130803.xlsx",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "Rows 1-3 contain UF quantities, 100-series tags and units, with observations starting on row 4 and no Time, Time Elapsed or wall-clock column; Cycle index cannot reconstruct 1-min timestamps."
+    },
+    {
+      "relative_path": "training/20130807.xlsx",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "Rows 1-3 contain UF quantities, 100-series tags and units, with observations starting on row 4 and no Time, Time Elapsed or wall-clock column; Cycle index cannot reconstruct 1-min timestamps."
+    },
+    {
+      "relative_path": "training/20130816.csv",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "First three rows give UF physical quantities, 100-series tags and units, followed by data without Time or Time Elapsed columns; Cycle or row index cannot substitute for 1-min wall-clock timestamps."
+    },
+    {
+      "relative_path": "training/20130820.csv",
+      "exclusion_category": "processed_UF_table_no_time_column",
+      "rationale": "First three rows give UF physical quantities, 100-series tags and units, followed by data without Time or Time Elapsed columns; Cycle or row index cannot substitute for 1-min wall-clock timestamps."
+    },
+    {
+      "relative_path": "training/20130907.csv",
+      "exclusion_category": "clocked_UF_120s_outside_minute_admission",
+      "rationale": "Valid UF100 wall-clock file whose modal sampling interval is 120 s (>60 s primary-grid admission threshold); excluded by the <=60 s cadence rule rather than file corruption."
+    },
+    {
+      "relative_path": "training/20130917.csv",
+      "exclusion_category": "clocked_UF_120s_outside_minute_admission",
+      "rationale": "Valid UF100 wall-clock file whose modal sampling interval is 120 s (>60 s primary-grid admission threshold); excluded by the <=60 s cadence rule rather than file corruption."
+    },
+    {
+      "relative_path": "training/20130918.csv",
+      "exclusion_category": "clocked_UF_120s_outside_minute_admission",
+      "rationale": "Valid UF100 wall-clock file whose modal sampling interval is 120 s (>60 s primary-grid admission threshold); excluded by the <=60 s cadence rule rather than file corruption."
+    },
+    {
+      "relative_path": "training/20140705.csv",
+      "exclusion_category": "headerless_numeric_time_like_but_unmapped",
+      "rationale": "All initial rows contain 18 headerless numeric columns (Excel-like serial in col 1, 10-s steps in col 2); omitted because epoch and 18-channel identities lack explicit header verification."
+    }
+  ]
+}

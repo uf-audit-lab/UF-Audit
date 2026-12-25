@@ -1,0 +1,15 @@
+{
+  "purpose": "Clarify legacy variable names without changing E06 values, fits, splits, selection or targets",
+  "validation_raw_support_exposure_fraction": "Despite the legacy name, this is conservative closed nominal-grid interval overlap within the same observed time_block_id; it is not an audit of original raw record identifiers or raw_timestamp intersections.",
+  "target_point_in_training_history_fraction": "Endpoint grid observation exposure within training history; for mean30 it refers only to the final endpoint component, not the entire mean label.",
+  "estimation_discrepancy": "Inner selected error minus same-candidate full-past-refitted subsequent error; includes refitting/training-N/time-population effects.",
+  "same_fit_estimation_discrepancy": "Inner error minus subsequent error for the identical fitted inner model; no refit in this comparison, but validation and subsequent populations still differ.",
+  "refit_future_error_change": "Full-past-refitted subsequent error minus inner-fitted subsequent error; positive means refitting is worse.",
+  "identity": "estimation_discrepancy = same_fit_estimation_discrepancy - refit_future_error_change",
+  "selection_regret_DIAGNOSTIC": "Inner-selected candidate full-past subsequent MAE minus best of the same four candidates on the same future window; latter is oracle diagnostic only.",
+  "complete_run_in_random_minutes": "Original past pool observed a complete run; heldout minutes are a subsample of that run, not an entirely heldout trajectory.",
+  "matched_n": "Uses identical validation IDs as natural; keep public UF001-UF020 prefix. Match only estimable designs; unestimable rows are NA plus last fallback, not a successful estimate.",
+  "point_models_or_thresholds_changed": false,
+  "public_test_predictions": 0,
+  "fraction_training_labels_not_yet_available_at_val_anchor": "Despite the legacy name, denominator is VALIDATION ORIGINS: mean(validation timestamp <= maximum training target_end). It is the share of validation anchors not strictly later than every fitted training label endpoint, not the percentage of unavailable training labels. Equality is included as a conservative temporal-availability red flag."
+}

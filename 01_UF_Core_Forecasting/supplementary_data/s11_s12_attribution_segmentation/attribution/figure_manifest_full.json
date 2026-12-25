@@ -1,0 +1,15 @@
+{
+  "size_inches": [
+    16.4,
+    9.1
+  ],
+  "png_dpi": 200,
+  "matplotlib_version": "3.11.2",
+  "uncertainty": "None: deterministic accounting of fixed predictions, not new estimates from independent samples.",
+  "colors": "Blue solid bars = episode equal; orange hatched bars = origin equal. Zero line shown.",
+  "axis": "Common limits across three panels within each system; scales differ between systems with different pressure units.",
+  "duration": "Observed one-minute-bin extent, not scoreable-origin count; complete proxy episodes, not verified physical cycles.",
+  "aggregation": "Each count, duration or period partition sums separately to TOTAL; never sum across partitions.",
+  "primary_comparisons": "Local last-mean10 and public last-mean30 chosen for the already known winner switches; both last-mean10 and last-mean30 are in the complete tables for both systems.",
+  "publisher_requirements": "General manuscript/supplement figure; exact journal compliance not assessed."
+}

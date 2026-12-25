@@ -1,0 +1,4 @@
+Metric_EN,RouteA_PACl_Removal_pct,RouteA_SD_pct,RouteB_PACl_sPAC_Removal_pct,RouteB_SD_pct,RouteC_PreO3_Removal_pct,RouteC_SD_pct,Replicates_n,Measurement_Basis
+Permeate turbidity,99.9,0.04,99.9,0.01,99.3,0.13,27,"Full-run mean ± SD across n = 27 triplicate readings (9 x 20-min intervals per 180-min run: 99.94 ± 0.04%, 99.93 ± 0.01%, 99.33 ± 0.13%; Route C t = 20 min point = 99.41%)"
+Pretreated CODMn,6.3,NA,68.1,NA,3.2,NA,1,Single steady-state composite titration at t = 20 min on unrounded 3-decimal concentrations
+Permeate CODMn,24.4,NA,79.7,NA,68.2,NA,1,Single steady-state composite titration at t = 20 min on unrounded 3-decimal concentrations

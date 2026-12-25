@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-11-07T07:33:45.012024+00:00",
+  "analysis_plan_sha256": "903a31da3396caa3227ee7bfbbc3138dfd2588ac15680948338cc7177243708b",
+  "timing": "After prior results known; descriptive retrospective audit, no training or reselection",
+  "input_hashes_unchanged_before_run": true,
+  "future_transition": {
+    "all_origins_verified": 24017,
+    "flag_mismatches": 0,
+    "pressure_target_max_abs_difference": 0.0,
+    "mean_target_max_abs_difference": 1.6653345369377348e-16,
+    "all_frozen_minute_PQ_finite": true,
+    "formula": "available(t+30 within same consecutive-minute block) AND EXISTS j in {1,...,30}: NOT(P[t+j]>0.01 AND Q[t+j]>0.1)",
+    "current_t_compared_explicitly": false,
+    "current_t_active_required_for_emitted_origin": true,
+    "missing_grid_or_block_tail_false_is_not_verified_event_absence": true
+  },
+  "validation_choice_verification": {
+    "design_rows": 96,
+    "max_abs_difference": 0.0,
+    "common_support_identical_within_each_system_target_window": true,
+    "all_four_candidate_scores": "Read frozen all-candidate score table; selected-model predictions independently reaggregated for all design rows. No cache exists for every nonselected candidate in every window, so nonselected all-candidate figures are not claimed independently pointwise recomputed."
+  },
+  "development_comparison_max_abs_difference": 1.3877787807814457e-17,
+  "source_files_unchanged_after_run": true
+}

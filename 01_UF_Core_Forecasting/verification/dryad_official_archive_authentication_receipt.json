@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "verified_at": "2026-11-09",
+  "dataset_doi": "doi:10.5068/D1310B",
+  "dryad_version_id": 119019,
+  "dryad_file_id": 626697,
+  "official_archive_filename": "data_in_UF-RO_system.rar",
+  "local_archive_path_verified": "external_dryad_archive/data_in_UF-RO_system.rar",
+  "archive_size_bytes": 356136879,
+  "official_dryad_size_bytes": 356136879,
+  "size_exact_match": true,
+  "archive_sha256": "d71e75ac5f9bd5bbb706b75a16350fcbb48180b8d1ed2df6c2413873c48fc28d",
+  "official_dryad_sha256": "d71e75ac5f9bd5bbb706b75a16350fcbb48180b8d1ed2df6c2413873c48fc28d",
+  "archive_sha256_exact_match": true,
+  "extracted_file_count": 180,
+  "extracted_training_files": 150,
+  "extracted_test_files": 30,
+  "extracted_total_bytes": 932871992,
+  "extracted_files_matching_file_audit_sha256": 180,
+  "extracted_files_matching_unpacked_workspace_sha256": 180,
+  "mismatches": []
+}

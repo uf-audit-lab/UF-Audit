@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-07T07:38:11.656347+00:00",
+  "controls_sha256": "e801f5ad2182a4e6f3a72f4c75604a100aa925fd98d8bea2506c88c901423f29",
+  "implementation_sha256": "f77d464ca32fbe852e9ba6c0e53ba9c1a27b114dcf1e5305432d2572584dd6fe",
+  "processed_input_sha256": {
+    "public_minute.csv.gz": "3d97cd37e685bc040705ec81540463c06f1c43254471dc40d7cad5cad15e588a",
+    "public_origins.csv.gz": "deba671ba36b1a38ef394bddfb3c52ca2d2be19e14c10a31c7cfd2626130397e",
+    "source_snapshot.json": "7b96b844ca97fa790444a14e2f73384d7a8eb99b49cc0c77a1b6ee289e8448ca",
+    "public_processing_check.json": "c8e623cd4af3e59e09d5ad0513cb77decb2218793e5cf2f11e34bae76dbeab04"
+  },
+  "provenance": {
+    "snapshot_hashes_matching_study_manifest": 180,
+    "upstream_processing_status": "PASS",
+    "official_archive_authenticated": false,
+    "meaning": "Checks the upstream receipt and snapshot against the study manifest. This command does not reread the 180 raw files or authenticate the official archive."
+  },
+  "candidate_reconstruction_rows": 291649,
+  "development_candidates": 154063,
+  "development_minute_rows": 155740,
+  "variants": 9,
+  "targets": [
+    "point30",
+    "mean30"
+  ],
+  "historical_rules": [
+    "last",
+    "mean10",
+    "mean30"
+  ],
+  "score_rows_recomputed": 432,
+  "coverage_rows_recomputed": 18,
+  "fold_support_rows": 90,
+  "comparisons": [
+    {
+      "table": "all_public_origin_windows_and_targets",
+      "rows": 291649,
+      "columns": 15,
+      "status": "PASS",
+      "maximum_absolute_difference": 2.842170943040401e-14,
+      "exact_fields": "all except explicitly tolerated floating arithmetic; exact NA masks and ranks"
+    },
+    {
+      "table": "nine_variants_two_targets_all_pools_scores",
+      "rows": 432,
+      "columns": 11,
+      "status": "PASS",
+      "maximum_absolute_difference": 3.552713678800501e-15,
+      "exact_fields": "all except explicitly tolerated floating arithmetic; exact NA masks and ranks"
+    },
+    {
+      "table": "nine_variants_two_targets_coverage",
+      "rows": 18,
+      "columns": 17,
+      "status": "PASS",
+      "maximum_absolute_difference": 0.0,
+      "exact_fields": "all except explicitly tolerated floating arithmetic; exact NA masks and ranks"
+    }
+  ],
+  "input_files_unchanged": true,
+  "local_pointwise_inputs_read": false,
+  "saved_pointwise_predictions_read": false,
+  "original_analysis_functions_called": false,
+  "model_fits": 0,
+  "thresholds_refitted": false,
+  "unknown_gridpoints_bridged": 0,
+  "coverage_field_semantics": "original_cached_origins/reconstructed_origins retain the historical provenance categories for compatibility. All three rule predictions in this check are independently recomputed from public minutes; no cached predictions are read.",
+  "scope": "Independent public minute-to-origin windows, fixed historical predictions, nine segmentation variants, support/completeness, original folds, both targets, point/segment MAE and ranks on full/pairwise/all-nine pools. Not model retraining or full raw-to-model replication.",
+  "output_sha256": {
+    "public_fold_support.csv": "b2d06a96d16fc57995e0a4390b703d4dfe3a8c4acdf1d4781b9fe3df41ab0c3c",
+    "public_rule_predictions.csv.gz": "86bfc797a96db81b1cc0387b604dfc5bb039752701124df2d8af047580373b9d",
+    "public_segment_registry.csv.gz": "b43e1b89a0c2b0a5b7a743b24e3f010812449f1738120db1572ab2d86debaab6",
+    "public_segmentation_coverage.csv": "ae583ec5ff3577b6a4c0ecafc1f25746bb0d37aef8822e229e9aa6226d6abc9b",
+    "public_segmentation_scores.csv": "b7be1f9e1ee5bfbca306ec8ce5078d1a8c4ca4d5312ffd39b9a0a776970843f0",
+    "public_support_mean30_baseline.csv.gz": "e7391b790c132de5111029e18743f4747c0ce15bd705922d610cc0fd8fff7c57",
+    "public_support_mean30_bridge1.csv.gz": "4eebaa9a61755d90db5c9ce9438271cdf0ab3ed532d7a35ef33654fc0c6bd882",
+    "public_support_mean30_bridge2.csv.gz": "f10ed0fc40649434eefb495d46d1a7db8aa57be63bbb8735a62f7d32bb23c004",
+    "public_support_mean30_P090.csv.gz": "e4fa78a94dc1260fc17aec6ca808d3b417f7e284ab8de51366cbe3256b048676",
+    "public_support_mean30_P110.csv.gz": "cc83069543d56c02d9c4cf3ada000e6e4e45cf8a32ab77274d331f5a61613228",
+    "public_support_mean30_PQ090.csv.gz": "b5acad6acf7d538f7ee7aa13a47166ee75cc3dda80a04ce35801fbc430f48591",
+    "public_support_mean30_PQ110.csv.gz": "5e61540abc5e8bb91b2718316f6866b5710557308594c8a672a045b4593795ba",
+    "public_support_mean30_Q090.csv.gz": "d2cbb7dac49f78c1cca52575fa5eb3503034e8c6cbf54a0f988aee9272364be6",
+    "public_support_mean30_Q110.csv.gz": "3742287841b48cbb5f99b74689cecdaf94b4161bb7ac61cb7359b7838b1cc97c",
+    "public_support_membership_checks.csv": "cb1ddeb63d389409daf41b493253dcb7d4b8df0433cdc08f7f9188302ad97231",
+    "public_support_point30_baseline.csv.gz": "5e1b2acc7188859a2a2bf395a4e1fc7a86251e5cba255d10823aad7bf64b626d",
+    "public_support_point30_bridge1.csv.gz": "913380f66d707736ac2ca599bd1994a2488f47485780a3fb247ef08cef941a5e",
+    "public_support_point30_bridge2.csv.gz": "53e3d1a72576dc718102cb00293a22fd90e87550d8f46e2299c321cac4cac635",
+    "public_support_point30_P090.csv.gz": "2f85c2ba1fb8850b68ed67d2596d157064b5e544ab22be3a039b372d62fb18ba",
+    "public_support_point30_P110.csv.gz": "9ea2c121423e8e408ef2f13c1ce4afce3cc7712eb2873f8a2393e858d8cc6fea",
+    "public_support_point30_PQ090.csv.gz": "c96f70769b688aa31d2b7f2145ebcc78f420b1098b9409dd193489d8085a8b44",
+    "public_support_point30_PQ110.csv.gz": "ac128ad1c1f48f3866efbfd06d005859a9c6fe37cdee6b1584f562dacb564aeb",
+    "public_support_point30_Q090.csv.gz": "3a11315f9a970ac22a40a7cec54e8294ddcac55dd931ed06c0e49072fdde00b7",
+    "public_support_point30_Q110.csv.gz": "3c4caa01805f21e1075dc099ff0707da8db652cedebab60ced4a78adaebf26aa"
+  },
+  "seconds": 20.18700000003446
+}

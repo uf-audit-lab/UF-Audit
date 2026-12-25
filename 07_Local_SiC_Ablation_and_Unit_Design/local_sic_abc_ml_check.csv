@@ -1,0 +1,6 @@
+model,R_A,R_S,A_kPa,B_kPa,C_kPa,B_minus_A,C_minus_B,C_minus_A_pct
+Persistence,61,60,26.33,25.94,12.59,-0.39,-13.34,-52.2
+HMean10,61,60,28.1,27.77,15.03,-0.33,-12.74,-46.5
+XGB_PQ_Orig_AbsL2_invnr,61,60,43.7,44.1,37.24,0.39,-6.86,-14.8
+XGB_P_DeltaL1_uniform,61,60,32.27,31.84,21.64,-0.43,-10.2,-32.9
+XGB_PQ_DeltaL1_uniform,61,60,32.53,32.07,21.96,-0.46,-10.11,-32.5

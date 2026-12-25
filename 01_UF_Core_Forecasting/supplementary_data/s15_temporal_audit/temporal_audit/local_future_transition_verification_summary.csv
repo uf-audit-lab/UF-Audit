@@ -1,0 +1,4 @@
+﻿campaign,minute_rows,missing_pressure_values,missing_flow_values,nonfinite_pressure_values,nonfinite_flow_values,origins,future_grid_available,future_unavailable_flag_false,future_transition_true,flag_mismatches
+A_coagulant,8640,0,0,0,0,7803,7780,23,1965,0
+B_carbon,7278,0,0,0,0,6863,6773,90,1616,0
+C_ozone,10080,0,0,0,0,9351,9293,58,1845,0

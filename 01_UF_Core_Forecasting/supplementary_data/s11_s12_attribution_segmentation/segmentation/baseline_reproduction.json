@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "created_utc": "2026-11-07T06:17:54.056768+00:00",
+  "reconstruction_checks": [
+    {
+      "check": "local_reconstruction_pred_last",
+      "n": 14666,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "check": "local_reconstruction_pred_mean10",
+      "n": 14666,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "check": "local_reconstruction_pred_mean30",
+      "n": 14666,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "check": "local_reconstruction_point30",
+      "n": 14666,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "check": "local_reconstruction_mean30",
+      "n": 14666,
+      "maximum_absolute_difference": 0.0
+    }
+  ],
+  "score_checks": 24,
+  "input_hashes": {
+    "work/research/config.json": "e0b20b84356b46d6aade25d446c662f5d78d5db872f5180fe4be9e8f59585a1c",
+    "work/research/data/minute.csv.gz": "5164482b8b9f91be5997d102f58f515a4f06fdabefab12ff1068a86f2fef2862",
+    "work/research/data/origin_manifest.csv.gz": "d372cec5c27597309af6fdbbb13e3a089daa2cc57279daea2e03299d6d335f36",
+    "data_processing/data/public_minute.csv.gz": "f40ec535630b0990a85753fa6d8ef91a9397074d396835fb0547fea0af2486bd",
+    "modeling/data/train_features.csv.gz": "e141f28738f778a387940a830fa80ac677d12b716d8b92f8160f7e583cd6cd56",
+    "modeling/data/state_proxy_locked.json": "a4510f2db7c8edb00ba9f743f6f052a0d4984a30a3917b232045e9315abd20e3",
+    "modeling/data/forward_folds.csv": "4bcbe7755691636b1bf4d1429abe220ecd665350c92a2078ccee4161eca106a0",
+    "modeling/results/development_predictions_point30.csv.gz": "6582695c16fdfdbeb91f987aec86b045afadc55c2c2cd38e0727e676137aea60",
+    "modeling/results/development_predictions_mean30.csv.gz": "b97191366a22046b6caf07c7bf83bfddd86a9c9525d7e1f53a979e433c48a3b8",
+    "cache/e05_e07/main_support_manifest.csv.gz": "294aa57d5ac35b2cd4788404fcbf571543866b985a56778030107b284ceea0bd",
+    "cache/e05_e07/e05_weighting_rankings.csv": "e7e11ae6cf3a4e926137aae2cbc11971a6127a91010cdc012e4d994b23ff7305"
+  }
+}

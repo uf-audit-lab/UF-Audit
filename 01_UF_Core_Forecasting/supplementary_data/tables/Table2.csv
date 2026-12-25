@@ -1,0 +1,5 @@
+﻿System and target,Selected P comparator,Selected PQ comparator,XGB P,XGB PQ,XGB PQT,PQ gate,Historical mean10,Historical mean30
+Local (kPa): point30,26.332,26.332,40.351,42.640,Not included,26.019,28.095,29.529
+Local (kPa): mean30,20.493,20.493,26.702,28.372,Not included,22.019,20.493,20.913
+Public (PSIG): point30,2.8892,2.8892,6.6765,7.7154,7.4394,2.8892,2.7696,2.6376
+Public (PSIG): mean30,8.6712,7.7128,2.4380,6.3660,8.3179,6.4272,1.4308,1.3723

@@ -1,0 +1,5 @@
+﻿system,target,stage,population,origins,ml_origins,ml_fraction_O,threshold,first_origin,last_origin
+local,point30,Oct11_15,all_emitted_origins_in_date_group,5381,212,0.039397881434677567,0.59999999999999998,2026-10-11 06:30:00,2026-10-15 05:59:00
+local,point30,Oct18_21,all_emitted_origins_in_date_group,3970,18,0.0045340050377833752,0.59999999999999998,2026-10-18 21:40:00,2026-10-21 21:09:00
+local,mean30,Oct11_15,all_emitted_origins_in_date_group,5381,1138,0.21148485411633525,0.5,2026-10-11 06:30:00,2026-10-15 05:59:00
+local,mean30,Oct18_21,all_emitted_origins_in_date_group,3970,947,0.2385390428211587,0.5,2026-10-18 21:40:00,2026-10-21 21:09:00

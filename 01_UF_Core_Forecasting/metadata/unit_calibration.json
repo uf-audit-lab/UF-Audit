@@ -1,0 +1,24 @@
+{
+  "local_pilot_system": {
+    "module": "19-element tubular SiC bundle (19 parallel 19-channel tubular SiC elements, 0.6 m2/element, 11.4 m2 total area)",
+    "housing": "SUS304 stainless-steel vertical pressure vessel",
+    "selective_skin": "all-SiC sintered selective skin (nominal pore size <= 60 nm; pure SiC per manufacturer spec)",
+    "raw_plc_export_unit": "raw PLC export in MPa (0.01 MPa discrete step = 10 kPa)",
+    "manuscript_reporting_unit": "kPa (exact factor: 1 MPa = 1,000 kPa)",
+    "active_forward_range_kPa": [
+      10,
+      340
+    ],
+    "reverse_backwash_pulse_range_kPa": [
+      -450,
+      -200
+    ],
+    "channel_terminology": "recorded_filtration_pressure_kPa (gated at P > 10 kPa and Q > 0.1 m3/h)"
+  },
+  "dryad_swro_uf_benchmark": {
+    "doi": "10.5068/D1310B",
+    "pressure_channel": "PT-101 (PSIG, ~0.01 PSIG continuous resolution)",
+    "flow_channel": "FE/FT-100 (GPM)",
+    "temperature_channel": "TE/TT-100 (degC)"
+  }
+}

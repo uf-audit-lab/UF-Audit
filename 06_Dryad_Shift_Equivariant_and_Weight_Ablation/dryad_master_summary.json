@@ -1,0 +1,98 @@
+{
+  "sample_deletion_audit": {
+    "train_full_origins": 147561,
+    "train_full_episodes": 347,
+    "train_full_short_lt30": 224,
+    "train_old_darcy_origins": 144544,
+    "train_old_darcy_episodes": 146,
+    "train_old_darcy_short_lt30": 101,
+    "train_old_dropped_origins": 3017,
+    "train_old_dropped_episodes": 201,
+    "train_old_dropped_short_lt30": 123,
+    "train_new_Qeff_origins": 147561,
+    "train_new_Qeff_episodes": 347,
+    "test_full_origins": 59085,
+    "test_old_darcy_origins": 59067,
+    "test_new_Qeff_origins": 59085
+  },
+  "common_intersection_check": {
+    "point30": {
+      "train_origins": 144544,
+      "train_episodes": 146,
+      "test_origins": 59067,
+      "XGB_P_MAEE": 2.5942,
+      "XGB_P_RDarcy_MAEE": 2.6196,
+      "gain_Darcy_over_P": -0.0253,
+      "ci95": "[-0.038, -0.014]"
+    },
+    "mean30": {
+      "train_origins": 144543,
+      "train_episodes": 146,
+      "test_origins": 59067,
+      "XGB_P_MAEE": 1.2878,
+      "XGB_P_RDarcy_MAEE": 1.2927,
+      "gain_Darcy_over_P": -0.0049,
+      "ci95": "[-0.022, +0.008]"
+    }
+  },
+  "thresholds": {
+    "P90_PSIG": 40.8311,
+    "P95_PSIG": 42.2903,
+    "P90_kPa": 281.52,
+    "P95_kPa": 291.58
+  },
+  "best_p_specs": {
+    "point30": [
+      3,
+      150
+    ],
+    "mean30": [
+      3,
+      150
+    ]
+  },
+  "pipe_diag": {
+    "n_pts": 2084,
+    "P0_PSIG": 13.422,
+    "a_Q": 1.7505,
+    "b_Q2": -0.03777,
+    "R2": 0.211,
+    "Q_median_GPM": 23.66,
+    "Q_IQR_GPM": [
+      20.58,
+      24.54
+    ],
+    "P_init_median_PSIG": 31.95
+  },
+  "elapsed_s": 896.6,
+  "active_masked_rdarcy_check": {
+    "point30": {
+      "spec": "d3_n150",
+      "train_origins": 147467,
+      "train_episodes": 346,
+      "MAEE": 2.64484,
+      "MAEE_kPa": 18.236,
+      "MAEO": 0.949226,
+      "RO2": 0.4387,
+      "RE2": -0.0357,
+      "gain_vs_XGB_P": -0.031573,
+      "ci95_vs_XGB_P": "[-0.084, +0.001]",
+      "gain_vs_MaskedHM30": -0.043213,
+      "ci95_vs_MaskedHM30": "[-0.094, -0.004]"
+    },
+    "mean30": {
+      "spec": "d3_n400",
+      "train_origins": 147466,
+      "train_episodes": 346,
+      "MAEE": 1.322671,
+      "MAEE_kPa": 9.119,
+      "MAEO": 0.600375,
+      "RO2": 0.7425,
+      "RE2": 0.2053,
+      "gain_vs_XGB_P": 0.00412,
+      "ci95_vs_XGB_P": "[-0.034, +0.038]",
+      "gain_vs_MaskedHM30": 0.013735,
+      "ci95_vs_MaskedHM30": "[-0.028, +0.047]"
+    }
+  }
+}

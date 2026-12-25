@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-07",
+  "purpose": "Read-only measurement grid spacing audit; not independent sensor accuracy calibration",
+  "local_raw_plc_register_unit": "raw PLC export in MPa (0.01 MPa step = 10 kPa discrete step)",
+  "local_pressure_unit": "kPa",
+  "rescale_from_raw_kPa_cache": 1000,
+  "gain_raw_kPa_cache": "0.000313",
+  "gain_kPa": "0.313",
+  "gain_Pa": "313",
+  "source_sha256": "5164482b8b9f91be5997d102f58f515a4f06fdabefab12ff1068a86f2fef2862",
+  "spacing_by_campaign": [
+    {
+      "campaign": "A_coagulant",
+      "n": 8640,
+      "n_unique": 41,
+      "min_raw_kPa_cache": "-0.28",
+      "max_raw_kPa_cache": "0.28",
+      "min_kPa": "-280",
+      "max_kPa": "280",
+      "min_positive_unique_spacing_kPa": "10",
+      "all_on_10_kPa_grid": true,
+      "n_equal_10_kPa": 18
+    },
+    {
+      "campaign": "B_carbon",
+      "n": 7278,
+      "n_unique": 43,
+      "min_raw_kPa_cache": "-0.45",
+      "max_raw_kPa_cache": "0.29",
+      "min_kPa": "-450",
+      "max_kPa": "290",
+      "min_positive_unique_spacing_kPa": "10",
+      "all_on_10_kPa_grid": true,
+      "n_equal_10_kPa": 7
+    },
+    {
+      "campaign": "C_ozone",
+      "n": 10080,
+      "n_unique": 47,
+      "min_raw_kPa_cache": "-0.20",
+      "max_raw_kPa_cache": "0.34",
+      "min_kPa": "-200",
+      "max_kPa": "340",
+      "min_positive_unique_spacing_kPa": "10",
+      "all_on_10_kPa_grid": true,
+      "n_equal_10_kPa": 14
+    }
+  ],
+  "source_scope": "De-identified aggregate grid spacing computed from pilot PLC logs; minute-level plant operational logs are available upon reasonable request.",
+  "interpretation": "The reported mean paired gain 0.313 kPa = 313 Pa (0.000313 in raw 10^-3 cache units) is 3.13% of the 10 kPa (0.01 cache unit) PLC register quantization step. Averaged error differences across 9,044 origins may be smaller than the single-reading storage grid without establishing sub-grid single-point instrument resolution.",
+  "independent_sensor_accuracy_established": false,
+  "deidentified_aggregate_companion_package": true
+}

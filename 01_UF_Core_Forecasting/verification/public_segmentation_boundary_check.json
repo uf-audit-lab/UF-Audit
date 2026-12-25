@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "one valid low point bridges only when bounded by active",
+      "status": "PASS"
+    },
+    {
+      "check": "bounded merged active run is complete",
+      "status": "PASS"
+    },
+    {
+      "check": "bridge1 retains a two-point low gap",
+      "status": "PASS"
+    },
+    {
+      "check": "bridge2 fills a two-point valid low gap",
+      "status": "PASS"
+    },
+    {
+      "check": "unknown gap remains unknown",
+      "status": "PASS"
+    },
+    {
+      "check": "active runs adjacent to unknown are censored",
+      "status": "PASS"
+    },
+    {
+      "check": "block endpoint active run remains censored after bridge",
+      "status": "PASS"
+    },
+    {
+      "check": "new bridge cannot cross source-key boundary",
+      "status": "PASS"
+    },
+    {
+      "check": "unbounded leading and trailing lows do not bridge",
+      "status": "PASS"
+    },
+    {
+      "check": "last pressure uses t",
+      "status": "PASS"
+    },
+    {
+      "check": "mean10 uses t-9 through t",
+      "status": "PASS"
+    },
+    {
+      "check": "mean30 history uses t-29 through t",
+      "status": "PASS"
+    },
+    {
+      "check": "future mean uses t+1 through t+30",
+      "status": "PASS"
+    },
+    {
+      "check": "future unavailable origins still emitted",
+      "status": "PASS"
+    },
+    {
+      "check": "missing minute is rejected instead of bridged",
+      "status": "PASS"
+    }
+  ],
+  "n_checks": 15,
+  "synthetic_only": true,
+  "implementation_sha256": "f77d464ca32fbe852e9ba6c0e53ba9c1a27b114dcf1e5305432d2572584dd6fe",
+  "test_script_sha256": "9e4573b69fb919b4cfbf99e0ae7e6ef0662919d0bc74a18163cdeb55fc540d64"
+}

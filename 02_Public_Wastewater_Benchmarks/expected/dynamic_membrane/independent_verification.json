@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scores_compared": 54,
+  "score_numeric_values_compared": 216,
+  "daily_rows_compared": 1116,
+  "daily_numeric_values_compared": 2232,
+  "coverage_rows_compared": 9,
+  "max_absolute_metric_difference": 0.0,
+  "max_absolute_daily_sum_difference": 0.0,
+  "counts_and_ranks_exact": true,
+  "tolerance_relative": 1e-13,
+  "tolerance_absolute": 1e-13,
+  "failures": [],
+  "independent_check_scope": "Both scripts read unchanged raw files, separately implement period-bounded direct windows and aggregate daily sufficient statistics. No prediction training."
+}

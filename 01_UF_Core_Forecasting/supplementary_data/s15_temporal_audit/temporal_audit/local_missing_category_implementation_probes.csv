@@ -1,0 +1,12 @@
+﻿case,evidence,current_active,future_available,future_transition,Point30_finite,FMean30_finite
+all_active,synthetic exact-expression probe; not observed frozen missing data,True,True,False,True,True
+t1_low_flow,synthetic exact-expression probe; not observed frozen missing data,True,True,True,True,True
+t30_low_pressure,synthetic exact-expression probe; not observed frozen missing data,True,True,True,True,True
+t31_low_pressure,synthetic exact-expression probe; not observed frozen missing data,True,True,False,True,True
+t_inactive_future_all_active,synthetic exact-expression probe; not observed frozen missing data,False,True,False,True,True
+future_interior_missing_Q,synthetic exact-expression probe; not observed frozen missing data,True,True,True,True,True
+future_interior_missing_P,synthetic exact-expression probe; not observed frozen missing data,True,True,True,True,False
+future_endpoint_missing_P,synthetic exact-expression probe; not observed frozen missing data,True,True,True,False,False
+current_missing_P,synthetic exact-expression probe; not observed frozen missing data,False,True,False,True,True
+current_missing_Q,synthetic exact-expression probe; not observed frozen missing data,False,True,False,True,True
+block_tail_29_future_rows,synthetic exact-expression probe; not observed frozen missing data,True,False,False,False,False

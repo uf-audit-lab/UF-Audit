@@ -1,0 +1,7 @@
+﻿Dataset,Historical rule,Episode-equal MAE (rank),Point-equal MAE on identical support (rank)
+Local development (kPa),Persistence,70.248 (1),70.072 (2)
+Local development (kPa),Historical mean10,75.925 (2),69.649 (1)
+Local development (kPa),Historical mean30,83.430 (3),71.424 (3)
+Public development (PSIG),Persistence,5.2973 (1),0.9085 (3)
+Public development (PSIG),Historical mean10,14.2831 (3),0.8211 (2)
+Public development (PSIG),Historical mean30,9.4146 (2),0.7138 (1)

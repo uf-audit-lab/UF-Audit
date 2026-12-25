@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uf-audit"
+version = "1.0.0"
+description = "Causal benchmarking protocols, sensing-resolution bounds, and ANSI/ISA-18.2 / adaptive conformal early warning for pressurized ultrafiltration monitoring."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Chunlin Chen"},
+  {name = "Yunan Gao", email = "gaoyunan@fosu.edu.cn"},
+]
+keywords = ["ultrafiltration", "time-series benchmarking", "data leakage", "conformal prediction", "ISA-18.2", "water treatment"]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.0",
+  "openpyxl>=3.1",
+  "scikit-learn>=1.4",
+  "xgboost>=2.0",
+]
+
+[project.optional-dependencies]
+fast-gru = ["numba>=0.59"]
+
+[project.urls]
+Homepage = "https://github.com/uf-audit-lab/UF-Audit"
+Repository = "https://github.com/uf-audit-lab/UF-Audit"
+Issues = "https://github.com/uf-audit-lab/UF-Audit/issues"
+
+[project.scripts]
+uf-audit = "uf_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["uf_audit*"]

@@ -1,0 +1,138 @@
+{
+  "locked_utc": "2026-11-07T06:16:44.061191+00:00",
+  "status": "Retrospective descriptive diagnosis locked before the present additional arithmetic. Existing outcomes, contribution tables and ranks were already known; this is not preregistration or independent validation.",
+  "scope": "Reuse all existing point30 historical-rule episode contributions; no refitting, new predictions, new threshold selection, causal inference or independent-sample claims.",
+  "primary": "point30, last minus mean10 and last minus mean30, local and public development supports unchanged",
+  "groups": {
+    "scoreable_origin_count": [
+      "1",
+      "2_to_29",
+      "at_least_30"
+    ],
+    "observed_proxy_duration_minutes": [
+      "at_most_30",
+      "over_30_to_120",
+      "over_120"
+    ],
+    "observed_duration_definition": "Preserved source observed_proxy_minutes = (run_end-run_start)/60 seconds + 1 minute, i.e. observed one-minute-bin coverage. Endpoint elapsed span is separately retained. Neither is the scoreable-origin count, a verified physical filtration cycle, or a new independent replicate.",
+    "time": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "cross_tab": "Within each system and fold, both mutually exclusive group partitions reported separately; never sum across the two partitions or pooled and fold rows."
+  },
+  "weights": "For d_r = mean absolute error(last)-mean absolute error(meanK), contribution is d_r/R or n_r*d_r/N. Group and fold contributions are sums under fixed pooled denominators; within-fold conditional summaries are separately labeled. No confidence interval is introduced.",
+  "gate": "Reproduce saved threshold-grid losses and uptake for both targets and every available feature set; selected mark comes only from frozen lock. If pointwise saved gate scores exist, audit all fixed thresholds and compute uptake on exactly the primary scoring support. Calibration and later-period uptake are distinct; no new threshold optimization or training.",
+  "checks": "Each group partition and fold partition must sum to pooled paired difference to tolerance 1e-10; original pair rows, group contributions and episode coverage must reproduce. Empty folds have zero pooled contribution and NA conditional MAE.",
+  "figure": "One fixed-prediction contribution figure (PNG and SVG), exact plotted source CSV, general manuscript/supplement style; journal-specific compliance unassessed.",
+  "inputs": [
+    {
+      "path": "archive/additional_data/pair_episode_contributions.csv",
+      "bytes": 203734,
+      "sha256": "8efecbe65a22d4a599ed80eae57ae2a4ca20b72101292c0dd4f210cf064a7379"
+    },
+    {
+      "path": "archive/additional_data/pair_group_contributions.csv",
+      "bytes": 4276,
+      "sha256": "5ce5412cffb2822471e9290fc82db8aba636ffdc09f42911d953ec2456a1fb9d"
+    },
+    {
+      "path": "archive/additional_data/episode_group_coverage.csv",
+      "bytes": 517,
+      "sha256": "ef4aaee4abf8e8ad9c8cbd87a1e85474f94887ba0612fd388913627577d66880"
+    },
+    {
+      "path": "outputs/core_diagnostics_v1/data/episode_statistics.csv",
+      "bytes": 329990,
+      "sha256": "39770bcd4108672b248c5c5786c71c0f4ba34d7a314748ed792e6ef333bf8f6e"
+    },
+    {
+      "path": "work/strengthening_v1/selection/support_by_fold.csv",
+      "bytes": 2899,
+      "sha256": "17599ebc3e90c7f94b2fb0bc8029997aaf6a656b882742fc254b58791892289e"
+    },
+    {
+      "path": "modeling/data/forward_folds.csv",
+      "bytes": 956,
+      "sha256": "4bcbe7755691636b1bf4d1429abe220ecd665350c92a2078ccee4161eca106a0"
+    },
+    {
+      "path": "work/research/config.json",
+      "bytes": 1582,
+      "sha256": "e0b20b84356b46d6aade25d446c662f5d78d5db872f5180fe4be9e8f59585a1c"
+    },
+    {
+      "path": "evaluation/results/threshold_selection.csv",
+      "bytes": 3893,
+      "sha256": "b835179215ef39fe6d622a2b5af47848b691b5115a317533a35259b975624b20"
+    },
+    {
+      "path": "evaluation/results/selection_locked.json",
+      "bytes": 9888,
+      "sha256": "684b8f9386aab3d7474f3fc35a46f851058cadd94b8213e67aca919738425116"
+    },
+    {
+      "path": "evaluation/results/calibration_predictions.csv.gz",
+      "bytes": 153835,
+      "sha256": "7dc6659bb4e29fc0b3f6516620cc9b3b5665b66f90a379bb96baab48439a07b3"
+    },
+    {
+      "path": "evaluation/results/gate_usage.csv",
+      "bytes": 509,
+      "sha256": "2b628bf932ef9ee76a56aa2467cb07ce63c8d8a7ba00b1db8ba18722a91c19c6"
+    },
+    {
+      "path": "modeling/results/calibration_threshold_grid.csv",
+      "bytes": 5986,
+      "sha256": "2890df54ec5f2405dc9058b05db6bf6ab1ccb451b81b17eb58dd9152dabfd075"
+    },
+    {
+      "path": "modeling/results/models_ready.json",
+      "bytes": 2389,
+      "sha256": "ef95c03f964a70f0c162002949b4299ab7b3526be9fec011ced4c1c6692f2328"
+    },
+    {
+      "path": "evaluation/src/reliability.py",
+      "bytes": 33567,
+      "sha256": "6d6ca73216e7d25fe78de79bd5b849d6aa6e6e21fb767f593dd60dc68cb3d484"
+    },
+    {
+      "path": "modeling/src/model_public.py",
+      "bytes": 36529,
+      "sha256": "bd3ce2874ba46342615b521731f6f17abb0b2fb0c076e7f5fe9897ef21776bf5"
+    },
+    {
+      "path": "modeling/results/calibration_predictions_point30_P.csv.gz",
+      "bytes": 1640037,
+      "sha256": "bdf6ac73b05cdda7998dcaa271b39e1c8c4713cb5a693e6165a0ee318588fcf0"
+    },
+    {
+      "path": "modeling/results/calibration_predictions_point30_PQ.csv.gz",
+      "bytes": 1687700,
+      "sha256": "f98b07aa6aae46e60410b9271e3a8dd3bd80dfd5bef8933f93448c2f4394f71c"
+    },
+    {
+      "path": "modeling/results/calibration_predictions_point30_PQT.csv.gz",
+      "bytes": 1897627,
+      "sha256": "7dcd76d9d814dacd58364b5a112c1b44bc043998838e6e5822da8963904314b9"
+    },
+    {
+      "path": "modeling/results/calibration_predictions_mean30_P.csv.gz",
+      "bytes": 2116746,
+      "sha256": "6787180641139aebf9e8b5e05aca89d92b7facd66181084aabcf2458f1286a7a"
+    },
+    {
+      "path": "modeling/results/calibration_predictions_mean30_PQ.csv.gz",
+      "bytes": 2059763,
+      "sha256": "3fc07461618982800cdc6d7a96a1e1964b40ac644ca9a357b5212ffe129c4418"
+    },
+    {
+      "path": "modeling/results/calibration_predictions_mean30_PQT.csv.gz",
+      "bytes": 2055365,
+      "sha256": "e6afd925aac05056ef8b0a58f7a30f57540e5a7a2cc962363d206bf86ec8cf97"
+    }
+  ]
+}

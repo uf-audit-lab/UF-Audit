@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-07T07:43:21.460114+00:00",
+  "compute_commands_executed": [
+    "replay",
+    "revision-replay",
+    "public-process",
+    "public-segmentation-check"
+  ],
+  "compute_entry_points": 4,
+  "verify_is_separate_integrity_check": true,
+  "public_chain": "Externally supplied public raw files -> public-process -> independent public-segmentation-check",
+  "all_checks_executed": true,
+  "source_file_sha256_checked": 180,
+  "admitted_files": 142,
+  "local_pointwise_data_read_by_public_chain": false,
+  "private_pointwise_files_included": false,
+  "official_archive_authenticated": false,
+  "independent_end_to_end_learned_model_replication": false,
+  "receipt_files": {
+    "verification/aggregate_replay_check.json": "5e4f048755c76f7726312707efe732abb49f5a08d74dcabd766f4c1e5af812e9",
+    "verification/revision_replay_check.json": "2e584fb124066bbdebebc6a7b96c08f46c533f20549b8dfb94b017653906e1d9",
+    "verification/public_full_processing_check.json": "c8e623cd4af3e59e09d5ad0513cb77decb2218793e5cf2f11e34bae76dbeab04",
+    "verification/public_segmentation_comparison_receipt.json": "02e2bb438a8fd84d326c3d39f566ebae7d828c14f954b074061a8f26b04e78d2",
+    "verification/public_segmentation_boundary_check.json": "e32e6397fe539bf76b718bdbf7be8daef170d7219224b13561c6d3ef7c89ba32"
+  },
+  "archive_created": false,
+  "upload_performed": false
+}

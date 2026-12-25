@@ -1,0 +1,20 @@
+[
+  {
+    "file": "figures\\WastewaterExtension_EN.png",
+    "sha256": "d805dc386e935c5c49dcb3f297002394476108cd717a77097c94ba523e6a4ba1",
+    "source": "fixed_rule_metrics.csv + secondary_fouling_duration.csv",
+    "language": "EN"
+  },
+  {
+    "file": "figures\\WastewaterExtension_EN.svg",
+    "sha256": "5a26cfa3cdb4ecfdfa22cf6c61843e8bf2c6d10437908e98f3b4b63f2291e000",
+    "source": "fixed_rule_metrics.csv + secondary_fouling_duration.csv",
+    "language": "EN"
+  },
+  {
+    "file": "figures\\WastewaterExtension_EN.pdf",
+    "sha256": "3456b62cd170c77f9aae362e7712344a5197f40b31cc3785b35afeec1fde6e43",
+    "source": "fixed_rule_metrics.csv + secondary_fouling_duration.csv",
+    "language": "EN"
+  }
+]

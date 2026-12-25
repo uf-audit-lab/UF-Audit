@@ -1,0 +1,5 @@
+plant,target,model,MAEE,MAEE_kPa,AllAct_MAEE,MAEO,RO2,RE2,gain_vs_MHM30,ci95_vs_MHM30
+Dryad,point30,Unmasked_NLinear_30lag_L1,2.597,17.91,2.24,0.93,0.4487,-0.0324,0.005,"[-0.024, +0.038]"
+Dryad,point30,XGB_P_Unmasked_30lag_DeltaL1,2.646,18.25,2.295,0.978,0.4306,-0.0394,-0.045,"[-0.089, -0.007]"
+Dryad,mean30,Unmasked_NLinear_30lag_L1,1.266,8.73,1.12,0.571,0.7728,0.211,0.071,"[+0.049, +0.095]"
+Dryad,mean30,XGB_P_Unmasked_30lag_DeltaL1,1.287,8.88,1.146,0.588,0.7559,0.2052,0.049,"[+0.034, +0.064]"

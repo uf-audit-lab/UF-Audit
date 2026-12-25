@@ -1,0 +1,10 @@
+{
+  "prepared_date": "2026-11-12",
+  "submission_package": "Environmental Modelling & Software (Elsevier) - UF-Audit v1.0",
+  "local_raw_or_pointwise_predictions_included": false,
+  "public_raw_records_included": false,
+  "anonymized_episode_sufficient_statistics_included": true,
+  "academic_peer_review_and_reproduction_cleared": true,
+  "public_data_official_source": "https://datadryad.org/dataset/doi%3A10.5068/D1310B",
+  "scope_note": "Anonymized episode-level sufficient statistics and aggregate tables are included to reproduce all manuscript benchmarks and diagnostics. Raw minute-level waterworks SCADA logs are restricted per utility operational protocol and available from the corresponding author upon reasonable request."
+}

@@ -1,0 +1,96 @@
+{
+  "version": "UF_model_1.0",
+  "date": "2026-11-06",
+  "scope": "M01-M04 only; no public test prediction or model-error calculation; M05 joint analysis lock remains pending",
+  "targets": [
+    "point30",
+    "mean30"
+  ],
+  "primary_target": "point30",
+  "public_train_batches": 85,
+  "warmup_batches": 20,
+  "validation_batch_ranges": [
+    [
+      21,
+      33
+    ],
+    [
+      34,
+      46
+    ],
+    [
+      47,
+      59
+    ],
+    [
+      60,
+      72
+    ],
+    [
+      73,
+      85
+    ]
+  ],
+  "forward_support_purge": "Within each forward fold, exclude training label windows whose grid target_end >= earliest validation history_start or physical target >= earliest validation historical observation; preserve validation origins and source batches",
+  "state_proxy": "Both P and Q above separate 256-bin Otsu cuts from known minute values in UF001-UF020 only; cuts fixed across later folds",
+  "state_unknown": "Nonfinite PQ or ambiguous clock; never interpreted as known inactive. Runs adjacent to unknown/block boundaries are censored.",
+  "state_interpretation": "High-P/high-Q signal proxy, not verified filtration/backwash. P-only is predictor-feature-only, not a Q-free deployment.",
+  "origin_scope": "Common past-PQ-complete candidates; training and primary scoring use currently active proxy. All base validation/calibration candidates receive predictions; gate outside proxy always uses the selected simple rule.",
+  "future": "Future inactive/unknown and tail retained; complete observed runs define the primary estimand, with all observed runs/points reported separately",
+  "feature_templates": {
+    "P": 21,
+    "PQ": 42,
+    "PQT": 63
+  },
+  "temperature_admission": "Warmup historical coverage >=95% and >=20 distinct valid current T values; 0<T<50; auxiliary only",
+  "feature_windows": "Lags 0,1,2,5,10,20,30; mean/median/population-std/min/max/OLS-slope over 10,30 including t; delta1/delta10",
+  "historical": [
+    "last",
+    "mean10",
+    "mean30",
+    "trend10",
+    "trend30"
+  ],
+  "ridge_alpha": [
+    0.1,
+    10.0,
+    1000.0
+  ],
+  "ridge_information": [
+    "lag_only",
+    "all_causal_features"
+  ],
+  "xgb_depth": [
+    2,
+    3
+  ],
+  "xgb_estimators": [
+    150,
+    400
+  ],
+  "learning_rate": 0.03,
+  "min_child_weight": 10,
+  "reg_lambda": 10,
+  "selection": "Pooled OOF complete-run-equal MAE across disjoint forward validation runs; weighted fold MAE by complete-run counts; fold-equal is prespecified sensitivity only; ties by stable candidate ID",
+  "evaluation_arms": "All candidates eligible for an information arm use that arm's same available training/scoring support; cache equivalent fits rather than changing fit budgets",
+  "empty_primary_fold": "No primary score; omit that fold equally for all comparable candidates; if no valid previous fold use predeclared last and depth2/150 defaults",
+  "weights": "Each observed active run equal total weight, normalized to mean 1; fit data only",
+  "scaling": "StandardScaler fit inside training-only Ridge/Logit pipelines; model loss uses run weights, as in local release",
+  "gate": "L2 logistic C=1, tol=1e-4, max_iter=2000, solver=newton-cholesky; same exact feature list as corresponding full Ridge and XGB; numerical solver repair logged before calibration",
+  "gate_labels": "OOF abs(ML error)<abs(simple error); fold1 fixed depth2/150 vs last; later folds choose specs only from earlier fold scores; ties label simple",
+  "gate_interpretation": "Uncalibrated selection score for growing-training prequential strategy; not a reliable probability for final static models",
+  "thresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    "always_baseline"
+  ],
+  "threshold_choice": "28 calibration batches only, complete-active-run-equal MAE; ties <=1e-12 prefer always baseline then larger cutoff",
+  "final_fit": "Selected point predictors on all allowed training85; gates on training-only OOF labels; neither refit on calibration28",
+  "matched_controls": "P at chosen PQ XGB spec and PQ at chosen PQT XGB spec, same scope/support; feature availability common-support checks",
+  "local": "Reuse immutable release models/results, October already known; no relabelling as new holdout",
+  "random_seed": 20261104,
+  "threads": 2
+}

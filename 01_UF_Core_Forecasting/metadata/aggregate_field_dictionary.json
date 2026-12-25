@@ -1,0 +1,18 @@
+{
+  "per_run_errors.csv": {
+    "n": "Number of active, scoreable origins in the observed proxy episode; not independent samples.",
+    "mae": "Mean absolute fixed-forecast error over these n origins.",
+    "mse": "Mean squared fixed-forecast error over these n origins.",
+    "complete": "Original observed proxy run has neither left nor right censoring.",
+    "date": "First forecast timestamp, not an independent acquisition date.",
+    "acq": "Original acquisition cluster, including overlap/run-link closure.",
+    "units": "Local MAE kPa and MSE kPa^2; public MAE PSIG and MSE PSIG^2."
+  },
+  "candidate_fold_scores.csv": {
+    "segment_mae": "Complete-episode-equal MAE within an original development fold, NA for empty support.",
+    "scoring_arm": "Candidate comparison feature arm; differs from actual model_input_group for matched lower-dimensional candidates.",
+    "complete_episodes": "Number of complete signal-proxy episodes used in the original scoring support.",
+    "source_fit_origins": "Fitting support when available; missing for local scores, not zero."
+  },
+  "scope": "Additional episode dictionary and S06 dictionary are provided separately. No definition converts proxy episodes to verified physical filtration cycles."
+}

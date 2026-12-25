@@ -1,0 +1,16 @@
+{
+  "rows": {
+    "minimum_origin_sensitivity.csv": 144,
+    "deletion_bridge.csv": 192,
+    "leave_one_influence.csv": 3524,
+    "pair_episode_contributions.csv": 1326,
+    "pair_group_contributions.csv": 36,
+    "episode_group_coverage.csv": 12,
+    "minimum_origin_fold_support.csv": 240,
+    "contribution_identity_checks.csv": 24
+  },
+  "max_bridge_closure_residual": 4.440892098500626e-16,
+  "new_model_fits": 0,
+  "new_holdout": false,
+  "inference": "Descriptive conditional arithmetic; no p values or new confidence intervals."
+}

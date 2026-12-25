@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "configuration_rows": 96,
+  "estimable_configurations": 88,
+  "unestimable_predeclared_fallback_configurations": 8,
+  "original_saved_inner_loss_rows": 352,
+  "explicit_loss_grid_rows": 384,
+  "not_estimated_candidate_cells": 32,
+  "original_saved_outer_candidate_rows": 48,
+  "reconstructed_partition_matrices": 12,
+  "original_hash_comparison_receipts_checked": 192,
+  "max_saved_aggregate_arithmetic_difference": 0.0,
+  "model_fits": 0,
+  "predictions_generated": 0,
+  "scope": "Replays saved full-candidate loss tables and selection arithmetic; checks reconstructed pseudonymous membership/counts/group disjointness and recorded equality to original ID-set hashes. Does not recompute model losses or reconstruct time support from anonymous tokens.",
+  "input_files": [
+    {
+      "path": "supplementary_data/s16_s18_validation_e06/inner_candidate_scores_saved_aggregate.csv",
+      "sha256": "eec3c891c082716ac07f229fa64d952f4e99acede54f9e39bbc4209d15bfc062"
+    },
+    {
+      "path": "supplementary_data/s16_s18_validation_e06/validation_design_results_saved_aggregate.csv",
+      "sha256": "3a14fc762c160b6c6829d480739bd3fa7ccd160e4b081bf01b35b9b548bcee48"
+    },
+    {
+      "path": "supplementary_data/s16_s18_validation_e06/common_subsequent_candidate_scores_saved_aggregate.csv",
+      "sha256": "958bb51939c8ca154b14adf18b551c4095687345f48f78999fe0ba786b459a74"
+    },
+    {
+      "path": "supplementary_data/s16_s18_validation_e06/inner_losses_complete_384_grid.csv",
+      "sha256": "ba44680a75f1ad72e15086a455f0a0afdd36efa493fc452c16b7ea427401a2ed"
+    },
+    {
+      "path": "supplementary_data/s16_s18_validation_e06/split_receipts_saved_redacted.json",
+      "sha256": "b7cb02db4f84a7bdbc727a4310526ab9b1e1c088284913df72cdbe37d691f189"
+    }
+  ]
+}

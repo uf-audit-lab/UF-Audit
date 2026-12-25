@@ -1,0 +1,60 @@
+{
+  "version": "E06_release_1.0",
+  "scope": "Retrospective development-only; no public calibration/test and no local October",
+  "candidates": [
+    "last",
+    "mean10",
+    "PQ__full_a10",
+    "PQ__xgb_d2_n150"
+  ],
+  "targets": [
+    "point30",
+    "mean30"
+  ],
+  "outer_windows": "Last three existing forward windows in each system, not chosen from E06 errors",
+  "public_outer_ranges": [
+    [
+      47,
+      59
+    ],
+    [
+      60,
+      72
+    ],
+    [
+      73,
+      85
+    ]
+  ],
+  "local_outer_fold_ids": [
+    3,
+    4,
+    5
+  ],
+  "public_fixed_prefix": "UF001-UF020 always in inner training; inner validation only UF021+; state proxy thus available before every public inner validation timestamp",
+  "local_fixed_prefix": "None: the prior manual P/Q proxy was fixed before this experiment, not learned from the resampled covariates",
+  "inner_fraction": 0.8,
+  "designs": [
+    "random_minutes",
+    "whole_runs",
+    "acquisition_batches_purged",
+    "forward_purged"
+  ],
+  "random_minutes": "Historical reconstruction diagnostic; deliberately permits shared support, never treated as an online-valid deployment split",
+  "whole_runs": "Disjoint original observed run IDs; support exposure measured rather than falsely assumed absent",
+  "acquisition_batches_purged": "Local real export overlap groups/public source batches; insufficient groups=NA. Purge windows beyond own acquisition span, split runs, and training windows sharing validation support.",
+  "forward_purged": "Chronological 80% origin anchor; original run boundaries plus strict grid/physical history-target support purge",
+  "eligibility": "Inner estimate only with >=50 fitting origins and >=1 scoreable primary complete run; unavailable estimate explicitly NA and conservative selection last",
+  "matched_size": "For estimable methods within outer source/target, keep public prefix and subsample nonprefix train to common minimum with fixed RNG; validation unchanged",
+  "objective": "Original complete-active-run-equal MAE on inner heldout samples; all validation coverage explicitly reported",
+  "outer_reference": "Each fixed candidate fit once to the same complete allowed past pool, forecast the same subsequent window; inner-selected ID chooses that cached outer forecast",
+  "same_fitted_model_reference": "Each inner-fitted candidate additionally forecasts the subsequent window without refitting, to separate same-model evaluation discrepancy from the effect of refitting on the whole past pool",
+  "interpretation": "Inner minus subsequent-window error is an empirical estimation discrepancy, not a proof that all differences are caused by leakage. Matching N does not match temporal distribution.",
+  "oracle": "Best of four on outer labels is a diagnostic regret reference only, never a final/deployed model selection",
+  "seed": 20261106,
+  "point_models_and_thresholds_changed": false,
+  "public_test_predictions": 0,
+  "code_sha256": "92b98b2593d8c436b2c0aa9a9a92aa61fc035a0e7019a7252905844bb90d29bc",
+  "model_code_sha256": "bd3ce2874ba46342615b521731f6f17abb0b2fb0c076e7f5fe9897ef21776bf5",
+  "model_protocol_sha256": "6504f8e73cea40dfa7c684e4f004387b950ace34fdfae2dac60b80e19c7409fb"
+}

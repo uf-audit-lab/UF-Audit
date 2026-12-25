@@ -1,0 +1,17 @@
+system,comparison,partition,category,weighting,contribution,unit,n_episodes,n_origins
+local,last minus mean10,eligible_count_group,one,episode_equal,0.6212121212121,kPa,1,1
+local,last minus mean10,eligible_count_group,2_to_29,episode_equal,-6.775653518476401,kPa,74,341
+local,last minus mean10,eligible_count_group,at_least_30,episode_equal,0.47807407835369997,kPa,57,7195
+local,last minus mean10,eligible_count_group,TOTAL,episode_equal,-5.676367318910501,kPa,132,7537
+local,last minus mean10,eligible_count_group,one,origin_equal,0.010879660342311265,kPa,1,1
+local,last minus mean10,eligible_count_group,2_to_29,origin_equal,-0.35889611251160003,kPa,74,341
+local,last minus mean10,eligible_count_group,at_least_30,origin_equal,0.7708637388881,kPa,57,7195
+local,last minus mean10,eligible_count_group,TOTAL,origin_equal,0.42284728671879995,kPa,132,7537
+public,last minus mean30,eligible_count_group,one,episode_equal,-3.320749494581648,PSIG,32,32
+public,last minus mean30,eligible_count_group,2_to_29,episode_equal,-0.4793162964354207,PSIG,15,153
+public,last minus mean30,eligible_count_group,at_least_30,episode_equal,-0.3171765820610409,PSIG,42,73087
+public,last minus mean30,eligible_count_group,TOTAL,episode_equal,-4.11724237307811,PSIG,89,73272
+public,last minus mean30,eligible_count_group,one,origin_equal,-0.0040335558605984,PSIG,32,32
+public,last minus mean30,eligible_count_group,2_to_29,origin_equal,-0.0007166796085476,PSIG,15,153
+public,last minus mean30,eligible_count_group,at_least_30,origin_equal,0.1994306732835376,PSIG,42,73087
+public,last minus mean30,eligible_count_group,TOTAL,origin_equal,0.1946804378143916,PSIG,89,73272

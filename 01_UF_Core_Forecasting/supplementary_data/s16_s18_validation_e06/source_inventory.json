@@ -1,0 +1,83 @@
+{
+  "sources": [
+    {
+      "source_relative_path": "cache/src/controlled_validation.py",
+      "sha256": "92b98b2593d8c436b2c0aa9a9a92aa61fc035a0e7019a7252905844bb90d29bc",
+      "bytes": 17923,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "modeling/src/model_public.py",
+      "sha256": "bd3ce2874ba46342615b521731f6f17abb0b2fb0c076e7f5fe9897ef21776bf5",
+      "bytes": 36529,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "modeling/protocol.json",
+      "sha256": "6504f8e73cea40dfa7c684e4f004387b950ace34fdfae2dac60b80e19c7409fb",
+      "bytes": 4339,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/review/verify_e06.py",
+      "sha256": "c4ed9e2381468c8cbd3db1fa8a879f42b94412b6e375c2bab2a0ee770d2af3f4",
+      "bytes": 15516,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/review/e06_implementation_review.json",
+      "sha256": "f2d16a1bc9af40a85c097800cb24068e8432d4fcfb9e943169c4f74e580787c3",
+      "bytes": 292348,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/e06/inner_candidate_scores.csv",
+      "sha256": "d0fba33fe5e3209174ececf6c7e354466fcedaa418c577ceffbfc2f71c98d09c",
+      "bytes": 151286,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/e06/validation_design_results.csv",
+      "sha256": "176bb8a55617d5b896a9b632ecae49f8c472a8f155df4fc081a895394a0dbac9",
+      "bytes": 45827,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/e06/common_subsequent_candidate_scores.csv",
+      "sha256": "c5db1470fab65f7ed699b62a53553b29d07b17024fbcbf8ce677163e0d9c8095",
+      "bytes": 10149,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/e06/split_receipts.json",
+      "sha256": "140c71292ff4a2ca6194c4edeb56bc59c38af45897ff0313c0b3466b6d5e7851",
+      "bytes": 155882,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/e06/experiment_plan.json",
+      "sha256": "bbdf750789e06f3712200ac946102ff2dc73d4aca9ac53b411de0c0dca6081ca",
+      "bytes": 3253,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/e06/completed.json",
+      "sha256": "9bcf593a891e0721be25f94108b53cd24fe01ef894dd10fcf5975478e959e567",
+      "bytes": 377,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/e06/variable_definitions.json",
+      "sha256": "ee83a10f16bc6976da70b559fce44f876f4c2a440882368097d2c489c9002d98",
+      "bytes": 2215,
+      "original_saved": true
+    },
+    {
+      "source_relative_path": "cache/e06/selected_subsequent_predictions.csv.gz",
+      "sha256": "382d3fc8b64a527726c175d15cb3bc97da7e73b951e3aabc21b950dd26ddd7c0",
+      "bytes": 38720330,
+      "original_saved": true
+    }
+  ],
+  "identity_scope": "SHA-256 hashes record exact provenance of the frozen study workspace artifacts audited by e06_audit.py."
+}

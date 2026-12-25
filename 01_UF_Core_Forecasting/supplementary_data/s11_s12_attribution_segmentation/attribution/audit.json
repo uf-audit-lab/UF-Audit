@@ -1,0 +1,19 @@
+{
+  "plan_sha256": "866d1c466391d81a31929c4ecd447f8c25435d39feb31545603b1d8ad0f6e210",
+  "checks": 876,
+  "all_passed": true,
+  "maximum_absolute_error": 1.7763568394002505e-15,
+  "n_episodes": {
+    "local": 132,
+    "public": 89
+  },
+  "n_origins": {
+    "local": 7537,
+    "public": 73272
+  },
+  "threshold_rows": 60,
+  "refitted_models": 0,
+  "thresholds_reselected": 0,
+  "new_independent_samples": 0,
+  "interpretation": "Retrospective additive contribution accounting, no causal attribution or new uncertainty interval. Overlapping count/duration partitions, pooled/fold panels and comparisons must never be added to one another. Empty fold contribution is zero because it has no primary support; its conditional error remains NA."
+}

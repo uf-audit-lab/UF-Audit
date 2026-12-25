@@ -1,0 +1,17 @@
+{
+  "intended_print_width_cm": 14.65,
+  "intended_print_height_cm": 16.6,
+  "minimum_nonempty_text_fontsize_pt": 8.0,
+  "all_tick_axis_legend_text_pt": 8,
+  "panel_title_fontsize_pt": 9,
+  "png_dpi": 400,
+  "panels": 4,
+  "main_figure": "Origin-count partition and development folds, separate panels for local last-minus-mean10 and public last-minus-mean30. Duration partition retained in tables and full figure only.",
+  "exact_numeric_source": "Figure_contribution_attribution_source.csv",
+  "full_figure": "Figure_contribution_attribution_full.png and .svg; full source saved separately",
+  "empty_fold": "Public F2 contribution=0, conditional MAE=NA; marked No support",
+  "axis": "Common scale within each system. Local kPa and public PSIG differ. Zero shown; no truncated bar baseline.",
+  "colour_redundancy": "Blue solid versus orange hatching",
+  "uncertainty": "No interval: deterministic accounting of unchanged fixed predictions",
+  "publisher_compliance": "Typography set for manuscript width only; no journal-specific compliance claim"
+}

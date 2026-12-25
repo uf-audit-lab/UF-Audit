@@ -1,0 +1,14 @@
+{
+  "scope": "Previously executed local diagnostic audit; frozen aggregate receipt only. Restricted local minute/origin files are not included, and this audit is not rerun by the four portable compute entry points.",
+  "source_arithmetic_audit_sha256": "fa756bee56b23544dc51549ee07efe1bf3012a2a0600318e87db5f21d83da898",
+  "created_utc": "2026-11-07T07:33:45.012024+00:00",
+  "all_origins_verified": 24017,
+  "flag_mismatches": 0,
+  "pressure_target_max_abs_difference": 0.0,
+  "mean_target_max_abs_difference": 1.6653345369377348e-16,
+  "all_frozen_minute_PQ_finite": true,
+  "formula": "available(t+30 within same consecutive-minute block) AND EXISTS j in {1,...,30}: NOT(P[t+j]>0.01 AND Q[t+j]>0.1)",
+  "current_t_compared_explicitly": false,
+  "current_t_active_required_for_emitted_origin": true,
+  "missing_grid_or_block_tail_false_is_not_verified_event_absence": true
+}

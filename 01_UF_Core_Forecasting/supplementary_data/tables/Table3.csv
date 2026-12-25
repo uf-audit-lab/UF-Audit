@@ -1,0 +1,13 @@
+Dataset and target,Candidate and comparator,Gain,Interval or status,Resampling unit
+Local point30 (kPa),PQ gate vs selected simple comparator,0.313,"[0.181, 0.452]",Adjacent two episodes
+Local point30 (kPa),PQ gate vs selected simple comparator,0.313,Not estimated (3 clusters),Acquisition clusters
+Local point30 (kPa),XGB-PQ vs selected simple comparator,-16.309,"[-21.537, -11.326]",Adjacent two episodes
+Local point30 (kPa),Historical mean30 vs selected simple comparator,-3.198,"[-3.706, -2.712]",Adjacent two episodes
+Local point30 (kPa),Add Q vs matched P specification,-2.289,"[-4.564, -0.108]",Adjacent two episodes
+Public point30 (PSIG),PQ gate vs selected simple comparator,0.0000,Identical predictions; not a sampling interval,Pointwise identity
+Public point30 (PSIG),XGB-PQ vs selected simple comparator,-4.8261,"[-5.6628, -3.9688]",Acquisition clusters
+Public point30 (PSIG),Historical mean30 vs selected simple comparator,0.2516,"[0.1292, 0.3702]",Acquisition clusters
+Public point30 (PSIG),Add Q vs matched P specification,-1.0389,"[-1.5404, -0.4688]",Acquisition clusters
+Public point30 (PSIG),Add T vs matched PQ specification,-2.2123,"[-3.7570, -0.7879]",Acquisition clusters
+Public mean30 (PSIG),Add Q vs matched P specification,-2.6452,"[-4.0307, -1.5125]",Acquisition clusters
+Public mean30 (PSIG),Add T vs matched PQ specification,-1.9519,"[-2.9965, -0.8989]",Acquisition clusters

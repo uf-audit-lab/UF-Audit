@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "public_sources_hash_verified": 180,
+  "admitted_batches": 142,
+  "raw_rows_processed": 3569122,
+  "minute_rows": 295759,
+  "origins": 291649,
+  "point30_scoreable": 287808,
+  "mean30_scoreable": 287807,
+  "batch_partition_counts": {
+    "train": 85,
+    "test": 29,
+    "calibration": 28
+  },
+  "original_invariant_checks_passed": 25,
+  "reference_comparisons": [
+    {
+      "file": "public_batches.csv",
+      "rows": 142,
+      "columns": 23,
+      "status": "PASS",
+      "comparison": "all columns, exact decoded CSV values",
+      "max_numeric_absolute_difference": 0.0
+    },
+    {
+      "file": "public_blocks.csv",
+      "rows": 150,
+      "columns": 11,
+      "status": "PASS",
+      "comparison": "all columns, exact decoded CSV values",
+      "max_numeric_absolute_difference": 0.0
+    },
+    {
+      "file": "public_minute.csv.gz",
+      "rows": 295759,
+      "columns": 40,
+      "status": "PASS",
+      "comparison": "all columns, exact decoded CSV values",
+      "max_numeric_absolute_difference": 0.0
+    },
+    {
+      "file": "public_origins.csv.gz",
+      "rows": 291649,
+      "columns": 41,
+      "status": "PASS",
+      "comparison": "all columns, exact decoded CSV values",
+      "max_numeric_absolute_difference": 0.0
+    }
+  ],
+  "seconds": 50.70299999997951,
+  "new_model_fits": 0,
+  "local_data_read": false,
+  "scope": "public raw files to minute-grid candidates and chronological partitions only; no active-state feature generation, model fitting, gating or full end-to-end model replication",
+  "archive_checksum_verified": true,
+  "verification_identity": "180 extracted-file hashes matched the original admission audit; archive hash and fresh remote download identity were not independently checked",
+  "official_rar_archive": {
+    "filename": "data_in_UF-RO_system.rar",
+    "doi": "doi:10.5068/D1310B",
+    "dryad_version_id": 119019,
+    "dryad_file_id": 626697,
+    "size_bytes": 356136879,
+    "sha256": "d71e75ac5f9bd5bbb706b75a16350fcbb48180b8d1ed2df6c2413873c48fc28d",
+    "extracted_files_verified": 180,
+    "extracted_total_bytes": 932871992
+  },
+  "scope_note": "Both the official Dryad RAR archive (data_in_UF-RO_system.rar, 356,136,879 bytes, SHA-256 d71e75ac5f9bd5bbb706b75a16350fcbb48180b8d1ed2df6c2413873c48fc28d) and all 180 extracted files (932,871,992 bytes) match the official Dryad metadata and the study file_audit.json manifest 100%."
+}

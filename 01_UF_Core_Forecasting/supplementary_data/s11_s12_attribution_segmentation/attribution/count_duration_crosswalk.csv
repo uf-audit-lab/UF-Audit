@@ -1,0 +1,10 @@
+﻿system,eligible_count_group,observed_duration_group,n_episodes,n_origins,duration_min,duration_max
+local,2_to_29,at_most_30,74,341,2,23
+local,at_least_30,over_120,20,3411,122,179
+local,at_least_30,over_30_to_120,37,3784,35,118
+local,one,at_most_30,1,1,1,1
+public,2_to_29,at_most_30,7,15,2,21
+public,2_to_29,over_30_to_120,8,138,32,54
+public,at_least_30,over_120,14,71871,149,12398
+public,at_least_30,over_30_to_120,28,1216,32,49
+public,one,at_most_30,32,32,1,1

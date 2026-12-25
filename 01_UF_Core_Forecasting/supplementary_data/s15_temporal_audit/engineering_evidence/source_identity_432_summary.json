@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-11-07T07:33:12.577417+00:00",
+  "scope": "Four supplied source collections; file metadata and bytewise SHA-256 only, no newly supplied pressure/outcome columns decoded",
+  "source_inventory_sha256": "3c0657af9d1fad277ed7a4d6cda090a037c8bcda62128a035ec98e45c9332ef2",
+  "files_counted": 432,
+  "substantive_registered_identical_files": 429,
+  "unregistered_files": 3,
+  "unregistered_file_kind": "Three temporary Microsoft Office lock files, two distinct content hashes",
+  "counts_by_collection": [
+    {
+      "collection": "local data collection 1",
+      "registered_identical": 183,
+      "office_lock_files": 1
+    },
+    {
+      "collection": "local data collection 2",
+      "registered_identical": 55,
+      "office_lock_files": 1
+    },
+    {
+      "collection": "pilot-design documents",
+      "registered_identical": 11,
+      "office_lock_files": 1
+    },
+    {
+      "collection": "public UF-RO raw files",
+      "registered_identical": 180,
+      "office_lock_files": 0
+    }
+  ],
+  "new_substantive_content_found": false,
+  "new_independent_later_data_claim_supported": false,
+  "boundary": "Existing registry identity does not prove every value was previously inspected. Filesystem modification time is not operation time or proof of prior nonaccess. This bounded inventory does not address material outside the supplied collections.",
+  "private_source_directory_or_item_inventory_included": false
+}
