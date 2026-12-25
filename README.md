@@ -25,7 +25,7 @@ Clone the repository (or extract `UF-Audit_EMS_Software_and_Source_Data.zip`):
 git clone https://github.com/uf-audit-lab/UF-Audit.git
 cd UF-Audit
 pip install -r requirements.txt
-pip install -e . --no-deps --no-build-isolation   # installs `uf-audit` command (optional)
+pip install -e . --no-deps   # installs `uf-audit` command (optional)
 
 # 1. Immediate live demo on the bundled 14-day CC0 Dryad SWRO-UF holdout slice (10,572 rows, ~2-3 s on CPU):
 python uf_audit_cli.py audit --input examples/demo_dryad_14d.csv --output-dir ./demo_out --pressure-col pressure --flow-col flow
