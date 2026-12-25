@@ -1,7 +1,7 @@
 # UF-Audit (v1.1.1) — Open-Source Intermittent-Telemetry Benchmarking Software & Source Data Archive (*Environmental Modelling & Software*)
 
 [![UF-Audit CI](https://github.com/uf-audit-lab/UF-Audit/actions/workflows/ci.yml/badge.svg)](https://github.com/uf-audit-lab/UF-Audit/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25625917.svg)](https://doi.org/10.5281/zenodo.25625917)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626521.svg)](https://doi.org/10.5281/zenodo.25626521)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10–3.14](https://img.shields.io/badge/Python-3.10--3.14-3776AB.svg)](pyproject.toml)
 
@@ -10,7 +10,7 @@
 ## 1. Software Overview & Mandatory EMS Metadata
 - **Name of software:** `UF-Audit` (v1.1.1; installable Python package `uf_audit`)
 - **Repository:** https://github.com/uf-audit-lab/UF-Audit
-- **Permanent Zenodo Archive:** https://doi.org/10.5281/zenodo.25625917 (`v1.1.0`; Concept DOI: https://doi.org/10.5281/zenodo.25623588; `v1.0.0`: `10.5281/zenodo.25623589`)
+- **Permanent Zenodo Archive:** https://doi.org/10.5281/zenodo.25626521 (`v1.1.1`; Concept DOI: https://doi.org/10.5281/zenodo.25623588; prior versions: `v1.1.0` `10.5281/zenodo.25625917`, `v1.0.0` `10.5281/zenodo.25623589`)
 - **Developers:** Chunlin Chen, Shui Liu, Xin Yang, Jundong Zhao, Bifan Liang, Yuqian Zeng, Weichen Zeng, and Yunan Gao (Foshan University)
 - **Contact:** Yunan Gao (`gaoyunan@fosu.edu.cn`)
 - **Year first available:** 2026
